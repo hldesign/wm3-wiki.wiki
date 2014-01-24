@@ -1,0 +1,68 @@
+## Calendar archive ##
+
+Template hierarchy:
+
+* `events.archive.tpl`
+* `events.{:calendar_url}.archive.tpl`
+
+The url for calendar archive is `/c/:calendar_url(?date=2013-06)`
+
+To loop threw all existing calendars for the current locale we use:
+
+```liquid
+{% for calendar in calendars.all %}
+  <p>{{ calendar.name }}</p>
+{% endfor %}
+```
+
+To fetch a specific calendars we call the calendar url:
+```liquid
+{% assign my_cal = calendars.my_cal %}
+{{ my_cal.name }}
+```
+
+We can also use the array syntax: `calendars['my_cal']`.
+
+
+## Events ##
+
+Template hierarchy:
+
+* `events.single.tpl`
+* `events.{:calendar_url}.single.tpl`
+
+The url for single events is `/c/:calendar_url/e/:id`
+
+To fetch all events that belongs to a calendar use:
+
+
+```liquid
+<h2>{% assign my_cal = calendars.my_cal %}</h2>
+{{ my_cal.name }}
+{% for event in my_cal.events.20 %}
+  <p>{{ event.name }}</p>
+{% endfor %}
+```
+
+To only fetch upcoming events use:
+
+```liquid
+{% for event in my_cal.upcoming_events.10 %}
+  <p>{{ event.name }}</p>
+{% endfor %}
+```
+
+## Attributes: ##
+
+Below is a list with all the attributes we can use with an event object:
+
+```
+event.id
+event.title
+event.url
+event.start_at
+event.end_at
+event.preview
+event.description
+event.calendar.name
+```
