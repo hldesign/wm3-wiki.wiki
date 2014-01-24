@@ -1,7 +1,6 @@
 We can use different menu tags to create dynamic menus:
 
-```
-#!liquid
+```liquid
 // Only display the root page links
 {{ 'root' | menu }}
 
@@ -13,22 +12,19 @@ We can use different menu tags to create dynamic menus:
 ```
 
 For site maps we use:
-```
-#!liquid
+```liquid
 {{ 'map' | menu }}
 ```
 
 We can add a custom class that the element will use:
 
 
-```
-#!liquid
+```liquid
 {{ 'root' | menu: 'nav navbar-nav' }}
 ```
 
 To change classname for active menu-item we can use:
 
-```
-#!liquid
+```liquid
 {{ 'root' | menu: 'nav navbar-nav', 'active-item' }}
 ```
