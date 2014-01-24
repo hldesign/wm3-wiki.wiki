@@ -15,5 +15,5 @@ To access template assets we use:
 
 We can also access files from the media archive by using:
 ```liquid
-{{ 'my.pdf' | media_path }}
+{{ '{:id}_my.pdf' | media_path }}
 ```
