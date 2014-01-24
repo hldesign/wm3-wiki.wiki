@@ -1,7 +1,7 @@
 The fetch a specific list we use the tag `lists`. In the example below we're fetching a list called players:
 
 ```liquid
-{% for player in lists.player %}
+{% for player in lists.player.rows %}
   ...
 {% endfor %}
 ```
