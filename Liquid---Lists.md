@@ -1,11 +1,29 @@
 To fetch a specific list we use the tag `lists`. In the following example we have a list called players with a text column 'full_name'. We use this syntax to fetch information related to this list:
 
 ```liquid
+{{ lists.player.list_name }}
 {% for player in lists.player.rows %}
   {{ player.full_name }}
   ...
 {% endfor %}
 ```
+
+In the previous example, we iterated over all list rows, but we can choose to list only the rows that contain a specific value in a certain column. For example, if we want to have only players with the position 'goalkeeper' and then players with position "centre forward", we can do the following:
+
+```liquid
+Goalkeeper
+{% for player in lists.player.position.goalkeeper %}
+  {{ player.full_name }}
+{% endfor %}
+
+Centre Forward
+{% for player in lists.player.position['centre forward'] %}
+  {{ player.full_name }}
+{% endfor %}
+```
+
+### List relations
+
 If you have a column with type single list linked to another list 'teams' you can access the associated row like this:
 
 ```liquid
