@@ -41,7 +41,7 @@ If you have a column with type multi list, you can access the associated rows li
   {% endfor %}
 {% endfor %}
 ```
-Note: At the moment, listing rows by column value on list relation columns is not supported. 
+Note: At the moment, listing rows by column.value on list relation columns is not supported. 
 
 ## Single rows ##
 
