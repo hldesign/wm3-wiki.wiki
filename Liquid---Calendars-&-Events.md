@@ -35,7 +35,6 @@ The url for single events is `/c/:calendar_url/e/:id`
 
 To fetch all events that belongs to a calendar use:
 
-
 ```liquid
 <h2>{% assign my_cal = calendars.my_cal %}</h2>
 {{ my_cal.name }}
@@ -62,6 +61,14 @@ To fetch ongoing and upcoming events use:
 
 ```liquid
 {% for event in my_cal.ongoing_and_upcoming_events.10 %}
+  <p>{{ event.name }}</p>
+{% endfor %}
+```
+
+To fetch Events from all calendars, use the same syntax as in the previous examples but replace 'my_cal' with 'calendars'. For example:
+
+```liquid
+{% for event in calendars.ongoing_and_upcoming_events.10 %}
   <p>{{ event.name }}</p>
 {% endfor %}
 ```
