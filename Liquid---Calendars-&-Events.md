@@ -43,7 +43,13 @@ To fetch all events that belongs to a calendar use:
   <p>{{ event.name }}</p>
 {% endfor %}
 ```
+To only fetch ongoing events use:
 
+```liquid
+{% for event in my_cal.ongoing_events.10 %}
+  <p>{{ event.name }}</p>
+{% endfor %}
+```
 To only fetch upcoming events use:
 
 ```liquid
@@ -51,6 +57,13 @@ To only fetch upcoming events use:
   <p>{{ event.name }}</p>
 {% endfor %}
 ```
+
+To fetch ongoing and upcoming events use:
+
+```liquid
+{% for event in my_cal.ongoing_and_upcoming_events.10 %}
+  <p>{{ event.name }}</p>
+{% endfor %}
 
 ## Attributes: ##
 
