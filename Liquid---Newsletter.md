@@ -23,3 +23,5 @@ To create a subscribe form use following:
 ```
 
 Note that only **email** is required to subscribe
+
+Subscribers added through form will be available in group the _Web_
