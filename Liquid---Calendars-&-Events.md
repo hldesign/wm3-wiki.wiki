@@ -64,6 +64,7 @@ To fetch ongoing and upcoming events use:
 {% for event in my_cal.ongoing_and_upcoming_events.10 %}
   <p>{{ event.name }}</p>
 {% endfor %}
+```
 
 ## Attributes: ##
 
