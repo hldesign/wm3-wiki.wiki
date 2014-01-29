@@ -9,7 +9,13 @@ To list through all **visible** newsletters use this:
 {% endfor %}
 ```
 
-### Templating
+### Templating 
+
+To create editables for newsletter template use:
+
+```liquid
+{{ 'main' | newsletter_editable }}
+```
 
 The following attributes is available for newsletter template:
 
