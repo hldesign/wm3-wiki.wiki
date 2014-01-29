@@ -9,15 +9,6 @@ To list through all **visible** newsletters use this:
 {% endfor %}
 ```
 
-The `newsletter` object containts the following:
-
-```liquid
-newsletter.id
-newsletter.name
-newsletter.url
-newsletter.subject
-```
-
 ### Templating
 
 The following attributes is available for newsletter template:
