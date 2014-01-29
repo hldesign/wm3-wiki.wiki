@@ -8,3 +8,12 @@ To list through all **visible** newsletters use this:
   </li>
 {% endfor %}
 ```
+
+The `newsletter` object containts the following:
+
+```liquid
+newsletter.id
+newsletter.name
+newsletter.url
+newsletter.subject
+```
