@@ -8,3 +8,4 @@
 * [Liquid - Extranet](Liquid - Extranet)
 * [Liquid - Calendars & Events](Liquid - Calendars & Events)
 * [Liquid - Media Files](Liquid - Media Files)
+* [Liquid - Newsletters](Liquid - Newsletters)
