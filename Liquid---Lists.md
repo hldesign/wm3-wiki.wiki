@@ -51,3 +51,7 @@ The template hierarchy for single list rows are:
 
 * `lists.{:list_url}.tpl`
 * `lists.tpl`
+
+To get row values in template use:
+
+* `{{ row.name }}`
