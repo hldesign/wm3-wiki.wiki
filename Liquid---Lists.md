@@ -54,4 +54,4 @@ The template hierarchy for single list rows are:
 
 To get row values in template use:
 
-* `{{ row.name }}`
+`{{ row.name }}`
