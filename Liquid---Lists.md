@@ -41,7 +41,15 @@ If you have a column with type multi list, you can access the associated rows li
   {% endfor %}
 {% endfor %}
 ```
-Note: At the moment, listing rows by column.value on list relation columns is not supported. 
+
+Listing rows by column value in list relation columns has an extra step, you need to specify the column of the related list to search for the value. Using the previous example, we have:
+
+```liquid
+BMW
+{% for player in lists.player.cars.brand.BMW %}
+  {{ player.full_name }}
+{% endfor %}
+```
 
 ## Single rows ##
 
