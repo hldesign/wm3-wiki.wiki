@@ -9,6 +9,8 @@ A page can have multiple editables but the name cannot be the same. It's used as
 You can check if an editable has content or not using:
 
 ```liquid
+{{ 'main' | has_page_editable }}
+
 {{ 'main' | page_editable_if_has }}
 ```
 
