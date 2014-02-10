@@ -12,7 +12,7 @@ You can add a class to an editable, use following:
 {{ 'main' | page_editable: class: 'my-class' }}
 ```
 
-If you want to specify element that the editable should be, use:
+If you want to create an editable and specify the type, use:
 ```liquid
 {{ 'main' | page_editable: type: 'p' }}
 ```
