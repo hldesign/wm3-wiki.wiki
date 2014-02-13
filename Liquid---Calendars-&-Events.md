@@ -39,21 +39,21 @@ To fetch all events that belongs to a calendar use:
 <h2>{% assign my_cal = calendars.my_cal %}</h2>
 {{ my_cal.name }}
 {% for event in my_cal.events.20 %}
-  <p>{{ event.name }}</p>
+  <p>{{ event.title }}</p>
 {% endfor %}
 ```
 To only fetch ongoing events use:
 
 ```liquid
 {% for event in my_cal.ongoing_events.10 %}
-  <p>{{ event.name }}</p>
+  <p>{{ event.title }}</p>
 {% endfor %}
 ```
 To only fetch upcoming events use:
 
 ```liquid
 {% for event in my_cal.upcoming_events.10 %}
-  <p>{{ event.name }}</p>
+  <p>{{ event.title }}</p>
 {% endfor %}
 ```
 
@@ -61,7 +61,7 @@ To fetch ongoing and upcoming events use:
 
 ```liquid
 {% for event in my_cal.ongoing_and_upcoming_events.10 %}
-  <p>{{ event.name }}</p>
+  <p>{{ event.title }}</p>
 {% endfor %}
 ```
 
@@ -69,7 +69,7 @@ To fetch Events from all calendars, use the same syntax as in the previous examp
 
 ```liquid
 {% for event in calendars.ongoing_and_upcoming_events.10 %}
-  <p>{{ event.name }}</p>
+  <p>{{ event.title }}</p>
 {% endfor %}
 ```
 
