@@ -24,7 +24,7 @@ Here's an example on how we loop threw the latest 10 articles:
   </article>
 {% endfor %}
 ```
-If we want to get specific categories in loop use:
+If we only want to get specific categories in loop use:
 
 ```liquid
 {% for article in articles.only_cat1_cat2.10 %}
