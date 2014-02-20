@@ -24,6 +24,31 @@ Here's an example on how we loop threw the latest 10 articles:
   </article>
 {% endfor %}
 ```
+If we want to get specific newscategories in loop use:
+
+```liquid
+{% for article in articles.only_cat1_cat2.10 %}
+  <article>
+    <h2 class="article-page-title"><a href="{{ article.url }}" title="{{ article.title }}">{{ article.title }}</a></h2>
+    <div class="entry">
+      {{ article.content }}
+    </div>
+  </article>
+{% endfor %}
+```
+
+If we want to exclude specific categories in loop use:
+
+```liquid
+{% for article in articles.except_cat2_cat5.8 %}
+  <article>
+    <h2 class="article-page-title"><a href="{{ article.url }}" title="{{ article.title }}">{{ article.title }}</a></h2>
+    <div class="entry">
+      {{ article.content }}
+    </div>
+  </article>
+{% endfor %}
+```
 
 ## Pagination ##
 
