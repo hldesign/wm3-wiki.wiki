@@ -18,16 +18,16 @@ In that template we have access to the tag `search`. And can loop through pages 
 ### Articles ###
 ```liquid
 {% for article in search.articles %}
- {{ page.title }}
- {{ page.excerpt }}
+ {{ article.title }}
+ {{ article.excerpt }}
 {% endfor %}
 ```
 
 ### Pages ###
 ```liquid
 {% for page in search.pages %}
- {{ article.title }}
- {{ article.excerpt }}
+ {{ page.title }}
+ {{ page.excerpt }}
 {% endfor %}
 ```
 
