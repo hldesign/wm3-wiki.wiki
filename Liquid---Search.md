@@ -1,6 +1,6 @@
 Search template is called `search.tpl`.
 
-To get search query use: 
+To get the search query use: 
 
 ```liquid
 {{ search.query }}
@@ -13,7 +13,7 @@ To show result count use:
 {{ search.pages_count }}
 ```
 
-In that template we have access to the tag `search`. And can loop threw found pages and articles:
+In that template we have access to the tag `search`. And can loop through pages and articles found:
 
 ### Articles ###
 ```liquid
@@ -31,7 +31,7 @@ In that template we have access to the tag `search`. And can loop threw found pa
 {% endfor %}
 ```
 
-We can also use `search.query` the get the search parameter.
+We can also use `search.query` to get the search parameter.
 
 The search form should look something like this:
 
