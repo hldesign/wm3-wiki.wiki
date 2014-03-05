@@ -19,6 +19,12 @@ To log out we need a link like this:
 
 When logged in users can view protected pages if they're assigned to the correct extranet group that the protected page requires.
 
+To redirect user when login use: 
+
+```liquid
+<input type="hidden" name="redirect_to" value="/page-url" />
+```
+
 We can access the logged in user using the `extranet_user` tag. The following attributes is available:
 
 
