@@ -8,15 +8,18 @@ The following code is a skeleton of what will be prepended to the contents of a 
 
 ```
 <div class="wm3-form-notification">
-  <div class="_notification_class_">
+  <div class="_notificationClass_">
     <div class="wm3-form-message">_message_</div>
   </div>
 </div>
 ```
-_notification_class_ - Value: 'wm3notice' or 'wm3alert' depending on the type
-_message_ - Value: 
+* _notificationClass_ - depends on the notification type.
+  * Value: 'wm3notice' or 'wm3alert' 
+* _message_ - Message shown to the user. Has a default value but can be configured in translations.
+  * Default Value: 'Form was sent successfully' or 'Something went wrong, try again'
+  * Translation keys: 'forms.form_sent' and 'forms.not_form_sent'
 
-
+Note: To add a translation, go to 'Settings' / 'Translations' / 'Keys Tab' and add your key here. In the 'Translations Tab' you can set the message.
 
 
 
