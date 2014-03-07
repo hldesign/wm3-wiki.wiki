@@ -1,4 +1,4 @@
-## Form sent notice
+### Form sent notice
 
 After a form being submitted, a notification is generated and prepended to the contents of the form.
 
