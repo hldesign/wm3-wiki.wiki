@@ -2,7 +2,7 @@
 
 After a form being submitted, a notification is generated and prepended to the contents of the form.
 
-There are two types of notifications, notice or alert, depending on the request being successful or not.
+There are two types of notifications, notice and alert, depending on the request being successful or not.
 
 The following code is a skeleton of what will be prepended to the contents of a form, upon its submission.
 
