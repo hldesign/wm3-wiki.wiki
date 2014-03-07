@@ -19,7 +19,7 @@ The following code is a skeleton of what will be prepended to the contents of a 
   * Default Value: 'Form was sent successfully' or 'Something went wrong, try again'
   * Translation keys: 'forms.form_sent' and 'forms.not_form_sent'
 
-Note: To add a translation, go to 'Settings' / 'Translations' / 'Keys Tab' and add your key here. In the 'Translations Tab' you can set the message.
+Note: To add a translation, go to 'Settings' / 'Translations' / 'Keys Tab' and add your key there. In the 'Translations Tab' you can set the message.
 
 
 
