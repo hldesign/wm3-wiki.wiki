@@ -21,5 +21,16 @@ The following code is a skeleton of what will be prepended to the contents of a 
 
 Note: To add a translation, go to 'Settings' / 'Translations' / 'Keys Tab' and add your key there. In the 'Translations Tab' you can set the message.
 
+### Notification Event
 
+Once the notification is appeded to the form, an event 'wm3NotificationsReady' is fired from the document. The following code is an example in coffeescript on how to capture it.
+```
+ if document.addEventListener
+  document.addEventListener 'wm3NotificationsReady', (e)->
+    // do something here
+else
+  // IE8 does not have addEventListner but attachEvent instead
+  document.attachEvent 'wm3NotificationsReady', (e)->
+    // do something here
+```
 
