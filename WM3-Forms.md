@@ -23,7 +23,7 @@ Note: To add a translation, go to 'Settings' / 'Translations' / 'Keys Tab' and a
 
 ### Notification Event
 
-Once the notification is appeded to the form, an event 'wm3NotificationsReady' is fired from the document. The following code is an example in coffeescript on how to capture it.
+Once the notification is appended to the form, an event 'wm3NotificationsReady' is fired from the document. The following code is an example in coffeescript on how to capture it.
 ```
  if document.addEventListener
   document.addEventListener 'wm3NotificationsReady', (e)->
