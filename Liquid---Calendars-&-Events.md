@@ -95,3 +95,25 @@ Below is a list with all the methods we can use with an event object:
 ```
 event.show_end_at  # Returns true if event has both start and end date and they are not in the same day.
 ```
+
+## Advanced ##
+
+Events can be grouped by date, at the moment only events from the current month are available. Grouping events by date will return an array with date/items liquid object for all the days of the month. For example:
+
+```liquid
+{% for date in calendars.events.group_by_date %}
+  <div>{{ date.day }}</div>
+  {% for event in date.items %}
+    <div>{{ event.title }}</div>
+  {% endfor %}
+{% endfor %}
+```
+
+Each date has the following methods:
+```liquid
+date.day     # day of the month
+date.date    # date attribute
+date.today?  # if the date is today
+date.empty?  # if it has items/events or not
+date.items   # in this case the events starting in that date
+```
