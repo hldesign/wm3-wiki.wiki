@@ -86,6 +86,8 @@ The url for single events is `/c/:calendar_url/e/:id`
 {% endfor %}
 ```
 
+**Group by month weeks -** In development
+
 **note**: if a request url has the parameter 'calendar_date', the calendar date will default to its value.
 
 **DateItems -** Each date has the following methods:
