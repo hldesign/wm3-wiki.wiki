@@ -75,7 +75,7 @@ The url for single events is `/c/:calendar_url/e/:id`
 
 ### Events Advanced ###
 
-**Group by month days - ** Events can be grouped by days of the month, at the moment only events from the current month are available directly. Grouping events by month days will return an array with _DateItems_ liquid object for all the days of the month. This is used in an horizontal calendar. For example:
+**Group by month days -** Events can be grouped by days of the month, at the moment only events from the current month are available directly. Grouping events by month days will return an array with _DateItems_ liquid object for all the days of the month. This is used in an horizontal calendar. For example:
 
 ```liquid
 {% for date in calendars.events.group_by_month_days %}
