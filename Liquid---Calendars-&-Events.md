@@ -33,7 +33,7 @@ Template hierarchy:
 
 The url for single events is `/c/:calendar_url/e/:id`
 
-**Calendar events:** To fetch all events that belongs to a calendar use:
+**Calendar events -** To fetch all events that belongs to a calendar use:
 
 ```liquid
 <h2>{% assign my_cal = calendars.my_cal %}</h2>
@@ -42,14 +42,14 @@ The url for single events is `/c/:calendar_url/e/:id`
   <p>{{ event.title }}</p>
 {% endfor %}
 ```
-**Ongoing events:** To only fetch ongoing events use:
+**Ongoing events -** To only fetch ongoing events use:
 
 ```liquid
 {% for event in my_cal.ongoing_events.10 %}
   <p>{{ event.title }}</p>
 {% endfor %}
 ```
-**Upcoming events:** To only fetch upcoming events use:
+**Upcoming events -** To only fetch upcoming events use:
 
 ```liquid
 {% for event in my_cal.upcoming_events.10 %}
@@ -57,7 +57,7 @@ The url for single events is `/c/:calendar_url/e/:id`
 {% endfor %}
 ```
 
-**Ongoing and upcoming events:** To fetch ongoing and upcoming events use:
+**Ongoing and upcoming events -** To fetch ongoing and upcoming events use:
 
 ```liquid
 {% for event in my_cal.ongoing_and_upcoming_events.10 %}
@@ -65,12 +65,36 @@ The url for single events is `/c/:calendar_url/e/:id`
 {% endfor %}
 ```
 
-**All events:** To fetch Events from all calendars, use the same syntax as in the previous examples but replace 'my_cal' with 'calendars'. For example:
+**All events -** To fetch Events from all calendars, use the same syntax as in the previous examples but replace 'my_cal' with 'calendars'. For example:
 
 ```liquid
 {% for event in calendars.ongoing_and_upcoming_events.10 %}
   <p>{{ event.title }}</p>
 {% endfor %}
+```
+
+### Events Advanced ###
+
+**Group by month days - ** Events can be grouped by days of the month, at the moment only events from the current month are available directly. Grouping events by month days will return an array with _DateItems_ liquid object for all the days of the month. This is used in an horizontal calendar. For example:
+
+```liquid
+{% for date in calendars.events.group_by_month_days %}
+  <div>{{ date.day }}</div>
+  {% for event in date.items %}
+    <div>{{ event.title }}</div>
+  {% endfor %}
+{% endfor %}
+```
+
+**note**: if a request url has the parameter 'calendar_date', the calendar date will default to its value.
+
+**DateItems -** Each date has the following methods:
+```liquid
+date.day     # day of the month
+date.date    # date attribute
+date.today?  # if the date is today
+date.empty?  # if it has items/events or not
+date.items   # in this case the events starting in that date
 ```
 
 ### Event Attributes: ###
@@ -94,26 +118,4 @@ Below is a list with all the methods we can use with an event object:
 
 ```
 event.show_end_at  # Returns true if event has both start and end date and they are not in the same day.
-```
-
-## Advanced ##
-
-Events can be grouped by date, at the moment only events from the current month are available. Grouping events by date will return an array with date/items liquid object for all the days of the month. For example:
-
-```liquid
-{% for date in calendars.events.group_by_date %}
-  <div>{{ date.day }}</div>
-  {% for event in date.items %}
-    <div>{{ event.title }}</div>
-  {% endfor %}
-{% endfor %}
-```
-
-Each date has the following methods:
-```liquid
-date.day     # day of the month
-date.date    # date attribute
-date.today?  # if the date is today
-date.empty?  # if it has items/events or not
-date.items   # in this case the events starting in that date
 ```
