@@ -33,7 +33,7 @@ Template hierarchy:
 
 The url for single events is `/c/:calendar_url/e/:id`
 
-To fetch all events that belongs to a calendar use:
+**Calendar events:** To fetch all events that belongs to a calendar use:
 
 ```liquid
 <h2>{% assign my_cal = calendars.my_cal %}</h2>
@@ -42,14 +42,14 @@ To fetch all events that belongs to a calendar use:
   <p>{{ event.title }}</p>
 {% endfor %}
 ```
-To only fetch ongoing events use:
+**Ongoing events:** To only fetch ongoing events use:
 
 ```liquid
 {% for event in my_cal.ongoing_events.10 %}
   <p>{{ event.title }}</p>
 {% endfor %}
 ```
-To only fetch upcoming events use:
+**Upcoming events:** To only fetch upcoming events use:
 
 ```liquid
 {% for event in my_cal.upcoming_events.10 %}
@@ -57,7 +57,7 @@ To only fetch upcoming events use:
 {% endfor %}
 ```
 
-To fetch ongoing and upcoming events use:
+**Ongoing and upcoming events:** To fetch ongoing and upcoming events use:
 
 ```liquid
 {% for event in my_cal.ongoing_and_upcoming_events.10 %}
@@ -65,7 +65,7 @@ To fetch ongoing and upcoming events use:
 {% endfor %}
 ```
 
-To fetch Events from all calendars, use the same syntax as in the previous examples but replace 'my_cal' with 'calendars'. For example:
+**All events:** To fetch Events from all calendars, use the same syntax as in the previous examples but replace 'my_cal' with 'calendars'. For example:
 
 ```liquid
 {% for event in calendars.ongoing_and_upcoming_events.10 %}
@@ -73,7 +73,7 @@ To fetch Events from all calendars, use the same syntax as in the previous examp
 {% endfor %}
 ```
 
-## Attributes: ##
+### Event Attributes: ###
 
 Below is a list with all the attributes we can use with an event object:
 
@@ -88,7 +88,7 @@ event.description
 event.calendar.name
 ```
 
-## Methods: ##
+### Event Methods: ###
 
 Below is a list with all the methods we can use with an event object:
 
