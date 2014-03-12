@@ -51,6 +51,10 @@ BMW
 {% endfor %}
 ```
 
+**Notes**:
+* Names need to be exact match.
+* Names with special characters need to be used inside []. For example, trying to access the välmående column: `lists.player['välmående']`
+
 ## Single rows ##
 
 The url for single rows is `/l/:list_url/:id`.
