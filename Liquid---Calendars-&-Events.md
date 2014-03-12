@@ -73,54 +73,6 @@ The url for single events is `/c/:calendar_url/e/:id`
 {% endfor %}
 ```
 
-### Events Advanced ###
-
-**Group by month days -** Events can be grouped by days of the month, at the moment only events from the current month are available directly. Grouping events by month days will return an array with _DateItems_ liquid object for all the days of the month. This is used in an horizontal calendar. For example:
-
-```liquid
-{% for date in calendars.events.group_by_month_days %}
-  <div>{{ date.day }}</div>
-  {% for event in date.items %}
-    <div>{{ event.title }}</div>
-  {% endfor %}
-{% endfor %}
-```
-
-**Group by month weeks -** In development
-
-```liquid
-<table>
-{% for week_days in calendars.events.group_by_month_weeks %}
-  <tr class="week">
-    {% for date in week_days %}
-      <td class="day">
-        <div class="number">{{ date.day }}</div>
-        <ul class="events">
-          {% for event in date.items %}
-            <li>{{ event.title }}</li>
-          {% endfor %}
-        </ul>
-      </td>
-    {% endfor %}
-  </tr>
-{% endfor %}
-</table>
-```
-
-**Note: if a request url has the parameter 'calendar_date', the calendar date will default to its value.**
-
-**DateItems -** Each date has the following methods:
-```liquid
-date.day               # day of the month
-date.date              # date attribute
-date.today?            # if the date is today
-date.items_empty?      # is items empty?
-date.empty?            # shorter method for 'items_empty?'
-date.items             # in this case the events starting in that date
-date.different_month?  # date does NOT belong to selected month?
-date.selected_month?   # date belongs to selected month?
-```
-
 ### Event Attributes: ###
 
 Below is a list with all the attributes we can use with an event object:
@@ -143,3 +95,76 @@ Below is a list with all the methods we can use with an event object:
 ```
 event.show_end_at  # Returns true if event has both start and end date and they are not in the same day.
 ```
+
+## Calendars & Events Advanced ##
+
+### General ###
+
+**Group by month days -** Events can be grouped by days of the month, at the moment only events from the current month are available directly. Grouping events by month days will return an array with _DateItems_ liquid object for all the days of the month. This is used in an horizontal calendar. For example:
+
+```liquid
+{% for date in calendars.events.group_by_month_days %}
+  <div>{{ date.day }}</div>
+  {% for event in date.items %}
+    <div>{{ event.title }}</div>
+  {% endfor %}
+{% endfor %}
+```
+
+**Group by month weeks -** Events can be grouped by weeks of the month, at the moment only events from the current month are available directly. Grouping events by month weeks will return an array of weeks. Each week has an array with _DateItems_ liquid object for all the days of the week. This is used in an horizontal calendar. For example:
+
+```liquid
+<table>
+{% for week_days in calendars.events.group_by_month_weeks %}
+  <tr class="week">
+    {% for date in week_days %}
+      <td class="day">
+        <div class="number">{{ date.day }}</div>
+        <ul class="events">
+          {% for event in date.items %}
+            <li>{{ event.title }}</li>
+          {% endfor %}
+        </ul>
+      </td>
+    {% endfor %}
+  </tr>
+{% endfor %}
+</table>
+```
+
+**Notes:** 
+* If a request url has the parameter 'calendar_date', the calendar date will default to its value.
+* 'Group by month weeks' will contain weeks starting from the first week of the month, to the last week. Week will include other month days if applicable.
+
+**DateItems -** Each date has the following methods:
+```liquid
+date.day               # day of the month
+date.date              # date attribute
+date.today?            # if the date is today
+date.items_empty?      # is items empty?
+date.empty?            # shorter method for 'items_empty?'
+date.items             # in this case the events starting in that date
+date.different_month?  # date does NOT belong to selected month?
+date.selected_month?   # date belongs to selected month?
+```
+
+### Calendar templates ###
+
+To include a calendar template, use the following:
+```liquid
+<div id="calendar-container">
+  {% graphic_calendar 'calendar_template_name' %}
+</div>
+```
+It is important to specify a selector, in this example an id, in the wrapping html element if you plan on using pagination.
+
+Calendar templates have access to standard liquid methods.
+
+To create navigation buttons use the following:
+```liquid
+<a href="{{ calendar_back_path }}" data-calendar-target="_wrapping_html_selector_">Previous</a>
+<a href="{{ calendar_next_path }}" data-calendar-target="_wrapping_html_selector_">Next</a>
+```
+
+There are some important steps here:
+* Navigation button must have `data-calendar-target` attribute to work and its value must be a valid selector, using the previous example, it should be `#calendar-container`
