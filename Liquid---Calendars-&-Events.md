@@ -167,4 +167,7 @@ To create navigation buttons use the following:
 ```
 
 There are some important steps here:
-* Navigation button must have `data-calendar-target` attribute to work and its value must be a valid selector, using the previous example, it should be `#calendar-container`
+* Navigation button must have `data-calendar-target` attribute to work and its value must be a valid selector, using the previous example, it should be `data-calendar-target="#calendar-container"`
+* The content of data-calendar-target will be replaced by a newly generated calendar template with the chosen month.
+* `calendar_back_path` and `calendar_next_path` are generated based on the current calendar template and the selected date. Next is date + 1 month and previous is date - 1 month.
+
