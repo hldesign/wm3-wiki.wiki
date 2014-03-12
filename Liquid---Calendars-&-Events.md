@@ -88,7 +88,26 @@ The url for single events is `/c/:calendar_url/e/:id`
 
 **Group by month weeks -** In development
 
-**note**: if a request url has the parameter 'calendar_date', the calendar date will default to its value.
+```liquid
+<table>
+{% for week_days in calendars.events.group_by_month_weeks %}
+  <tr class="week">
+    {% for date in week_days %}
+      <td class="day">
+        <div class="number">{{ date.day }}</div>
+        <ul class="events">
+          {% for event in date.items %}
+            <li>{{ event.title }}</li>
+          {% endfor %}
+        </ul>
+      </td>
+    {% endfor %}
+  </tr>
+{% endfor %}
+</table>
+```
+
+**Note: if a request url has the parameter 'calendar_date', the calendar date will default to its value.**
 
 **DateItems -** Each date has the following methods:
 ```liquid
