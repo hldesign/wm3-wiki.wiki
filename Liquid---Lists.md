@@ -52,7 +52,7 @@ BMW
 ```
 
 **Notes**:
-* Names need to be exact match.
+* Names need to be exact match, it is case sensitive.
 * Names with special characters need to be used inside []. For example, trying to access the välmående column: `lists.player['välmående']`
 
 ## Single rows ##
