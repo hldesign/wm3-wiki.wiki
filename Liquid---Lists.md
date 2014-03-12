@@ -66,10 +66,10 @@ The template hierarchy for single list rows are:
 
 To display current list attributes in template use:
 
-`
+```
 {{ list.method_name }}
 {{ list.list_name }}
-`
+```
 
 To display row values in template use:
 
