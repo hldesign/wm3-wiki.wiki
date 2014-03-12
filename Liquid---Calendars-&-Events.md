@@ -92,11 +92,14 @@ The url for single events is `/c/:calendar_url/e/:id`
 
 **DateItems -** Each date has the following methods:
 ```liquid
-date.day     # day of the month
-date.date    # date attribute
-date.today?  # if the date is today
-date.empty?  # if it has items/events or not
-date.items   # in this case the events starting in that date
+date.day               # day of the month
+date.date              # date attribute
+date.today?            # if the date is today
+date.items_empty?      # is items empty?
+date.empty?            # shorter method for 'items_empty?'
+date.items             # in this case the events starting in that date
+date.different_month?  # date does NOT belong to selected month?
+date.selected_month?   # date belongs to selected month?
 ```
 
 ### Event Attributes: ###
