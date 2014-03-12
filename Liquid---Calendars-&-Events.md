@@ -96,7 +96,7 @@ Below is a list with all the methods we can use with an event object:
 event.show_end_at  # Returns true if event has both start and end date and they are not in the same day.
 ```
 
-## Calendars & Events Advanced ##
+## Calendars & Events - Advanced ##
 
 ### General ###
 
