@@ -33,6 +33,13 @@ To loop through available monthly archives
 {% endfor %}
 ```
 
+Get events in archive
+```liquid
+{% for event in archive.events.3 %}
+   {{ event.title }}
+{% endfor %}
+```
+
 ## Events ##
 
 Template hierarchy:
