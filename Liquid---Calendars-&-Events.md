@@ -23,7 +23,7 @@ To fetch a specific calendars we call the calendar url:
 
 We can also use the array syntax: `calendars['my_cal']`.
 
-## Monthly Archive
+### Monthly Archive
 
 ```liquid
 {% for archive in calendars.monthly_archive %}
