@@ -25,6 +25,8 @@ We can also use the array syntax: `calendars['my_cal']`.
 
 ### Monthly Archive
 
+To loop through available monthly archives
+
 ```liquid
 {% for archive in calendars.monthly_archive %}
    <a href="{{ archive.url }}">{{ archive.month }} {{ archive.year }}</a>
