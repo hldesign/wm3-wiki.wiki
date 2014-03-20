@@ -42,7 +42,7 @@ Get events in archive
 
 ### Exporting Calendars
 
-WM3 events can now be exported. It can be downloaded as an .ics file (iCalendar) or the link itself can be used if the user calendar application supports calendars by url, for example google calendar supports at it will periodically synchronise the events.
+WM3 events can now be exported. It can be downloaded as an .ics file (iCalendar) or the link itself can be used if the user calendar application supports calendars by url, for example google calendar supports and it will periodically synchronise the events.
 
 To get the url, use the following liquid methods:
 
