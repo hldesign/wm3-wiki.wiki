@@ -40,6 +40,17 @@ Get events in archive
 {% endfor %}
 ```
 
+### Exporting Calendars
+
+WM3 events can now be exported. It can be downloaded as an .ics file (iCalendar) or the link itself can be used if the user calendar application supports calendars by url, for example google calendar supports at it will periodically synchronise the events.
+
+To get the url, use the following liquid methods:
+
+```liquid
+<p>{{ calendars.ics_url }}</p>       # events from all calendars
+<p>{{ calendars.name.ics_url }}</p>  # events from calendar with that name
+```
+
 ## Events ##
 
 Template hierarchy:
