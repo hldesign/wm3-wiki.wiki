@@ -112,7 +112,20 @@ event.start_at
 event.end_at
 event.preview
 event.description
-event.calendar.name
+```
+
+The following will return the calendar for that specific event:
+```
+event.calendar
+```
+The returned calendar object is the same as `calendars.calendar_name`, thus calendar attributes and methods can be used. For example:
+```
+calendar.name
+calendar.events
+calendar.ongoing_events
+calendar.upcoming_events
+calendar.ongoing_and_upcoming_events
+calendar.monthly_archive
 ```
 
 ### Event Methods: ###
