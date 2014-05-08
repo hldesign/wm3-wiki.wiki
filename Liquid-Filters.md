@@ -8,7 +8,8 @@
 {% assign people_named_test = people | select: 'last_name','test' %}
 
 # The property departments for each person returns an array with Department objects.
-# To filter all people that belong to department named 'Developers', we need to pass an extra parameter.
+# To filter all people that belong to department named 'Developers', we need to pass 
+# an extra parameter.
 {% assign developers = people | select: 'departments','name','Developers' %}
 
 ```
