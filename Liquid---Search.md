@@ -11,6 +11,7 @@ To show result count use:
 ```liquid
 {{ search.articles_count }}
 {{ search.pages_count }}
+{{ search.files_count }}
 ```
 
 In that template we have access to the tag `search`. And can loop through pages and articles found:
@@ -28,6 +29,13 @@ In that template we have access to the tag `search`. And can loop through pages 
 {% for page in search.pages %}
  {{ page.title }}
  {{ page.excerpt }}
+{% endfor %}
+```
+
+### Files ###
+```liquid
+{% for file in search.files %}
+ <a href="{{ file.url }}">{{ file.pretty_name }}</a>
 {% endfor %}
 ```
 
