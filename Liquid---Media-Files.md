@@ -1,7 +1,7 @@
 We can fetch all files that's located in a directory using liquid.
 
 ```liquid
-{% for file in media['images'] %}
+{% for file in media[folder_id] %}
   <li>
     {{ file.url }}
   </li>
