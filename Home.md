@@ -9,5 +9,5 @@
 * [Liquid - Calendars & Events](Liquid - Calendars & Events)
 * [Liquid - Media Files](Liquid - Media Files)
 * [Liquid - Newsletters](Liquid - Newsletters)
-* [Liquid - Tags(pages)](Liquid - Tags)
+* [Liquid - Tags(pages)](Liquid-Tags)
 * [WM3 - Forms](WM3-Forms)
