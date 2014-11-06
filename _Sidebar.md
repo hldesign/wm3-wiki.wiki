@@ -1,2 +1,2 @@
 ### Webshop - Liquid
-* [Groups](Webshop:Groups)
+* [Groups](Groups)
