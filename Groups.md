@@ -32,7 +32,10 @@ The following list represent the available methods for the group:
 .has_active_ancestor? # true if an ancestor of this group is active
 .has_active_parent?   # same as `has_active_ancestor?`
 .active_or_ancestor?  # true if is active or is an ancestor of the active group. Same as `group.active? || group.has_active_child?`
-
-
-
+.children             # returns array with the children of the group
+.tree                 # same as `children` but will preload all descendants
+.descendants          # same as tree
+.products             # returns array with products that belongs to the group
+.root                 # returns the root of this group's tree.
+.sub_root             # checks the group tree and returns the ancestor on the second level
 ```
