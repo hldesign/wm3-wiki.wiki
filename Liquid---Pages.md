@@ -25,3 +25,15 @@ You can check if an editable has content or not using:
 ```
 
 The above will return `true` or `false`.
+
+
+## Ancestors & Breadcrumbs ##
+Ancestors can be retrieved from a page by using the `ancestors` method. 
+
+Here is an example to get the current page breadcrumbs:
+```liquid
+{% for ancestor in page.ancestors %}
+  <span>\ {{ ancestor.title }}</span>
+{% endfor %}
+<span>\ {{ page.title }}</span>
+```
