@@ -7,7 +7,7 @@
 ## Templates
 
 ### Lost Password request
-Lost password form with email address field `email`   
+Lost password form with email address field `customer[email]`   
 Template name: `customer.lost_password`  
 Template type: `Webshop`
 
