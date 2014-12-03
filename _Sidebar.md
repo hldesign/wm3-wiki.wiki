@@ -1,5 +1,5 @@
 ### Liquid
-* [Liquid Filters](Liquid-Filters)
+* [Filters](Liquid-Filters)
 
 ### Webshop
 * [Customers](Customers)
