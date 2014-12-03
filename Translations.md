@@ -1,6 +1,7 @@
 # Translations
 
 ```liquid
+invalid_login              # alert: invalid login credentials
 instructions_sent          # notice: instruction for password reset have been sent to customer email.
 password_updated           # notice: password updated.
 unknown_email              # alert: email address does not match any customer.
