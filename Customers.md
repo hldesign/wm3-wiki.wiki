@@ -24,16 +24,16 @@ Lost password form with email address field `customer[email]`
 Template name: `customer.lost_password`  
 Template type: `Webshop`
 
-### Password reset
+### Reset Password
 Email url points here.   
 Input fields `customer[password]`and `customer[password_confirmation]` are required.  
-Template name: `customer.password_reset`  
+Template name: `customer.reset_password`  
 Template type: `Webshop`
 
-### Customer login
+### Login
 Template name: `customer.login`  
 Template type: `Webshop`
 
-### Customer register
+### Register
 Template name: `customer.register`  
 Template type: `Webshop`
