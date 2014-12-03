@@ -49,3 +49,6 @@ subject      # If is present, email subject will be `default_form_subject - subj
 wm3_from     # If is present and has a valid email syntax, the email "reply to" header will equal the value
 wm3_to       # If is present and has a valid email syntax, a copy of the email will be sent to its value.
 ```
+
+### Form Templates
+See [Mailer Templates](MailerTemplates)
