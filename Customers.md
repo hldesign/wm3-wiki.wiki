@@ -6,13 +6,15 @@ full_name
 first_name
 last_name
 email
-register_url           # Url for customer registration
-login_url              # Url for customer login
-logout_url             # Url for customer logout
-lost_password_url      # Url for customer lost password
-present?               # checks if the customer exists/ is logged in.
-exists?                # does the same as present?
-logged_in?             # does the same as present?
+register_url             # Url for customer registration
+login_url                # Url for customer login
+logout_url               # Url for customer logout
+lost_password_url        # Url for customer lost password
+reset_password_url       # Url for customer reset/change password
+edit_lost_password_url   # does the same as reset_password_url
+present?                 # checks if the customer exists/ is logged in.
+exists?                  # does the same as present?
+logged_in?               # does the same as present?
 ```
 
 ## Templates
