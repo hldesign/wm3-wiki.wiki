@@ -37,3 +37,12 @@ else
 ### Form data
 Upon a successful submission of a form, the browser gets redirected back to the page. The form params that were submitted can be accessed in liquid with `flash.form_data`. To access the value of a field with name of `E-mail` the following can be used `flash.form_data['E-mail']`
 
+
+### Special Fields
+A form can have the following special fields:
+```
+subject      # If is present, email subject will be `default_form
+_subject - subject`
+wm3_from     # If is present and has a valid email syntax, the email "reply to" header will equal the value
+wm3_to       # If is present and has a valid email syntax, a copy of the email will be sent to its value.
+```
