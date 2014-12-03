@@ -2,6 +2,17 @@
 
 ## Liquid
 ```liquid
+full_name
+first_name
+last_name
+email
+register_url           # Url for customer registration
+login_url              # Url for customer login
+logout_url             # Url for customer logout
+lost_password_url      # Url for customer lost password
+present?               # checks if the customer exists/ is logged in.
+exists?                # does the same as present?
+logged_in?             # does the same as present?
 ```
 
 ## Templates
