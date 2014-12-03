@@ -1,4 +1,7 @@
-### Webshop - Liquid
+### Liquid
+* [Liquid Filters](Liquid-Filters)
+
+### Webshop
 * [Customers](Customers)
 * [Groups](Groups)
 * [Products](Products)
