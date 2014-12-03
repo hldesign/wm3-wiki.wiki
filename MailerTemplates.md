@@ -1,5 +1,32 @@
 # Mailer Templates
 
+### WM3 Forms
+Template name: whatever you want  
+Template type: `Mailer (System)`
+
+Liquid methods:
+```liquid
+site            # Site liquid drop
+locale          # Form locale
+subject         # Email subject
+form_data       # Form data
+```
+Example:
+```
+<!DOCTYPE html>
+<html lang="{{ locale }}">
+  <head>
+    <meta charset="utf-8">
+  </head>
+  <body>
+    <h2>{{ subject }}</h2>
+    {% for field in form_data %}
+      <p>{{ field[0] }}: {{ field[1] | join: ', ' }}</p>
+    {% endfor %}
+  </body>
+</html>
+```
+
 ### Password reset
 Template name: `password_reset`  
 Template type: `Mailer (System)`
