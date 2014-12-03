@@ -34,9 +34,13 @@ else
     // do something here
 ```
 
-### Form data
+### Liquid
+
 Upon a successful submission of a form, the browser gets redirected back to the page. The form params that were submitted can be accessed in liquid with `flash.form_data`. To access the value of a field with name of `E-mail` the following can be used `flash.form_data['E-mail']`
 
+The form url/action is also available through: `flash.form`.
+
+And finally, by using `flash.notice` and/or `flash.alert` the error and notice messages from the form can be accessed.
 
 ### Special Fields
 A form can have the following special fields:
