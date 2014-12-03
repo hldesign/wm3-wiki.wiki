@@ -1,6 +1,13 @@
 ## Liquid Filters ##
 
-### Array Filters ###
+### Fallback
+The fallback filter can be used to print a variable value if it is defined else print a default value.   
+For example, we can replace:   
+`{% if customer.full_name %}{{ customer.full_name }}{% else %}Mr. Anonymous{% endif %}`   
+with:   
+`{{ customer.full_name | fallback: 'Mr. Anonymous'}}`
+
+### Array ###
 
 `select` - returns a new array consisting of entries for which the statement returns true.
 ```
