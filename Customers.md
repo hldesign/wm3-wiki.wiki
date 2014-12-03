@@ -12,7 +12,8 @@ Template name: `customer.lost_password`
 Template type: `Webshop`
 
 ### Password reset
-Email url points here. `customer[password]`and `customer[password_confirmation]` are required.  
+Email url points here.   
+Input fields `customer[password]`and `customer[password_confirmation]` are required.  
 Template name: `customer.password_reset`  
 Template type: `Webshop`
 
