@@ -43,7 +43,7 @@ The form url/action is also available through: `flash.form`.
 And finally, by using `flash.notice` and/or `flash.alert` the error and notice messages from the form can be accessed.
 
 ### Special Fields
-A form can have the following special fields:
+A form can have the following special fields with the following names:
 ```
 subject      # If is present, email subject will be `default_form
 _subject - subject`
