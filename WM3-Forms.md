@@ -45,8 +45,7 @@ And finally, by using `flash.notice` and/or `flash.alert` the error and notice m
 ### Special Fields
 A form can have the following special fields with the following names:
 ```
-subject      # If is present, email subject will be `default_form
-_subject - subject`
+subject      # If is present, email subject will be `default_form_subject - subject`
 wm3_from     # If is present and has a valid email syntax, the email "reply to" header will equal the value
 wm3_to       # If is present and has a valid email syntax, a copy of the email will be sent to its value.
 ```
