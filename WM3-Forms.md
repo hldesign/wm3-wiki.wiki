@@ -51,4 +51,5 @@ wm3_to       # If is present and has a valid email syntax, a copy of the email w
 ```
 
 ### Form Templates
+The template select field in form create/edit will only show up if a mailer template exists.
 See [Mailer Templates](MailerTemplates)
