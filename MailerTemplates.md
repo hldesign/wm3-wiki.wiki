@@ -2,7 +2,7 @@
 
 ### Password reset
 Template name: `password_reset`  
-Template type: `Mailer(System)`
+Template type: `Mailer (System)`
 
 Liquid methods:
 ```liquid
