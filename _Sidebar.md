@@ -1,4 +1,5 @@
 ### Liquid
+* [Blocks](Liquid-Blocks)
 * [Filters](Liquid-Filters)
 
 ### Webshop
