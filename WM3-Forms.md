@@ -44,7 +44,8 @@ flash.notice        # Form notice messages.
 flash.alert         # Form error messages.
 ```
 
-**User submitted data**   
+**User submitted data**  
+ 
 User submitted data is not available by default. To access the data, a special input field must be sent with the form.  
 
 Input field name: `wm3_form_data`   
