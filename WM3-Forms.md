@@ -34,13 +34,27 @@ else
     // do something here
 ```
 
-### Liquid
+### Submitted data - Liquid
+Upon a successful submission of a form, the browser gets redirected back to the page. Through liquid, the following information can be retrieved from the form.
 
-Upon a successful submission of a form, the browser gets redirected back to the page. The form params that were submitted can be accessed in liquid with `flash.form_data`. To access the value of a field with name of `E-mail` the following can be used `flash.form_data['E-mail']`
+**Standard data**     
+```liquid
+flash.form          # The form url/action
+flash.notice        # Form notice messages.
+flash.alert         # Form error messages.
+```
 
-The form url/action is also available through: `flash.form`.
+**User submitted data**   
+User submitted data is not available by default. To access the data, a special input field must be sent with the form.  
 
-And finally, by using `flash.notice` and/or `flash.alert` the error and notice messages from the form can be accessed.
+Input field name: `wm3_form_data`   
+Input field value: `flash` or `params`.
+
+If it is set to `flash` the form params that were submitted can be accessed in liquid with `flash.form_data`. To access the value of a field with name of `E-mail` the following can be used `flash.form_data['E-mail']`.
+
+If it is set to `params` the form paras that were submitted can be accessed in liquid with `request.params`. To access the value of a field with name of `E-mail` the following can be used `request.params['E-mail']`.
+
+IMPORTANT!: Flash should NOT BE used if the user can submit a lot of data. Make sure to test it before using. Using params will show all user submitted data in the url, so be careful with sensitive data, for example password fields.
 
 ### Special Fields
 A form can have the following special fields with the following names:
