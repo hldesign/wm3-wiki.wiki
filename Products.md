@@ -37,3 +37,25 @@ offset.5.paginate           # Products for current page. Skips first 5 and shows
 offset.5.limit.10.paginate  # Products for current page. Skips first 5 and shows 10 per page
 page                        # Current page number
 ```
+
+### ProductDrop (single)
+
+
+```liquid
+id                  # Unique database Identifier
+name
+short_description   # Wysiwyg
+description         # Wysiwyg
+master              # VariantDrop
+images              # Array with ProductImageDrop(s)
+first_image         # ProductImageDrop or nil if does not exist.
+price               # Price for master variant
+url                 # Path for the product
+has_variants?       # True or false
+variants            # Array with VariantDrop
+option_types        # Array with OptionTypeDrop
+options             # Same as `option_types`
+properties          # Array with PropertyDrop
+relation_foo        # Array with ProductDrop representing the products of foo relation
+property_bar        # PropertyDrop representing the property with the name bar
+```
