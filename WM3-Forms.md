@@ -57,6 +57,8 @@ If it is set to `params` the form paras that were submitted can be accessed in l
 
 IMPORTANT!: Flash should NOT BE used if the user can submit a lot of data. Make sure to test it before using. Using params will show all user submitted data in the url, so be careful with sensitive data, for example password fields.
 
+NOTE: `flash` data is only available after the redirect. If the page is reloaded, this data will be lost. If you wish to have the data persist upon reload, use `params` instead.
+
 ### Special Fields
 A form can have the following special fields with the following names:
 ```
