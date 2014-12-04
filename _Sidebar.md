@@ -10,5 +10,7 @@
 * [Campaigns](Campaigns)
 * [Customers](Customers)
 * [Groups](Groups)
+* [Orders](Orders)
+* [Order Items](OrderItems)
 * [Products](Products)
 * [Translations](Translations)
