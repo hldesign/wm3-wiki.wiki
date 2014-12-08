@@ -1,5 +1,6 @@
 # Translations
 
+Customer/User:
 ```liquid
 require_login              # alert: requires customer to be logged in to access this page.
 invalid_login              # alert: invalid login credentials
