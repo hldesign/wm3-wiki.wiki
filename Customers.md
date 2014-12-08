@@ -13,9 +13,8 @@ update_url               # Url for customer profile update
 lost_password_url        # Url for customer lost password
 reset_password_url       # Url for customer reset/change password
 edit_lost_password_url   # does the same as reset_password_url
-present?                 # checks if the customer exists/ is logged in.
-exists?                  # does the same as present?
-logged_in?               # does the same as present?
+exists?                  # checks if the customer exists/ is logged in.
+logged_in?               # does the same as exists?
 ```
 
 ## Templates
