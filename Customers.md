@@ -9,6 +9,7 @@ email
 register_url             # Url for customer registration
 login_url                # Url for customer login
 logout_url               # Url for customer logout
+update_url               # Url for customer profile update
 lost_password_url        # Url for customer lost password
 reset_password_url       # Url for customer reset/change password
 edit_lost_password_url   # does the same as reset_password_url
