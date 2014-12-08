@@ -2,6 +2,7 @@
 
 Customer/User:
 ```liquid
+profile_saved              # notice: profile was updated successfully 
 require_login              # alert: requires customer to be logged in to access this page.
 invalid_login              # alert: invalid login credentials
 instructions_sent          # notice: instruction for password reset have been sent to customer email.
