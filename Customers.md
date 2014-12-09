@@ -26,7 +26,7 @@ Template type: `Webshop`
 Form action: `customer.lost_password_url`       
 Form fields:
 ```
-customer[email]
+customer[email]          # Required
 ```
 
 ### Reset Password
@@ -36,8 +36,8 @@ Template type: `Webshop`
 Form action: `customer.reset_password_url`       
 Form fields: 
 ```
-customer[password]
-customer[password_confirmation]
+customer[password]                  # Required
+customer[password_confirmation]     # Required
 ```
 
 ### Login
@@ -46,8 +46,8 @@ Template type: `Webshop`
 Form action: `customer.login_url`       
 Form fields: 
 ```
-customer[email]
-customer[password]
+customer[email]            # Required
+customer[password]         # Required
 ```    
 
 ### Register
@@ -56,9 +56,21 @@ Template type: `Webshop`
 Form action: `customer.register_url`    
 Form fields: 
 ```
+customer[email]                   # Required
+customer[password]                # Required
+customer[password_confirmation]   # Required
+```
+
+### Update profile
+This one is special, the form does not require to be in a named template, it can be added to any page, allowing further page template customisation.   
+Form action: `customer.update_url`    
+Form fields: 
+```
 customer[email]
+customer[first_name]
+customer[last_name]
+customer[current_password]         # Required if changing the password
 customer[password]
 customer[password_confirmation]
 ```
 
-### 
