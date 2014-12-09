@@ -59,3 +59,6 @@ properties          # Array with PropertyDrop
 relation_foo        # Array with ProductDrop representing the products of foo relation
 property_bar        # PropertyDrop representing the property with the name bar
 ```
+
+### Variants
+See [Variants](Variants)
