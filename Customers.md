@@ -23,7 +23,7 @@ logged_in?               # does the same as exists?
 Lost password form with email address field `customer[email]`   
 Template name: `customer.lost_password`  
 Template type: `Webshop`  
-Form fields: 
+Form fields:
 ```
 customer[email]
 ```
