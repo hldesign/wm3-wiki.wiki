@@ -9,4 +9,4 @@ flash.notice        # Form notice messages.
 flash.alert         # Form error messages.
 ```
 
-Each of the previous methods can return a string or an array, depending on the actions and errors.
+Each of the previous methods can return a string or an array, depending on the actions and errors. An example of code that would work in any of these cases would be: `<p>{{ flash.alert | join: '</p><p>' }}</p>`
