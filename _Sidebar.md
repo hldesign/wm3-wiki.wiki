@@ -3,6 +3,7 @@
 * [Filters](Liquid-Filters)
 
 ### WM3
+* [Flash Messages](FlashMessages)
 * [Forms](WM3-Forms)
 * [Mailer Templates](MailerTemplates)
 
