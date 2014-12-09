@@ -2,7 +2,7 @@
 
 ## Liquid
 
-### VariantDrop (single)
+### VariantDrop
 
 ```liquid
 id                # Unique database Identifier
@@ -15,4 +15,13 @@ option_values     # Array with OptionValueDrop(s)
 images            # Array with ProductImageDrop(s)
 first_image       # ProductImageDrop or nil if does not exist.
 in_stock?         # Boolean, true or false
+```
+
+### StockItemDrop
+
+```liquid
+quantity            # Number
+backorderable       # Boolean: true or false
+backorder_message   # Non translated backorder message
+in_stock?           # Boolean: true or false
 ```
