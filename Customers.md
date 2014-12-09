@@ -26,9 +26,9 @@ Template type: `Webshop`
 
 ### Reset Password
 Email url points here.   
-Input fields `customer[password]`and `customer[password_confirmation]` are required.  
 Template name: `customer.reset_password`  
 Template type: `Webshop`
+Input fields `customer[password]` and `customer[password_confirmation]` are required.  
 
 ### Login
 Template name: `customer.login`  
@@ -37,3 +37,4 @@ Template type: `Webshop`
 ### Register
 Template name: `customer.register`  
 Template type: `Webshop`
+Input fields `customer[email]`, `customer[password]` and `customer[password_confirmation]` are required.  
