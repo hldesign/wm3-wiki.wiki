@@ -2,7 +2,7 @@
 
 ## Liquid
 
-### OrderDrop
+### Order
 ```liquid
 number           # Order number
 item_total       # Order items total cost
@@ -14,7 +14,7 @@ order_items      # Array with OrderItemDrop
 campaign         # CampaignDrop
 ```
 
-### CartDrop
+### Cart
 CartDrop extends all functionality of an OrderDrop.
 
 ```liquid
