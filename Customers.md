@@ -22,7 +22,7 @@ logged_in?               # does the same as exists?
 ### Lost Password request
 Lost password form with email address field `customer[email]`   
 Template name: `customer.lost_password`  
-Template type: `Webshop`
+Template type: `Webshop`  
 Form fields: 
 ```
 customer[email]
@@ -31,7 +31,7 @@ customer[email]
 ### Reset Password
 Email url points here.   
 Template name: `customer.reset_password`  
-Template type: `Webshop`
+Template type: `Webshop`    
 Form fields: 
 ```
 customer[password]
@@ -40,11 +40,16 @@ customer[password_confirmation]
 
 ### Login
 Template name: `customer.login`  
-Template type: `Webshop`
+Template type: `Webshop`    
+Form fields: 
+```
+customer[email]
+customer[password]
+```    
 
 ### Register
 Template name: `customer.register`  
-Template type: `Webshop`  
+Template type: `Webshop`    
 Form fields: 
 ```
 customer[email]
