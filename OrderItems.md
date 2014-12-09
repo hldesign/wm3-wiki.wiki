@@ -9,8 +9,8 @@ amount
 quantity
 url
 name
-product              # ProductDrop
-variant              # VariantDrop
+product                 # ProductDrop
+variant                 # VariantDrop
 sku
 unit_price
 original_unit_price
