@@ -5,6 +5,7 @@
 ### WM3
 * [Flash Messages](FlashMessages)
 * [Forms](WM3-Forms)
+* [Page Templates](PageTemplates)
 * [Mailer Templates](MailerTemplates)
 
 ### Webshop
