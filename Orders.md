@@ -12,6 +12,8 @@ item_count       # Number of items
 campaign_code
 order_items      # Array with OrderItemDrop
 campaign         # CampaignDrop
+campaign?        # Boolean: true or false
+has_campaign?    # Alias for campaign?
 ```
 
 ### Cart
