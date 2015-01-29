@@ -43,6 +43,6 @@ old_quantity
 new_quantity
 quantity
 ```
-Example:  
+Translation example:  
 `%{sku}: The quantity was changed from %{old_quantity} to %{new_quantity} due to stock availability`
 
