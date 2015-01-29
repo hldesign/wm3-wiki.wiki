@@ -29,7 +29,8 @@ shipping_methods     # Array with ShippingMethodDrop
 
 ## Webshop - Order notifications
 
-### Quantity removed
+### Quantity removed - alert
+
 Occurence: When the quantity of a product added to the cart exceeds the stock quantity. For non backorderable products.    
 Translation key: `quantity_removed`    
 Type: alert    
@@ -45,4 +46,24 @@ quantity
 ```
 Translation example:  
 `%{sku}: The quantity was changed from %{old_quantity} to %{new_quantity} due to stock availability`
+
+
+### Product backordered message - warning
+
+Occurence: When the quantity of a product added to the cart exceeds the stock quantity. For backorderable products.    
+Translation key: `product_backordered_message`    
+Type: warning    
+Available params: 
+```
+sku
+id
+variant_id
+quantity
+available_quantity
+out_of_stock_message
+delivery_time_in_stock
+delivery_time_out_of_stock
+```
+Translation example:  
+`The product is not available in stock. Estimated delivery time: %{delivery_time_out_of_stock}.`
 
