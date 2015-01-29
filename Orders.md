@@ -32,6 +32,7 @@ shipping_methods     # Array with ShippingMethodDrop
 ### Quantity removed
 Occurence: When the quantity of a product added to the cart exceeds the stock quantity. For non backorderable products.    
 Translation key: `quantity_removed`    
+Type: alert    
 Available params: 
 ```
 sku
