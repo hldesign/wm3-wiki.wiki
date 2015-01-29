@@ -27,7 +27,9 @@ checkout_url         # Checkout path
 shipping_methods     # Array with ShippingMethodDrop
 ```
 
-## Webshop - Order notifications
+# Webshop - Order notifications
+
+## Notification messages
 
 ### Quantity removed - alert
 
@@ -67,3 +69,37 @@ delivery_time_out_of_stock
 Translation example:  
 `The product is not available in stock. Estimated delivery time: %{delivery_time_out_of_stock}.`
 
+## Liquid
+
+Notifications:
+```liquid
+cart.notifications.by_type           # { 'warning' => [ n1, ... ], 'alert' => [ ... ], ... }
+cart.notifications.by_variant_id     # { 45 => { 'warning' => [ n1, ... ], ... }, 78 => ... }
+cart.notifications.by_order_item_id  # { 4353 => { 'warning' => [ n1, ... ], ... }, 5356 => ... }
+```
+Message:
+```liquid
+notification.message   # translated message
+n.sku                  # attribute 'sku'
+n.out_of_stock_message # attribute 'out_of_stock_message'
+n.attr1                # attribute 'attr1'
+...
+```
+
+Example:
+```liquid
+{% assign notifications = cart.notifications.by_variant_id %}
+
+{% for n in notifications[item.variant_id].warning %}
+  <p class="warning">{{ n.message }}</p>
+{% endfor %}
+
+# or 
+
+{% for type in notifications[item.variant_id] %}
+  {% for n in type[1] %}
+    <p class="{{type[0]}}">{{ n.message }}</p>
+  {% endfor %}
+{% endfor %}
+
+```
