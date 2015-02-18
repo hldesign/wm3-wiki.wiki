@@ -35,5 +35,26 @@ Liquid methods:
 ```liquid
 site                 # Site liquid drop
 customer             # Customer liquid drop
-lost_password_url    # String - url for lost password, contains verification token
+lost_password_url    # String - url for lost password, contains lost password token
+```
+
+### Welcome
+Template name: `welcome`  
+Template type: `Mailer (System)`
+
+Liquid methods:
+```liquid
+site                 # Site liquid drop
+customer             # Customer liquid drop
+welcome_url          # String - url for welcome url, contains verification token
+```
+
+### Pending approval
+Template name: `pending_approval`  
+Template type: `Mailer (System)`
+
+Liquid methods:
+```liquid
+site                 # Site liquid drop
+customer             # Customer liquid drop
 ```
