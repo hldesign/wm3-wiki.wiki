@@ -69,6 +69,14 @@ delivery_time_out_of_stock
 Translation example:  
 `The product is not available in stock. Estimated delivery time: %{delivery_time_out_of_stock}.`
 
+### Payment errors - alert
+
+```
+invalid_payment_settings     # Payment settings were not configured properly
+invalid_order_configuration  # Something went wrong with the order or payment that prevented the checkout to proceed
+invalid_klarna_request       # Something went wrong with klarna request/answer
+```
+
 ## Liquid
 
 Notifications:
