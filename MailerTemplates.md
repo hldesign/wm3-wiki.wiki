@@ -58,3 +58,16 @@ Liquid methods:
 site                 # Site liquid drop
 customer             # Customer liquid drop
 ```
+
+
+### Order confirmation
+Template name: `order_confirmation`  
+Template type: `Mailer (System)`
+
+Liquid methods:
+```liquid
+site          # Site liquid drop
+customer      # Customer liquid drop. Can be nil if guest customer.
+order         # Order liquid drop
+```
+
