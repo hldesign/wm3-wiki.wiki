@@ -49,6 +49,17 @@ customer             # Customer liquid drop
 welcome_url          # String - url for welcome url, contains verification token
 ```
 
+### Invitation
+Template name: `invitation`  
+Template type: `Mailer (System)`
+
+Liquid methods:
+```liquid
+site                 # Site liquid drop
+customer             # Customer liquid drop
+invitation_url       # String - url for lost password, contains lost password token
+```
+
 ### Pending approval
 Template name: `pending_approval`  
 Template type: `Mailer (System)`
@@ -70,4 +81,3 @@ site          # Site liquid drop
 customer      # Customer liquid drop. Can be nil if guest customer.
 order         # Order liquid drop
 ```
-
