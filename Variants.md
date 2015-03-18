@@ -32,3 +32,25 @@ backorderable       # Boolean: true or false
 backorder_message   # Non translated backorder message
 in_stock?           # Boolean: true or false
 ```
+
+### PricesDrop
+
+```liquid
+current             # PriceDrop for current customer price list price.
+default             # PriceDrop for default price list price.
+recommended         # PriceDrop for recommended price list price.
+sale                # PriceDrop for customer ongoing sales price.
+```
+
+### PriceDrop
+
+```liquid
+id                  # Returns the price id
+include_tax         # Does the price include taxes?
+include_tax?        # Does the price include taxes?
+present?            # Does the price exist?       
+exists?             # Does the price exist?
+amount              # Returns the amount based on the customer seeing taxes or not.
+pre_tax_amount      # Returns the amount without taxes.
+after_tax_amount    # Returns the amount with taxes.
+```
