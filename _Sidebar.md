@@ -15,5 +15,6 @@
 * [Orders](Orders)
 * [Order Items](OrderItems)
 * [Products](Products)
+* [Store](Store)
 * [Variants](Variants)
 * [Translations](Translations)
