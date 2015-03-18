@@ -14,7 +14,7 @@
 * [Groups](Groups)
 * [Orders](Orders)
 * [Order Items](OrderItems)
-* [PriceLists](PriceLists)
+* [Price Lists](PriceLists)
 * [Products](Products)
 * [Store](Store)
 * [Variants](Variants)
