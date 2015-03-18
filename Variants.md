@@ -9,9 +9,9 @@ id                # Unique database Identifier
 sku               # Stock Keeping Unit (article number)
 is_master?        # Boolean, true or false
 master?           # Boolean, true or false
-prices            # Returns PricesDrop. See bellow.
+prices            # Returns PricesDrop. See below.
 price             # Variant price for current user
-stock_item        # StockItemDrop. See bellow.
+stock_item        # StockItemDrop. See below.
 stock             # alias for stock_item
 properties        # Array with PropertyDrop(s)
 option_values     # Array with OptionValueDrop(s)
