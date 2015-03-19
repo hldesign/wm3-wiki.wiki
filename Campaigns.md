@@ -1,6 +1,38 @@
 # Webshop - Campaigns
 
-## Liquid
+## Campaign pages
+
+### All
+url: `/catalog/campaigns`       
+template: `campaigns.ws`      
+
+### Template methods
+
+```liquid
+sales         # Array<CampaignDrop>. Ongoing sales campaigns for customer/guest.
+sales?        # Boolean. Any sales?
+```
+
+### Single
+For a campaign to be visible in this page, it needs to be the following requirements:   
+```
+Is a sale campaign (no code).
+Is an ongoing campaign (start date lesser than now and either no end date or end date greater that now.)
+Is accessible to the customer (check campaign groups).
+Has an url and the url matches the request.
+Is visible in the site.
+```
+
+url: `/catalog/campaigns/:campaign_url`      
+default_template: `campaigns.single.ws`      
+
+```liquid
+campaign      # CampaignDrop for current campaign
+seo           # SeoDrop for current campaign   
+```
+
+
+## Liquid Drops
 
 CampaignDrop (single)
 ```liquid
