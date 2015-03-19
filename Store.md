@@ -11,6 +11,7 @@ recommended_price_list  # PriceListDrop. Store recommended price list.
 payment_method          # PaymentMethodDrop. Store payment method
 sales                   # Array<CampaignDrop>. Ongoing sales campaigns for customer/guest.
 sales?                  # Boolean. Any sales?
+campaigns_url           # Path to the campaigns page.
 ```
 
 ## CurrencyDrop
