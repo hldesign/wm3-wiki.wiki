@@ -49,7 +49,8 @@ description         # Wysiwyg
 master              # VariantDrop
 images              # Array with ProductImageDrop(s)
 first_image         # ProductImageDrop or nil if does not exist.
-price               # Price for master variant
+price               # shortcut for master.price
+prices              # shortcut for master.prices
 url                 # Path for the product
 has_variants?       # True or false
 variants            # Array with VariantDrop
