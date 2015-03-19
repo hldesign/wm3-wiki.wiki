@@ -47,4 +47,7 @@ code              # The campaign code, if it has one
 include_guests    # True or false.
 present?          # True or false.
 exists?           # True or false.
+url               # Path to the campaign's page
+default_url       # Url set in campaign's admin form.
+products          # ProductsDrop. Campaign´s products
 ```
