@@ -6,7 +6,7 @@
 url: `/catalog/campaigns`       
 template: `campaigns.ws`      
 
-### Template methods
+**Template methods**
 
 ```liquid
 sales         # Array<CampaignDrop>. Ongoing sales campaigns for customer/guest.
@@ -14,6 +14,9 @@ sales?        # Boolean. Any sales?
 ```
 
 ### Single
+url: `/catalog/campaigns/:campaign_url`      
+default_template: `campaigns.single.ws`    
+
 For a campaign to be visible in this page, it needs to be the following requirements:   
 ```
 Is a sale campaign (no code).
@@ -21,10 +24,9 @@ Is an ongoing campaign (start date lesser than now and either no end date or end
 Is accessible to the customer (check campaign groups).
 Has an url and the url matches the request.
 Is visible in the site.
-```
+```     
 
-url: `/catalog/campaigns/:campaign_url`      
-default_template: `campaigns.single.ws`      
+**Template methods**
 
 ```liquid
 campaign      # CampaignDrop for current campaign
