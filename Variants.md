@@ -47,8 +47,7 @@ sale                # PriceDrop for customer ongoing sales price.
 ```liquid
 id                  # Returns the price id
 include_tax         # Does the price include taxes?
-include_tax?        # Does the price include taxes?
-present?            # Does the price exist?       
+include_tax?        # Does the price include taxes? 
 exists?             # Does the price exist?
 amount              # Returns the amount based on the customer seeing taxes or not.
 pre_tax_amount      # Returns the amount without taxes.
