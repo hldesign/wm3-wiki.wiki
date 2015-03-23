@@ -16,6 +16,7 @@
 * [Order Items](OrderItems)
 * [Price Lists](PriceLists)
 * [Products](Products)
+* [Shipping Method and Shipment](ShippingMethod)
 * [Store](Store)
 * [Variants](Variants)
 * [Translations](Translations)
