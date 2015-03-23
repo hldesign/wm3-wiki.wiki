@@ -81,3 +81,16 @@ site          # Site liquid drop
 customer      # Customer liquid drop. Can be nil if guest customer.
 order         # Order liquid drop
 ```
+
+
+### Shipment notification
+Template name: `shipment_notification`  
+Template type: `Mailer (System)`
+
+Liquid methods:
+```liquid
+site          # Site liquid drop
+customer      # Customer liquid drop. Can be nil if guest customer.
+order         # Order liquid drop
+shipment      # Shipment liquid drop
+```
