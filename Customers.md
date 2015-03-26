@@ -30,6 +30,22 @@ logged_in?               # does the same as exists?
 orders                   # Array<OrderDrop>
 ```
 
+## Customer register form
+
+```liquid
+{% wm3form customer.register_url %}
+<input class="form-control" name="customer[email]" type="email">
+<input class="form-control" name="customer[first_name]" type="text">
+<input class="form-control" name="customer[last_name]" type="text">
+<input class="form-control" name="customer[company]" type="text">
+<input class="form-control" name="customer[organisation_number]" type="text">
+<input class="form-control" name="customer[phone]" type="text">
+<input class="form-control" name="customer[alternative_phone]" type="text">
+
+{% endwm3form %}
+```
+
+
 ## Templates
 
 ### Lost Password request
