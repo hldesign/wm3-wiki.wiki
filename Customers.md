@@ -27,6 +27,7 @@ reset_password_url       # Url for customer reset/change password
 edit_lost_password_url   # does the same as reset_password_url
 exists?                  # checks if the customer exists/ is logged in.
 logged_in?               # does the same as exists?
+orders                   # Array<OrderDrop>
 ```
 
 ## Templates
