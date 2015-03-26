@@ -64,7 +64,7 @@ orders                   # Array<OrderDrop>
 ```
 
 For shipping address, replicate the bill address form and replace `bill_address_attributes` with `ship_address_attributes`.
-If `<input name="customer[use_bill_address]" type="text" value="1">` is submitted with either value '1' or 'true', bill address will be used as ship address and any submitted `ship_address_attributes` will be ignored.
+If `<input name="customer[use_bill_address]" type="text" value="1">` is submitted with either value `1` or `true`, bill address will be used as ship address and any submitted `ship_address_attributes` will be ignored.
 
 
 ## Templates
