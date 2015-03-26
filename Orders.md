@@ -4,16 +4,22 @@
 
 ### Order
 ```liquid
-number           # Order number
-item_total       # Order items total cost
-shipment_total   # Shipment total cost
-total            # Order items + shipment cost
-item_count       # Number of items
+number                # Order number
+item_total            # Order items total cost
+shipment_total        # Shipment total cost
+included_tax_total    # Included tax total. Ex: VAT in Europe.
+additional_tax_total  # Additional tax total. This is used if the store has after sales taxes.
+adjustments_total     # Sum of all taxes and additional adjustments (not supported at the moment)
+pre_tax_total         # Pre tax total.
+after_tax_total       # Same as total
+total                 # Order items + shipment cost
+payment_total         # What the customer has paid
+item_count            # Number of items
 campaign_code
-order_items      # Array with OrderItemDrop
-campaign         # CampaignDrop
-campaign?        # Boolean: true or false
-has_campaign?    # Alias for campaign?
+order_items           # Array with OrderItemDrop
+campaign              # CampaignDrop
+campaign?             # Boolean: true or false
+has_campaign?         # Alias for campaign?
 ```
 
 ### Cart
