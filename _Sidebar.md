@@ -9,6 +9,7 @@
 * [Mailer Templates](MailerTemplates)
 
 ### Webshop
+* [Addresses](Addresses)
 * [Campaigns](Campaigns)
 * [Customers](Customers)
 * [Groups](Groups)
