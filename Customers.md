@@ -6,6 +6,18 @@ full_name
 first_name
 last_name
 email
+pay_taxes
+see_taxes_in_webshop
+company
+organisation_number
+phone
+alternative_phone
+use_bill_address
+ship_address             # Address drop
+shipping_address         # Alias for ship_address
+bill_address             # Address drop
+billing_address          # Alias for bill_address
+locale                   # Locale registered with the customer and used in the emails.
 register_url             # Url for customer registration
 login_url                # Url for customer login
 logout_url               # Url for customer logout
