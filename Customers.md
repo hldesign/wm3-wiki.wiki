@@ -41,9 +41,30 @@ orders                   # Array<OrderDrop>
 <input class="form-control" name="customer[organisation_number]" type="text">
 <input class="form-control" name="customer[phone]" type="text">
 <input class="form-control" name="customer[alternative_phone]" type="text">
+<input name="customer[password]" type="password" required="required">
+<input name="customer[password_confirmation]" type="password" required="required">
+
+<h3>Bill address</h3>
+<input name="customer[bill_address_attributes][first_name]" type="text">
+<input name="customer[bill_address_attributes][last_name]" type="text">
+<input name="customer[bill_address_attributes][company]" type="text">
+<input name="customer[bill_address_attributes][address1]" type="text">
+<input name="customer[bill_address_attributes][address2]" type="text">
+<input name="customer[bill_address_attributes][city]" type="text">
+<input name="customer[bill_address_attributes][zipcode]" type="text">
+<input name="customer[bill_address_attributes][state_name]" type="text">
+<input name="customer[bill_address_attributes][phone]" type="tel">
+<select name="customer[bill_address_attributes][country_id]" required="required">
+  {% for country in store.countries %}
+    <option value="{{ country.id }}">{{ country.name }}</option>
+  {% endfor %}
+</select>
 
 {% endwm3form %}
 ```
+
+For shipping address, replicate the bill address form and replace `bill_address_attributes` with `ship_address_attributes`.
+If `<input name="customer[use_bill_address]" type="text" value="1">` is submitted with either value '1' or 'true', bill address will be used as ship address and any submitted `ship_address_attributes` will be ignored.
 
 
 ## Templates
@@ -102,4 +123,3 @@ customer[current_password]         # Required if changing the password
 customer[password]
 customer[password_confirmation]
 ```
-
