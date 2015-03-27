@@ -69,6 +69,29 @@ For shipping address, replicate the bill address form and replace `bill_address_
 If `<input name="customer[use_bill_address]" type="text" value="1">` is submitted with either value `1` or `true`, bill address will be used as ship address and any submitted `ship_address_attributes` will be ignored.
 
 
+### Notifications and error messages
+These are available in register and profile page
+
+```liquid
+{% if customer.notifications.exists? %}
+  {% for alert in customer.notifications.by_type.alert  %}
+    <div class="alert default-message">{{ alert.message }}</div>
+  {% endfor %}
+{% endif %}
+
+# OR 
+
+{% if customer.notifications.exists? %}
+  {% for alert_message in customer.notifications.alert_messages  %}
+    <div class="alert default-message">{{ alert_message }}</div>
+  {% endfor %}
+
+  # OR
+
+  <div class="alert default-message">{{ customer.notifications.alert_messages | join: '</div><div class="alert default-message">' }}</div>
+{% endif %}
+```
+
 ## Templates
 
 ### Lost Password request
