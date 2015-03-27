@@ -30,7 +30,9 @@ logged_in?               # does the same as exists?
 orders                   # Array<OrderDrop>
 ```
 
-## Customer register form
+## Customer register and update form
+
+Note: For update, replace `customer.register_url` with `customer.update_url`
 
 ```liquid
 {% wm3form customer.register_url %}
