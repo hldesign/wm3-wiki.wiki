@@ -36,13 +36,13 @@ Note: For update, replace `customer.register_url` with `customer.update_url`
 
 ```liquid
 {% wm3form customer.register_url %}
-<input class="form-control" name="customer[email]" type="email">
-<input class="form-control" name="customer[first_name]" type="text">
-<input class="form-control" name="customer[last_name]" type="text">
-<input class="form-control" name="customer[company]" type="text">
-<input class="form-control" name="customer[organisation_number]" type="text">
-<input class="form-control" name="customer[phone]" type="text">
-<input class="form-control" name="customer[alternative_phone]" type="text">
+<input name="customer[email]" type="email">
+<input name="customer[first_name]" type="text">
+<input name="customer[last_name]" type="text">
+<input name="customer[company]" type="text">
+<input name="customer[organisation_number]" type="text">
+<input name="customer[phone]" type="text">
+<input name="customer[alternative_phone]" type="text">
 <input name="customer[password]" type="password" required="required">
 <input name="customer[password_confirmation]" type="password" required="required">
 
@@ -111,16 +111,78 @@ Form fields:
 customer[email]                   # Required
 customer[password]                # Required
 customer[password_confirmation]   # Required
+customer[first_name]
+customer[last_name]
+customer[company]
+customer[organisation_number]
+customer[phone]
+customer[alternative_phone]
+
+customer[bill_address_attributes][first_name]
+customer[bill_address_attributes][last_name]
+customer[bill_address_attributes][company]
+customer[bill_address_attributes][address1]
+customer[bill_address_attributes][address2]
+customer[bill_address_attributes][city]
+customer[bill_address_attributes][zipcode]
+customer[bill_address_attributes][state_name]
+customer[bill_address_attributes][phone]
+customer[bill_address_attributes][country_id]
+
+customer[ship_address_attributes][first_name]
+customer[ship_address_attributes][last_name]
+customer[ship_address_attributes][company]
+customer[ship_address_attributes][address1]
+customer[ship_address_attributes][address2]
+customer[ship_address_attributes][city]
+customer[ship_address_attributes][zipcode]
+customer[ship_address_attributes][state_name]
+customer[ship_address_attributes][phone]
+customer[ship_address_attributes][country_id]
+
+customer[use_bill_address]
 ```
 
-### Update profile
-This one is special, the form does not require to be in a named template, it can be added to any page, allowing further page template customisation.   
+### profile
+Template name: `customer.profile`   
+Template type: `Webshop`     
 Form action: `customer.update_url`    
 Form fields: 
 ```
 customer[email]
 customer[first_name]
 customer[last_name]
+customer[first_name]
+customer[last_name]
+customer[company]
+customer[organisation_number]
+customer[phone]
+customer[alternative_phone]
+
+customer[bill_address_attributes][first_name]
+customer[bill_address_attributes][last_name]
+customer[bill_address_attributes][company]
+customer[bill_address_attributes][address1]
+customer[bill_address_attributes][address2]
+customer[bill_address_attributes][city]
+customer[bill_address_attributes][zipcode]
+customer[bill_address_attributes][state_name]
+customer[bill_address_attributes][phone]
+customer[bill_address_attributes][country_id]
+
+customer[ship_address_attributes][first_name]
+customer[ship_address_attributes][last_name]
+customer[ship_address_attributes][company]
+customer[ship_address_attributes][address1]
+customer[ship_address_attributes][address2]
+customer[ship_address_attributes][city]
+customer[ship_address_attributes][zipcode]
+customer[ship_address_attributes][state_name]
+customer[ship_address_attributes][phone]
+customer[ship_address_attributes][country_id]
+
+customer[use_bill_address]
+
 customer[current_password]         # Required if changing the password
 customer[password]
 customer[password_confirmation]
