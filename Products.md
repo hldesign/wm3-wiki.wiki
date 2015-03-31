@@ -42,23 +42,27 @@ page                        # Current page number
 
 
 ```liquid
-id                  # Unique database Identifier
+id                                     # Unique database Identifier
 name
-short_description   # Wysiwyg
-description         # Wysiwyg
-master              # VariantDrop
-images              # Array with ProductImageDrop(s)
-first_image         # ProductImageDrop or nil if does not exist.
-price               # Lowest product variant's price for current user.
-prices              # Returns PricesDrop. See variants page.
-url                 # Path for the product
-has_variants?       # True or false
-variants            # Array with VariantDrop
-option_types        # Array with OptionTypeDrop
-options             # Same as `option_types`
-properties          # Array with PropertyDrop
-relation_foo        # Array with ProductDrop representing the products of foo relation
-property_bar        # PropertyDrop representing the property with the name bar
+short_description                      # Wysiwyg
+description                            # Wysiwyg
+master                                 # VariantDrop
+images                                 # Array with ProductImageDrop(s)
+first_image                            # ProductImageDrop or nil if does not exist.
+price                                  # Lowest product variant's price for current user.
+prices                                 # Returns PricesDrop. See variants page.
+url                                    # Path for the product
+has_variants?                          # True or false
+variants                               # Array with VariantDrop
+option_types                           # Array with OptionTypeDrop
+options                                # Same as `option_types`
+option_types_with_variants             # Preloads variants
+options_with_variants                  # Same as `option_types_with_variants`
+option_types_with_variants_and_prices  # Preloads variants and variant prices
+options_with_variants_and_prices       # Same as `option_types_with_variants_and_prices`
+properties                             # Array with PropertyDrop
+relation_foo                           # Array with ProductDrop representing the products of foo relation
+property_bar                           # PropertyDrop representing the property with the name bar
 ```
 
 ### Variants
