@@ -29,10 +29,12 @@ not_for_sale?     # Returns true if the variant CANNOT be sold.
 ### StockItemDrop
 
 ```liquid
-quantity            # Number
-backorderable       # Boolean: true or false
-backorder_message   # Non translated backorder message
-in_stock?           # Boolean: true or false
+quantity                    # Number. Available quantity.
+backorderable               # Boolean: true or false
+out_of_stock_message        # Non translated backorder message
+in_stock?                   # Boolean: true or false
+delivery_time_in_stock      # String. Not translated
+delivery_time_out_of_stock  # String. Not translated
 ```
 
 ### PricesDrop
