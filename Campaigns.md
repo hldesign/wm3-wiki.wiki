@@ -38,15 +38,18 @@ seo           # SeoDrop for current campaign
 
 CampaignDrop (single)
 ```liquid
-id                # Database unique Identifier for the campaign
+id                              # Database unique Identifier for the campaign
 name
 description
-start_at          # Start date
-end_at            # End date
-code              # The campaign code, if it has one
-include_guests    # True or false.
-exists?           # True or false.
-url               # Path to the campaign's page
-default_url       # Url set in campaign's admin form.
-products          # ProductsDrop. Campaign´s products
+start_at                        # Start date
+end_at                          # End date
+code                            # The campaign code, if it has one
+include_guests                  # True or false.
+exists?                         # True or false.
+url                             # Path to the campaign's page
+default_url                     # Url set in campaign's admin form.
+products                        # ProductsDrop. Campaign´s products
+groups_with_products_in_common  # See Groups with products in common
 ```
+
+[Groups with products in common](https://github.com/hldesign/wm3/wiki/Groups#groups-with-products-in-common)
