@@ -83,6 +83,19 @@ order         # Order liquid drop
 ```
 
 
+### Order notification
+Requirement: In the webshop configuration page `Send New Order Notification` needs to be checked and  `Notification email` needs to be present.
+
+Template name: `order_notification`  
+Template type: `Mailer (System)`
+
+Liquid methods:
+```liquid
+site          # Site liquid drop
+customer      # Customer liquid drop. Can be nil if guest customer.
+order         # Order liquid drop
+```
+
 ### Shipment notification
 Template name: `shipment_notification`  
 Template type: `Mailer (System)`
