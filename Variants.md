@@ -44,6 +44,7 @@ current             # PriceDrop for current customer price list price.
 default             # PriceDrop for default price list price.
 recommended         # PriceDrop for recommended price list price.
 sale                # PriceDrop for customer ongoing sales price.
+campaign            # PriceDrop for current campaign. Uses context variable 'campaign'.
 ```
 
 ### PriceDrop
