@@ -22,6 +22,8 @@ property_size     # PropertyDrop. Returns the variant's property for the specifi
                   # in this case 'size'.
 option_type_size  # OptionValueDrop. Returns the variant's option value for the option type
                   # with the specified name, in this case 'size'.
+for_sale?         # Returns true if the variant CAN be sold. Does not check stock item quantity.
+not_for_sale?     # Returns true if the variant CANNOT be sold.
 ```
 
 ### StockItemDrop
