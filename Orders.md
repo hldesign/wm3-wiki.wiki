@@ -26,6 +26,9 @@ campaign?                 # Boolean: true or false
 has_campaign?             # Alias for campaign?
 shipments                 # Array<ShipmentDrop>
 payment_method            # Returns PaymentMethodDrop. Order payment method.
+has_shipping_option?      # Boolean: true or false
+has_shipping_method?      # Boolean: true or false
+shipping_option           # Returns ShippingOptionDrop. Selected shipping option.
 ```
 
 ### Cart
