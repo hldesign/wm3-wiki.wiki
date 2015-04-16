@@ -24,6 +24,7 @@ order_items               # Array with OrderItemDrop
 campaign                  # CampaignDrop
 campaign?                 # Boolean: true or false
 has_campaign?             # Alias for campaign?
+shipments                 # Array<ShipmentDrop>
 ```
 
 ### Cart
