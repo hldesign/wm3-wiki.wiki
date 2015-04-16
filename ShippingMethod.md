@@ -5,12 +5,32 @@
 ### Shipping method
 
 ```liquid
-id
+id                 # WM3 identifier
 name
 presentation
 price              # Cost for the order
 is_default
 is_default?
+```
+
+### Shipping option
+
+```liquid
+id                               # Shipping method WM3 identifier
+name                             # Shipping method name
+presentation                     # Shipping method presentation
+is_default                       # Default shipping method?
+is_default?                      # Default shipping method?
+price                            # Shipping cost for the order
+amount                           # Same as price since there is only 1 ship cost per order.
+pre_tax_amount
+included_tax_total
+additional_tax_total
+shipping_method_id
+free_shipping_threshold          # Free shipping threshold.
+free_shipping_minimum            # Minimum item total required for free shipping. 
+free_shipping_remaining_amount   # Remaining amount to achieve free shipping.
+free_shipping_amount_left        # Amount left to achieve free shipping.
 ```
 
 ### Shipment
