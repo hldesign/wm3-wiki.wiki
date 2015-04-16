@@ -58,3 +58,30 @@ amount              # Returns the amount based on the customer seeing taxes or n
 pre_tax_amount      # Returns the amount without taxes.
 after_tax_amount    # Returns the amount with taxes.
 ```
+
+### OptionValueDrop
+
+```liquid
+id                    # WM3 identifier
+name                  # Name in the webshop.
+presentation          # Presentation in the webshop.
+value                 # Same as presentation
+variant_ids           # All the variants with this value. If used together with product.options_with_variants or product.options_with_variants_and_prices it will only return variants for that product.
+variant_id            # The id of the first variant in variant_ids
+variants              # Same as variant_ids but returns Array<VariantDrop> instead
+variant               # First variant in variants.
+type_name             # Shortcut for option_type.name
+type_presentation     # Shortcut for option_type.type_presentation
+option_type           # Return OptionTypeDrop for this value.
+checked?              # To be used together with product filters.
+```
+
+### OptionTypeDrop
+
+```liquid
+id                    # WM3 identifier
+name                  # Name in the webshop.
+presentation          # Presentation in the webshop.
+values                # Array<OptionValueDrop>. Values for this option type.
+input_name            # To be used together with product filters.
+```
