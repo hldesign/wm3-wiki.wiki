@@ -37,3 +37,15 @@ Here is an example to get the current page breadcrumbs:
 {% endfor %}
 <span>\ {{ page.title }}</span>
 ```
+
+## Get all pages by tags ##
+
+You can get a list with all pages that has been tagged with a tag:
+
+```liquid
+{% assign pages = 'popular, cool' | pages_by_tags %}
+    
+{% for p in pages %}
+  <p>{{ p.title }} </p>
+{% endfor %}
+```
