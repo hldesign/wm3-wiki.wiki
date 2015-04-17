@@ -49,3 +49,20 @@ You can get a list with all pages that has been tagged with a tag:
   <p>{{ p.title }} </p>
 {% endfor %}
 ```
+
+## Get all pages groups by first letter ##
+
+```liquid
+<ul>
+  {% for group in site.grouped_pages %}
+    <li>
+      {{ group[0] }}
+      <ul>
+        {% for page in group[1] %}
+          <a href="{{ page.url }}">{{ page.title }}</a>
+        {% endfor %}
+      </ul>
+    </li>
+  {% endfor %}
+</ul>
+```
