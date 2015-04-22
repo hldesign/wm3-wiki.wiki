@@ -9,6 +9,9 @@ We can use different menu tags to create dynamic menus:
 
 // To get a sub menu based on the root parent we use:
 {{ 'sub' | menu }}
+
+// To get a sub menu based on an existing page ID:
+{{ 'sub-4568' | menu }}
 ```
 
 For site maps we use:
