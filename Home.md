@@ -10,4 +10,5 @@
 * [Liquid - Media Files](Liquid - Media Files)
 * [Liquid - Newsletters](Liquid - Newsletters)
 * [Liquid - Tags(pages)](Liquid-Tags)
+* [Liquid - Translations](Liquid-Translations)
 * [WM3 - Forms](WM3-Forms)
