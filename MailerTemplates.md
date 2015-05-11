@@ -107,3 +107,18 @@ customer      # Customer liquid drop. Can be nil if guest customer.
 order         # Order liquid drop
 shipment      # Shipment liquid drop
 ```
+
+### Recommend variant
+Template name: `recommend_variant`  
+Template type: `Mailer (System)`
+
+Liquid methods:
+```liquid
+site          # Site liquid drop
+locale        #
+store         # Store Drop
+product       # Product drop
+variant       # Variant Drop (contains master if no variant was specified in the request)
+sender        # Hash containing params[:sender]
+email         # Recipient email
+```
