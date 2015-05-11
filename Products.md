@@ -56,6 +56,7 @@ first_image                            # ProductImageDrop or nil if does not exi
 price                                  # Lowest product variant's price for current user.
 prices                                 # Returns PricesDrop. See variants page.
 url                                    # Path for the product
+recommend_url                          # Path for sending an email recommendation for the master variant.
 has_variants?                          # True or false
 variants                               # Array with VariantDrop
 option_types                           # Array with OptionTypeDrop
