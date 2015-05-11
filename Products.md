@@ -20,6 +20,7 @@ max_price          # Returns the highest price for the products. See note (3).
 preload_prices     # Preloads the product prices. May slow things down if not used properly.
 preload_groups     # Preloads the product groups.
 sales              # Only display products with ongoing sales.
+random_4           # Returns random products. The number specifies how many products are returned. Products are only filtered by store, group, campaign or sales. No other filters apply.
 ```
 * note(1) - Supported filters: min price, max price, properties and option types.
 * note(2) - It will filter the products by the first of the following params: search, term, q.
