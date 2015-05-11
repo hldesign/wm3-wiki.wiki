@@ -72,3 +72,15 @@ property_bar                           # PropertyDrop representing the property 
 
 ### Variants
 See [Variants](Variants)
+
+### Recommend a product/variant
+
+```liquid
+{% wm3form variant.recommend_url %}
+  <input name="sender[email]" type="email">
+  <input name="sender[name]" type="text">
+  <input name="sender[description]" type="text">
+
+  <button type="submit">Recommend</button>
+{% endwm3form %}
+```
