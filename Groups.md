@@ -38,6 +38,7 @@ The following list represent the available methods for the group:
 .products                        # returns array with products that belongs to the group
 .root                            # returns the root of this group's tree.
 .sub_root                        # checks the group tree and returns the ancestor on the second level
+.path                            # Scopes model on path records of the record
 .groups_with_products_in_common  # See Groups with products in common
 ```
 
