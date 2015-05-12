@@ -25,6 +25,7 @@ update_url               # Url for customer profile update
 lost_password_url        # Url for customer lost password
 reset_password_url       # Url for customer reset/change password
 edit_lost_password_url   # does the same as reset_password_url
+show_taxes_url           # Url for updating show_taxes cookie. Use 'show' param with true/false or 1/0.
 exists?                  # checks if the customer exists/ is logged in.
 logged_in?               # does the same as exists?
 orders                   # Array<OrderDrop>
@@ -209,4 +210,13 @@ customer[use_bill_address]
 customer[current_password]         # Required if changing the password
 customer[password]
 customer[password_confirmation]
+```
+
+### Changing customer tax visibility
+
+```liquid
+{% wm3form customer.show_taxes_url %}
+  <input name="show" type="hidden" value="true">
+  <button type="submit">Private</button>
+{% endwm3form %}
 ```
