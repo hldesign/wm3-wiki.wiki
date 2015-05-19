@@ -7,6 +7,7 @@
 * [Forms](WM3-Forms)
 * [Page Templates](PageTemplates)
 * [Mailer Templates](MailerTemplates)
+* [Webshop Templates](WebshopTemplates)
 
 ### Webshop
 * [Addresses](Addresses)
