@@ -58,6 +58,21 @@ exists?             # Does the price exist?
 amount              # Returns the amount based on the customer seeing taxes or not.
 pre_tax_amount      # Returns the amount without taxes.
 after_tax_amount    # Returns the amount with taxes.
+staggered?          # Is the price staggered?
+staggered_prices    # Array<StaggeredPriceDrop> if staggered.
+```
+
+### StaggeredPriceDrop
+
+```liquid
+id                  # Returns the staggered price id
+start_quantity      # Start quantity for the price to be applicable
+include_tax         # Does the price include taxes?
+include_tax?        # Does the price include taxes? 
+exists?             # Does the price exist?
+amount              # Returns the amount based on the customer seeing taxes or not.
+pre_tax_amount      # Returns the amount without taxes.
+after_tax_amount    # Returns the amount with taxes.
 ```
 
 ### OptionValueDrop
