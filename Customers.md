@@ -25,6 +25,7 @@ update_url               # Url for customer profile update
 lost_password_url        # Url for customer lost password
 reset_password_url       # Url for customer reset/change password
 edit_lost_password_url   # does the same as reset_password_url
+invitation_url           # Url for customer invitation.
 show_taxes_url           # Url for updating show_taxes cookie. Use 'show' param with true/false or 1/0.
 exists?                  # checks if the customer exists/ is logged in.
 logged_in?               # does the same as exists?
@@ -115,6 +116,12 @@ Form fields:
 customer[password]                  # Required
 customer[password_confirmation]     # Required
 ```
+
+### Invitation
+Template name: `customer.invitation`  
+Template type: `Webshop`    
+Form action: `customer.invitation_url`       
+Form fields: see [Register](Customers#register)    
 
 ### Login
 Template name: `customer.login`  
