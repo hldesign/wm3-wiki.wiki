@@ -57,7 +57,7 @@ Liquid methods:
 ```liquid
 site                 # Site liquid drop
 customer             # Customer liquid drop
-invitation_url       # String - url for lost password, contains lost password token
+invitation_url       # String - url for invitation template. Contains verification token
 ```
 
 ### Pending approval
