@@ -10,6 +10,8 @@ site            # Site liquid drop
 locale          # Form locale
 subject         # Email subject
 form_data       # Form data
+to_email        # Array with receiver email(s)
+original?       # Returns true when sending to form email, false when sending to wm3_to.
 ```
 Example:
 ```
