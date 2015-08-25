@@ -61,6 +61,12 @@ pre_tax_amount      # Returns the amount without taxes.
 after_tax_amount    # Returns the amount with taxes.
 staggered?          # Is the price staggered?
 staggered_prices    # Array<StaggeredPriceDrop> if staggered.
+discount            # Price discount in percentage
+discount_multiplier # Price discount multiplier
+price_list?         # Does the price belongs to a price list?
+discount_list?      # Does the price belongs to a discount list?
+customer?           # Does the price belongs to a customer?
+campaign?           # Does the price belongs to a campaign?
 ```
 
 ### StaggeredPriceDrop
