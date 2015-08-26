@@ -41,8 +41,9 @@ delivery_time_out_of_stock  # String. Not translated
 ### PricesDrop
 
 ```liquid
-current             # PriceDrop for current customer price list price.
+current             # PriceDrop for the current customer. Customer price or Discount list price or price list price.
 current_greater_than_zero # PriceDrop for current customer price list price.
+price_list          # PriceDrop for current customer price list price.
 default             # PriceDrop for default price list price.
 recommended         # PriceDrop for recommended price list price.
 sale                # PriceDrop for customer ongoing sales price.
