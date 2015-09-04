@@ -66,9 +66,9 @@ option_types_with_variants             # Preloads variants
 options_with_variants                  # Same as `option_types_with_variants`
 option_types_with_variants_and_prices  # Preloads variants and variant prices
 options_with_variants_and_prices       # Same as `option_types_with_variants_and_prices`
-properties                             # Array with PropertyDrop
+properties                             # Array with ProductPropertyDrop
 relation_foo                           # Array with ProductDrop representing the products of foo relation
-property_bar                           # PropertyDrop representing the property with the name bar
+property_bar                           # ProductPropertyDrop representing the property with the name bar
 ```
 
 ### Variants
