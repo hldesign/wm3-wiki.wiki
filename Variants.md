@@ -13,12 +13,12 @@ prices            # Returns PricesDrop. See below.
 price             # Variant price for current user
 stock_item        # StockItemDrop. See below.
 stock             # alias for stock_item
-properties        # Array with PropertyDrop(s)
+properties        # Array with ProductPropertyDrop(s)
 option_values     # Array with OptionValueDrop(s)
 images            # Array with ProductImageDrop(s)
 first_image       # ProductImageDrop or nil if does not exist.
 in_stock?         # Boolean, true or false
-property_size     # PropertyDrop. Returns the variant's property for the specified name,
+property_size     # ProductPropertyDrop. Returns the variant's property for the specified name,
                   # in this case 'size'.
 option_type_size  # OptionValueDrop. Returns the variant's option value for the option type
                   # with the specified name, in this case 'size'.
