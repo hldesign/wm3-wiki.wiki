@@ -84,7 +84,6 @@ article.published_at
 article.preview
 article.content (this should not be used in articles.single.tpl)
 article.category_names (Returns an array with category objects)
-article.category_links (Returns a string with category links separated by ,)
 ```
 
 ## Categories ##
