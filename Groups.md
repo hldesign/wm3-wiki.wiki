@@ -9,10 +9,13 @@ Groups are available in all templates through the identifier `groups`, as long a
 The following list represent the available methods for the groups:
 
 ```liquid
-.root_items  # will return an array with the root groups
-.tree        # will return an array with the root groups but will preload all their descendants
-.group_url   # will return the group with that url
+.root_items  # Array with the root groups
+.tree        # Array with the root groups but will preload all their descendants
+.group_url   # Group with matching url
+.search      # Array with groups that match the search pattern
 ```
+Note: `request.search_term` will return the search term used in `groups.search`
+
 
 ### Group
 
