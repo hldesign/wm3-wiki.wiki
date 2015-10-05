@@ -12,6 +12,7 @@ To show result count use:
 {{ search.articles_count }}
 {{ search.pages_count }}
 {{ search.files_count }}
+{{ search.list_rows_count }}
 ```
 
 In that template we have access to the tag `search`. And can loop through pages and articles found:
@@ -36,6 +37,13 @@ In that template we have access to the tag `search`. And can loop through pages 
 ```liquid
 {% for file in search.files %}
  <a href="{{ file.url }}">{{ file.pretty_name }}</a>
+{% endfor %}
+```
+
+### List rows ###
+```liquid
+{% for row in search.list_rows %}
+ <a href="{{ row.url }}">{{ row.search_title }}</a>
 {% endfor %}
 ```
 
