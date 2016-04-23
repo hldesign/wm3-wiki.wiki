@@ -100,6 +100,16 @@ The url for single events is `/c/:calendar_url/e/:id`
 {% endfor %}
 ```
 
+To fetch events using an offset:
+```liquid
+{% assign limit = 10 %}
+{% assign offset = 5 %}
+{% capture variables %}{{limit}}_{{offset}}{% endcapture %}
+{% for event in calendar.ongoing_and_upcoming_events[variables] %}
+  ....
+{% endfor  %}
+
+```
 ### Event Attributes: ###
 
 Below is a list with all the attributes we can use with an event object:
@@ -112,6 +122,17 @@ event.start_at
 event.end_at
 event.preview
 event.description
+event.external_url
+event.external_url?            # Is external url present?
+event.location_name
+event.location_name?           # Is location name present?
+event.location_address
+event.location_address?        # Is location address present?
+event.location_lat
+event.location_lng
+event.show_end_at              # Returns true if event has both start and end date and they are
+                               # not in the same day. Returns false otherwise.
+event.tags                     # Return the event tags.
 ```
 
 The following will return the calendar for that specific event:
@@ -139,6 +160,17 @@ event.show_end_at  # Returns true if event has both start and end date and they 
 ## Calendars & Events - Advanced ##
 
 ### General ###
+
+**Filter by calendars -** When retrieving events directly from the calendars drop, you are able to filter them by calendar urls.
+`only_cal1_cal2` will allow you to retrieve events that belong to either 'cal1' or 'cal2'.
+`except_cal1_cal2` will allow you to retrieve events that do not belong to 'cal1' and 'cal2'.
+For example:
+
+```liquid
+{% for event in calendars.events.only_cal1.10 %}
+  <div>{{ event.title }}</div>
+{% endfor %}
+```
 
 **Group by month days -** Events can be grouped by days of the month, at the moment only events from the current month are available directly. Grouping events by month days will return an array with _DateItems_ liquid object for all the days of the month. This is used in an horizontal calendar. For example:
 
@@ -172,7 +204,7 @@ event.show_end_at  # Returns true if event has both start and end date and they 
 </table>
 ```
 
-**Notes:** 
+**Notes:**
 * If a request url has the parameter 'calendar_date', the calendar date will default to its value.
 * 'Group by month weeks' will contain weeks starting from the first week of the month, to the last week. Week will include other month days if applicable.
 
