@@ -3,13 +3,13 @@
 ## Liquid
 
 ### Products
-Products are accessible through:    
-* `products` - access all the products in the webshop or search page.  
-* `group.products` - access all the products in the current group.   
+Products are accessible through:
+* `products` - access all the products in the webshop or search page.
+* `group.products` - access all the products in the current group.
 
 ### ProductsDrop (multiple)
 
-Products drop standard methods:   
+Products drop standard methods:
 ```liquid
 total_count        # Products count without any filters, besides search and group.
 total_size         # Same as `total_count`.
@@ -69,6 +69,8 @@ options_with_variants_and_prices       # Same as `option_types_with_variants_and
 properties                             # Array with ProductPropertyDrop
 relation_foo                           # Array with ProductDrop representing the products of foo relation
 property_bar                           # ProductPropertyDrop representing the property with the name bar
+shipping_category_id                   # Integer. WM3 identifier for shipping category
+shipping_category                      # ShippingCategoryDrop
 ```
 
 ### Variants

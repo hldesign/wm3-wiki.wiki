@@ -28,7 +28,7 @@ included_tax_total
 additional_tax_total
 shipping_method_id
 free_shipping_threshold          # Free shipping threshold.
-free_shipping_minimum            # Minimum item total required for free shipping. 
+free_shipping_minimum            # Minimum item total required for free shipping.
 free_shipping_remaining_amount   # Remaining amount to achieve free shipping.
 free_shipping_amount_left        # Amount left to achieve free shipping.
 ```
@@ -53,3 +53,14 @@ state
 quantity
 order_item     # OrderItemDrop
 ```
+
+### Shipping Category
+
+```liquid
+id             # Shipping category WM3 identifier
+name           # Shipping category name
+presentation   # Shipping category localised presentation
+is_default     # Boolean. Default shipping category?
+is_default?    # Same as is_default
+```
+
