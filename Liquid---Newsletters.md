@@ -45,3 +45,9 @@ To create a subscribe form use following:
 Note that only **email** is required to subscribe
 
 Subscribers added through form will be available in group the _Web_
+
+
+
+## Importing subscribers
+Create a .csv file with following columns:
+Name;email
