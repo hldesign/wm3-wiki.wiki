@@ -48,6 +48,7 @@ Subscribers added through form will be available in group the _Web_
 
 
 
-## Importing subscribers
+### Importing subscribers
 Create a .csv file with following columns:
+
 Name;email
