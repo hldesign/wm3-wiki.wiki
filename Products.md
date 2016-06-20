@@ -53,6 +53,7 @@ short_description                      # Wysiwyg
 description                            # Wysiwyg
 master                                 # VariantDrop
 images                                 # Array with ProductImageDrop(s)
+images_distinct                        # Array with ProductImageDrop(s). Non-repeated images.
 first_image                            # ProductImageDrop or nil if does not exist.
 price                                  # Lowest product variant's price for current user.
 prices                                 # Returns PricesDrop. See variants page.
