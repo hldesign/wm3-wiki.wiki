@@ -17,9 +17,9 @@ campaigns_url           # Path to the campaigns page.
 ## CurrencyDrop
 
 ```liquid
-id
+id                  # WM3 identifier
 symbol
 name
 image_url
-url
+url                 # Helper method for currency changer url
 ```
