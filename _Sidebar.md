@@ -32,6 +32,7 @@
 * [Order Items](OrderItems)
 * [Price Lists](PriceLists)
 * [Products](Products)
+* [Product Images](ProductImages)
 * [Properties](Properties)
 * [Shipping Method and Shipment](ShippingMethod)
 * [Store](Store)
