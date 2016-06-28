@@ -1,4 +1,4 @@
-# Webshop - Order Items
+# Webshop - Store
 
 ## Liquid
 
