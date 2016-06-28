@@ -26,6 +26,7 @@
 ### Webshop
 * [Addresses](Addresses)
 * [Campaigns](Campaigns)
+* [Currencies](Currencies)
 * [Customers](Customers)
 * [Groups](Groups)
 * [Orders](Orders)
