@@ -14,6 +14,7 @@ less_than
 
 
 ### Webshop Mailer Subjects
+See [Mailer Templates](MailerTemplates)  
 ```liquid
 password_reset                  # Subject for Password reset email.
 welcome
@@ -24,10 +25,10 @@ order_notification
 shipment_notification
 recommend_variant
 ```
-See [Mailer Templates](MailerTemplates)
 
 
 ### Customer/User:
+See [Customer Notifications](Customers#notifications-and-error-messages)
 ```liquid
 customer_registered             # notice: customer was registered
 customer_registration_complete  # notice: customer accepted the invitation and completed the registration
@@ -48,7 +49,6 @@ invalid_password_token          # alert: customer tries to reset password with i
 invalid_verification_token      # alert: attempt to verify with invalid/expired token.
 invalid_invitation_token        # alert: attempt to accept invitation with invalid/expired token.
 ```
-See [Customer Notifications](Customers#notifications-and-error-messages)
 
 
 ### Order/Order items:
