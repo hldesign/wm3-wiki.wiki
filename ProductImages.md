@@ -18,9 +18,7 @@ medium             # Media File medium image url
 
 Example of how to extract option_type_id => option_value_ids from options and use as data-attributes
 ```liquid
-<div>
-  {% for option in image.options %}data-option-type-id-{{option[0]}}="{{option[1] | join: ',' }}" {% endfor %}
-</div>
+<div {% for option in image.options %}data-option-type-id-{{option[0]}}="{{option[1] | join: ',' }}" {% endfor %}></div>
 ```
 
 output
