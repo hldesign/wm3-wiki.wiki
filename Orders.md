@@ -49,7 +49,7 @@ shipping_methods     # Array with ShippingMethodDrop
 ### Stock exceeded - alert
 
 *For non backorderable products*
-Occurrence: When the requested quantity for a product or the existent quantity of the order item exceeds the stock quantity. See [Quantity removed](Orders#quantity-removed---alert).
+Occurrence: When the requested quantity for a product or the existent quantity of the order item exceeds the stock quantity. See [Quantity removed](Orders#quantity-removed---alert).    
 Translation key: `stock_exceeded`    
 Type: alert    
 Available params: 
