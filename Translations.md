@@ -38,6 +38,16 @@ invalid_invitation_token        # alert: attempt to accept invitation with inval
 See [Customer Notifications](Customers#notifications-and-error-messages)
 
 
-###Order/Order items:
+### Order/Order items:
 
 See [Order Notifications](Orders#webshop---order-notifications)
+
+### Stock Items
+
+```liquid
+in_stock
+out_of_stock
+backorder
+delivery_time_in_stock
+delivery_time_out_of_stock
+```
