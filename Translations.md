@@ -2,17 +2,26 @@
 
 ### Customer/User:
 ```liquid
-profile_saved              # notice: profile was updated successfully 
-require_login              # alert: requires customer to be logged in to access this page.
-invalid_login              # alert: invalid login credentials
-instructions_sent          # notice: instruction for password reset have been sent to customer email.
-password_updated           # notice: password updated.
-unknown_email              # alert: email address does not match any customer.
-password_reset_expired     # alert: customer tries to reset password with token older than 24h.
-invalid_password_token     # alert: customer tries to reset password with invalid token.
-password_reset             # Subject for Password reset email.
-confirmation_error         # alert: password confirmation failed/ they don't match.
-value_too_short            # alert: field is too short
+password_reset                  # Subject for Password reset email.
+
+customer_registered             # notice: customer was registered
+customer_registration_complete  # notice: customer accepted the invitation and completed the registration
+profile_saved                   # notice: profile was updated successfully 
+instructions_sent               # notice: instruction for password reset have been sent to customer email.
+password_updated                # notice: password updated.
+
+customer_blocked                # alert: customer account is blocked.
+not_approved                    # alert: customer has not been approved.
+not_verified                    # alert: customer has not clicked in the link provided by the verification email.
+unknown_email                   # alert: email address does not match any customer.
+password_reset_expired          # alert: customer tries to reset password with token older than 24h.
+require_login                   # alert: requires customer to be logged in to access this page.
+invalid_login                   # alert: invalid login credentials
+confirmation_error              # alert: password confirmation failed/ they don't match.
+value_too_short                 # alert: field is too short
+invalid_password_token          # alert: customer tries to reset password with invalid token.
+invalid_verification_token      # alert: attempt to verify with invalid/expired token.
+invalid_invitation_token        # alert: attempt to accept invitation with invalid/expired token.
 ```
 See [Customer Notifications](Customers#notifications-and-error-messages)
 
