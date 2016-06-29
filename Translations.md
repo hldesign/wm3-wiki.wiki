@@ -15,3 +15,8 @@ confirmation_error         # alert: password confirmation failed/ they don't mat
 value_too_short            # alert: field is too short
 ```
 See [Customer Notifications](Customers#notifications-and-error-messages)
+
+
+Order/Order items:
+
+See [Order Notifications](Orders#webshop---order-notifications)
