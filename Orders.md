@@ -133,6 +133,22 @@ delivery_time_out_of_stock
 Translation example:  
 `The product is not available in stock. Estimated delivery time: %{delivery_time_out_of_stock}.`
 
+
+### Variant removed - notice
+
+Occurrence: When the variant/order item is removed from the card.
+Translation key: `variant_removed`    
+Type: notice    
+Available params: 
+```
+sku
+id
+variant_id
+```
+Translation example:  
+`%{sku} was removed from your order.`
+
+
 ### Payment errors - alert
 
 ```
