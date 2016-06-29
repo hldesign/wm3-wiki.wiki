@@ -82,6 +82,38 @@ Translation example:
 `%{sku}: The quantity was changed from %{old_quantity} to %{new_quantity} due to stock availability`
 
 
+### Not available - alert
+
+Occurrence: When the requested variant or the existent order item is no longer available. This could be due to the product or variant being disabled or the 'available on' date being changed.     
+Translation key: `not_available`    
+Type: alert    
+Available params: 
+```
+sku
+id
+variant_id
+quantity
+```
+Translation example:  
+`%{sku}: The variant is no longer available.`
+
+
+### Not for sale - alert
+
+Occurrence: When the requested variant or the existent order item is no longer for sale. This is caused by changing the 'not for sale' setting of the associated stock.     
+Translation key: `not_for_sale`    
+Type: alert    
+Available params: 
+```
+sku
+id
+variant_id
+quantity
+```
+Translation example:  
+`%{sku}: The variant is not available for sale in the webshop. Please contact the store for further information.`
+
+
 ### Product backordered message - warning
 
 Occurence: When the quantity of a product added to the cart exceeds the stock quantity. For backorderable products.    
