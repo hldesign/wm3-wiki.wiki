@@ -1,6 +1,6 @@
 # Translations
 
-Customer/User:
+### Customer/User:
 ```liquid
 profile_saved              # notice: profile was updated successfully 
 require_login              # alert: requires customer to be logged in to access this page.
