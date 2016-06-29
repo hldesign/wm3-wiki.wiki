@@ -1,10 +1,15 @@
 # Translations
 
-### General
+### Field validation errors - Alert
 ```liquid
-missing_field      # %{field} måste fyllas i.
-invalid            # %{field} innehåller ogiltiga uppgifter, försök igen.
-
+missing_field        # %{field} måste fyllas i.
+invalid              # %{field} innehåller ogiltiga uppgifter, försök igen.
+already_exists       # %{field} existerar redan.
+confirmation_error   # %{field} matchar ej, försök igen.
+record_invalid       # Unable to save your changes.
+value_too_short      # field is too short
+not_a_number         
+less_than
 ```
 
 ### Customer/User:
@@ -26,7 +31,6 @@ password_reset_expired          # alert: customer tries to reset password with t
 require_login                   # alert: requires customer to be logged in to access this page.
 invalid_login                   # alert: invalid login credentials
 confirmation_error              # alert: password confirmation failed/ they don't match.
-value_too_short                 # alert: field is too short
 invalid_password_token          # alert: customer tries to reset password with invalid token.
 invalid_verification_token      # alert: attempt to verify with invalid/expired token.
 invalid_invitation_token        # alert: attempt to accept invitation with invalid/expired token.
