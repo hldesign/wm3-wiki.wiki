@@ -1,5 +1,12 @@
 # Translations
 
+### General
+```liquid
+missing_field      # %{field} måste fyllas i.
+invalid            # %{field} innehåller ogiltiga uppgifter, försök igen.
+
+```
+
 ### Customer/User:
 ```liquid
 password_reset                  # Subject for Password reset email.
@@ -14,6 +21,7 @@ customer_blocked                # alert: customer account is blocked.
 not_approved                    # alert: customer has not been approved.
 not_verified                    # alert: customer has not clicked in the link provided by the verification email.
 unknown_email                   # alert: email address does not match any customer.
+invalid_email                   # alert: email address is invalid.
 password_reset_expired          # alert: customer tries to reset password with token older than 24h.
 require_login                   # alert: requires customer to be logged in to access this page.
 invalid_login                   # alert: invalid login credentials
