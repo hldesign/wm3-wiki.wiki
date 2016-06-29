@@ -12,10 +12,23 @@ not_a_number
 less_than
 ```
 
-### Customer/User:
+
+### Webshop Mailer Subjects
 ```liquid
 password_reset                  # Subject for Password reset email.
+welcome
+invitation
+pending_approval
+order_confirmation
+order_notification
+shipment_notification
+recommend_variant
+```
+See [Mailer Templates](MailerTemplates)
 
+
+### Customer/User:
+```liquid
 customer_registered             # notice: customer was registered
 customer_registration_complete  # notice: customer accepted the invitation and completed the registration
 profile_saved                   # notice: profile was updated successfully 
