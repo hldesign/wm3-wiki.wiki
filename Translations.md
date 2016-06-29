@@ -14,3 +14,4 @@ password_reset             # Subject for Password reset email.
 confirmation_error         # alert: password confirmation failed/ they don't match.
 value_too_short            # alert: field is too short
 ```
+See [Customers#notifications-and-error-messages](Customer Notifications)
