@@ -28,3 +28,23 @@ value
 has_file?
 download_url             # The url will redirect for a temporary download url.
 ```
+
+## Liquid example for customer
+
+```liquid
+<h1>Dynamic Fields</h1>
+<div class="row">
+  <div class="form-group">
+    {% for field in customer.dynamic_fields.all %}
+    <div class="col-md-4">
+      <label for="customer_dynamic_fields_{{field.id}}">{{ field.presentation }}</label>
+      {% if field.file? %}
+        <input class="form-control" id="customer_dynamic_fields_{{field.id}}" name="customer[dynamic_fields][{{field.name}}][file]" type="file">
+      {% else %}
+        <input class="form-control" id="customer_dynamic_fields_{{field.id}}" name="customer[dynamic_fields][{{field.name}}][value]" type="text" value="{{field.value}}">
+      {% endif %}
+    </div>
+    {% endfor %}
+  </div>
+</div>  
+```
