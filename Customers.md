@@ -30,7 +30,10 @@ show_taxes_url           # Url for updating show_taxes cookie. Use 'show' param 
 exists?                  # checks if the customer exists/ is logged in.
 logged_in?               # does the same as exists?
 orders                   # Array<OrderDrop>
+dynamic_fields           # DynamicFieldsDrop
 ```
+See [Dynamic Fields](DynamicFields)  
+
 
 ## Customer register and update form
 
