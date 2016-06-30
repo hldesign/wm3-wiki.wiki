@@ -48,3 +48,4 @@ download_url             # The url will redirect for a temporary download url.
   </div>
 </div>  
 ```
+Note: Don't forget to add `enctype="multipart/form-data"` to the form if any file fields exist.
