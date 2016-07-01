@@ -1,9 +1,9 @@
 # Webshop - Dynamic Fields
 
-[Order](Orders#order)
-[Order Items](OrderItems#order-item)
-[Customers](Customers#liquid)
-
+[Order](Orders#order)        
+[Order Items](OrderItems#order-item)         
+[Customers](Customers#liquid)      
+ 
 ## DynamicFieldsDrop
 
 ### Liquid
