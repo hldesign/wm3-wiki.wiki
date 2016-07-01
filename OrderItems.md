@@ -25,4 +25,5 @@ original_total
 quantity_field_name
 campaign?
 remove_url
+dynamic_fields          # DynamicFieldsDrop
 ```
