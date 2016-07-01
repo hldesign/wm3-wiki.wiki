@@ -29,6 +29,8 @@ payment_method            # Returns PaymentMethodDrop. Order payment method.
 has_shipping_option?      # Boolean: true or false
 has_shipping_method?      # Boolean: true or false
 shipping_option           # Returns ShippingOptionDrop. Selected shipping option.
+dynamic_fields            # DynamicFieldsDrop for order
+item_dynamic_fields       # DynamicFieldsDrop for new order item
 ```
 
 ### Cart
