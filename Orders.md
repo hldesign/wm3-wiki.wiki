@@ -155,6 +155,7 @@ Translation example:
 
 ```
 invalid_payment_settings     # Payment settings were not configured properly
+invalid_payment_request      # Communication error
 invalid_order_configuration  # Something went wrong with the order or payment that prevented the checkout to proceed
 invalid_klarna_request       # Something went wrong with klarna request/answer
 ```
