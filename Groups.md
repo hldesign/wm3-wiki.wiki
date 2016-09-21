@@ -16,12 +16,11 @@ The following list represent the available methods for the groups:
 ```
 Note: `request.search_term` will return the search term used in `groups.search`
 
-
 ### Group
 
 In group pages, the current group can be accessed through the identifier `group`. 
 
-The following list represent the available methods for the group:
+The following list represents the available methods for the group:
 
 ```liquid
 .id                              # group id
@@ -44,6 +43,39 @@ The following list represent the available methods for the group:
 .path                            # Scopes model on path records of the record
 .groups_with_products_in_common  # See Groups with products in common
 ```
+
+### Templates
+
+Group template names need to start with "groups." and have the extension "ws" a valid group name would be groups.awesome_group.ws.
+
+In a group page we have access to group editables:
+
+```liquid
+{{ 'main' | group_editable }}
+```
+
+A group can have multiple editables but the name cannot be the same. It's used as a unique identifier.
+
+You can add a class to an editable, use following:
+
+```liquid
+{{ 'main' | group_editable: class: 'my-class' }}
+```
+
+If you want to create an editable and specify the type, use:
+```liquid
+{{ 'main' | group_editable: type: 'p' }}
+```
+You can check if an editable has content or not using:
+
+```liquid
+{{ 'main' | has_group_editable }}
+
+{{ 'main' | group_editable_if_has }}
+```
+
+The above will return `true` or `false`.
+
 
 ### Groups with products in common
 

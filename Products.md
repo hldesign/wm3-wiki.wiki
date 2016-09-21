@@ -74,6 +74,39 @@ shipping_category_id                   # Integer. WM3 identifier for shipping ca
 shipping_category                      # ShippingCategoryDrop
 ```
 
+### Templates
+
+Product template names need to start with "products." and have the extension "ws" a valid product template name would be products.awesome_product.ws.
+
+In a product page we have access to product editables:
+
+```liquid
+{{ 'main' | product_editable }}
+```
+
+A product can have multiple editables but the name cannot be the same. It's used as a unique identifier.
+
+You can add a class to an editable, use following:
+
+```liquid
+{{ 'main' | product_editable: class: 'my-class' }}
+```
+
+If you want to create an editable and specify the type, use:
+```liquid
+{{ 'main' | product_editable: type: 'p' }}
+```
+You can check if an editable has content or not using:
+
+```liquid
+{{ 'main' | has_product_editable }}
+
+{{ 'main' | product_editable_if_has }}
+```
+
+The above will return `true` or `false`.
+
+
 ### Variants
 See [Variants](Variants)
 

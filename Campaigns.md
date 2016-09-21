@@ -9,8 +9,8 @@ template: `campaigns.ws`
 **Template methods**
 
 ```liquid
-sales         # Array<CampaignDrop>. Ongoing sales campaigns for customer/guest.
-sales?        # Boolean. Any sales?
+store.sales         # Array<CampaignDrop>. Ongoing sales campaigns for customer/guest.
+store.sales?        # Boolean. Any sales?
 ```
 
 ### Single
