@@ -1,61 +1,28 @@
-To fetch a specific list we use the tag `lists`. In the following example we have a list called players with a text column 'full_name'. We use this syntax to fetch information related to this list:
+## Attributes: ##
+
+Below is a list with all the attributes we can use with a lists object:
 
 ```liquid
-{{ lists.player.list_name }}
-{% for player in lists.player.rows %}
-  {{ player.full_name }}
-  ...
-{% endfor %}
+1. lists.list_url.rows (returns an array of list row drops)
+
 ```
 
-In the previous example, we iterated over all list rows, but we can choose to list only the rows that contain a specific value in a certain column. For example, if we want to have only players with the position 'goalkeeper' and then players with position "centre forward", we can do the following:
+## Templates ##
+The lists object is available in all templates.
 
-```liquid
-Goalkeeper
-{% for player in lists.player.position.goalkeeper %}
-  {{ player.full_name }}
-{% endfor %}
-
-Centre Forward
-{% for player in lists.player.position['centre forward'] %}
-  {{ player.full_name }}
-{% endfor %}
-```
-
-### List relations
-
-If you have a column with type single list linked to another list 'teams' you can access the associated row like this:
-
-```liquid
-{% for player in lists.player.rows %}
-  {{ player.team.name }}
-  ...
-{% endfor %}
-```
-If you have a column with type multi list, you can access the associated rows like this:
-
-```liquid
-{% for player in lists.player.rows %}
-  {% for car in player.cars %}
-    {{ car.brand }}
-  {% endfor %}
-{% endfor %}
-```
-
-Listing rows by column value in list relation columns has an extra step, you need to specify the column of the related list to search for the value. Using the previous example, we have:
-
-```liquid
-BMW
-{% for player in lists.player.cars.brand.BMW %}
-  {{ player.full_name }}
-{% endfor %}
-```
-
-**Notes**:
-* Names need to be exact match, it is case sensitive.
-* Names with special characters need to be used inside []. For example, trying to access the välmående column: `lists.player['välmående']`
+See [Lists snippets](Liquid---ListsSnippets)
 
 ## Single rows ##
+
+### Attributes of list object: ###
+
+```liquid
+1. list.column_name (returns the value of that column)
+2. list.list_name (returns the name of the list)
+3. list.rows (returns an array of list rows)
+```
+
+### Templates ###
 
 The url for single rows is `/l/:list_url/:id`.
 
@@ -64,6 +31,8 @@ The template hierarchy for single list rows are:
 * `lists.{:list_url}.tpl`
 * `lists.tpl`
 
+In these templates we have direct access to the list object.
+
 To display current list attributes in template use:
 
 ```
@@ -71,6 +40,4 @@ To display current list attributes in template use:
 {{ list.list_name }}
 ```
 
-To display row values in template use:
-
-`{{ row.variable_name }}`
+See [Lists snippets for examples of accessing row values](Liquid---ListsSnippets)
