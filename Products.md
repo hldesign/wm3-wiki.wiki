@@ -51,7 +51,8 @@ See [Product snippets - pagination](Product-Snippets#product-pagination)
 
 
 ```liquid
-id                                     # Unique database Identifier
+id                                     # product url
+wm3_id                                 # Unique database Identifier
 name
 short_description                      # Wysiwyg
 description                            # Wysiwyg
