@@ -10,7 +10,7 @@ Below is a list with all the attributes we can use with a lists object:
 ## Templates ##
 The lists object is available in all templates.
 
-See [Lists snippets](Liquid---ListsSnippets)
+See [Lists snippets](Liquid---Lists-Snippets)
 
 ## Single rows ##
 
@@ -40,4 +40,4 @@ To display current list attributes in template use:
 {{ list.list_name }}
 ```
 
-See [Lists snippets for examples of accessing row values](Liquid---ListsSnippets)
+See [Lists snippets for examples of accessing row values](Liquid---Lists-Snippets)

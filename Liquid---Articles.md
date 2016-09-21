@@ -25,7 +25,7 @@ To create an article editable we use the following syntax:
 
 **NOTE:** Articles can only have one editable!
 
-See [Article snippets](Liquid---ArticleSnippets)
+See [Article snippets](Liquid---Article-Snippets)
 
 ## Categories ##
 
@@ -41,7 +41,7 @@ In this template we can access a `category` tag, that contains information about
 
 **NOTE:** See the Archive section on how to use the `archive` tag.
 
-See [Article category snippets](Liquid---ArticleCategorySnippets)
+See [Article category snippets](Liquid---Article-Category-Snippets)
 
 ## Archive ##
 
@@ -59,4 +59,4 @@ We then have the tag `archive` that contains all articles found.
 
 ## Monthly Archive ##
 
-See [Article archive snippets](Liquid---ArticleArchiveSnippets)
+See [Article archive snippets](Liquid---Article-Archive-Snippets)

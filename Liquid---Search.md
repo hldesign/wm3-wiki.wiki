@@ -18,7 +18,7 @@ Below is a list with all the attributes we can use with a search object:
 Search template is called `search.tpl`.
 In that template we have access to the tag `search`.
 
-See [Search snippets](Liquid---SearchSnippets)
+See [Search snippets](Liquid---Search-Snippets)
 
 The search form should look something like this:
 
