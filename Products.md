@@ -45,7 +45,7 @@ offset.5.limit.10.paginate  # Products for current page. Skips first 5 and shows
 page                        # Current page number
 ```
 
-See [Product snippets](Product-Snippets#Product-pagination)
+See [Product snippets - pagination](Product-Snippets#product-pagination)
 
 ### ProductDrop (single)
 
