@@ -1,6 +1,10 @@
 # Webshop - Price lists
 
-## Liquid
+The price_list object belongs to the [StoreDrop](Store)
+
+## Attributes: ##
+
+Below is a list with all the attributes we can use with a price_list object:
 
 ```liquid
 id                     

@@ -1,8 +1,9 @@
 # Webshop - Orders
 
-## Liquid
+## Attributes: ##
 
-### Order
+Below is a list with all the attributes we can use with an order object:
+
 ```liquid
 number                    # Order number
 item_total                # Order items total cost

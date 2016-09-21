@@ -18,6 +18,8 @@ Template hierarchy:
 
 The url for calendar archive is `/c/:calendar_url(?date=2013-06)`
 
+See [Event snippets](Liquid---Event-Snippets) for examples of how to use the events in the archive object.
+
 ## Calendars ##
 
 ### Attributes: ###

@@ -14,6 +14,7 @@
 * [Newsletters](Liquid - Newsletters)
 * [Tags(pages)](Liquid-Tags)
 * [Translations](Liquid-Translations)
+* [System](Liquid - System)
 * [WM3 - Forms](WM3-Forms)
 
 ### WM3
@@ -39,3 +40,16 @@
 * [Store](Store)
 * [Variants](Variants)
 * [Translations](Translations)
+
+### Snippets
+* [Articles](Liquid---Article-Snippets)
+* [Article archive](Liquid---Article-Archive-Snippets)
+* [Article category ](Liquid---Article-Category-Snippets)
+* [Calendars](Liquid---Calendars-Snippets)
+* [Event](Liquid---Event-Snippets)
+* [Extranet](Liquid---Extranet-Snippets)
+* [Lists](Liquid---Lists-Snippets)
+* [Newsletters](Liquid---Newsletter-Snippets)
+* [Page](Liquid---Page-Snippets)
+* [Search](Liquid---Search-Snippets)
+* [Product images](ProductImages-Snippets)
