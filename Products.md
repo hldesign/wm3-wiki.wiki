@@ -76,7 +76,7 @@ shipping_category                      # ShippingCategoryDrop
 
 ### Templates
 
-Product template names need to start with "products." and have the extension "ws" a valid product template name would be products.awesome_product.ws.
+Product template names need to start with "products." and have the extension ".ws", a valid product template name would be products.awesome_product.ws.
 
 In a product page we have access to product editables:
 
