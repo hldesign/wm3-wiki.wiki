@@ -17,9 +17,9 @@ See [Lists snippets](Liquid---Lists-Snippets)
 ### Attributes of list object: ###
 
 ```liquid
-1. list.column_name (returns the value of that column)
-2. list.list_name (returns the name of the list)
-3. list.rows (returns an array of list rows)
+1. list.column_name   # returns the value of that column
+2. list.list_name     # returns the name of the list
+3. list.rows          # returns an array of list rows
 ```
 
 ### Templates ###

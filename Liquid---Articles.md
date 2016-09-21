@@ -8,8 +8,8 @@ Below is a list with all the attributes we can use with an article object:
 3. article.url
 4. article.published_at
 5. article.preview
-6. article.content (this should not be used in articles.single.tpl)
-7. article.category_names (Returns an array with category objects)
+6. article.content          # this should not be used in articles.single.tpl
+7. article.category_names   # Returns an array with category objects
 ```
 
 ## Templates ##
