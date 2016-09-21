@@ -26,6 +26,8 @@ random_4           # Returns random products. The number specifies how many prod
 * note(2) - It will filter the products by the first of the following params: search, term, q.
 * note(3) - Variant prices will be included. Ignores filters except search and group.
 
+See [Product snippets](Product-Snippets)
+
 Products drop pagination:
 ```liquid
 all                         # All products
@@ -42,6 +44,8 @@ offset.5.paginate           # Products for current page. Skips first 5 and shows
 offset.5.limit.10.paginate  # Products for current page. Skips first 5 and shows 10 per page
 page                        # Current page number
 ```
+
+See [Product snippets](Product-Snippets#Product-pagination)
 
 ### ProductDrop (single)
 
@@ -73,6 +77,8 @@ property_bar                           # ProductPropertyDrop representing the pr
 shipping_category_id                   # Integer. WM3 identifier for shipping category
 shipping_category                      # ShippingCategoryDrop
 ```
+
+See [Product snippets](Product-Snippets)
 
 ### Templates
 
