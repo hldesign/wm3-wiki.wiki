@@ -1,53 +1,21 @@
 Search template is called `search.tpl`.
+In that template we have access to the tag `search`.
 
-To get the search query use: 
-
-```liquid
-{{ search.query }}
-```
-
-To show result count use:
+## Attributes ##
 
 ```liquid
-{{ search.articles_count }}
-{{ search.pages_count }}
-{{ search.files_count }}
-{{ search.list_rows_count }}
+1. search.query (returns the query that was searched for)
+2. search.articles_count (returns the amount of articles matching the search query)
+3. search.pages_count (returns the amount of pages matching the search query)
+4. search.files_count (returns the amount of files matching the search query)
+5. search.list_rows_count (returns the amount of list rows matching the search query)
+6. search.articles (returns an array of article drops)
+7. search.pages (returns an array of page drops)
+8. search.files (returns an array of media file drops)
+9. search.list_rows (returns an array of list row drops)
 ```
 
-In that template we have access to the tag `search`. And can loop through pages and articles found:
-
-### Articles ###
-```liquid
-{% for article in search.articles %}
- {{ article.title }}
- {{ article.excerpt }}
-{% endfor %}
-```
-
-### Pages ###
-```liquid
-{% for page in search.pages %}
- {{ page.title }}
- {{ page.excerpt }}
-{% endfor %}
-```
-
-### Files ###
-```liquid
-{% for file in search.files %}
- <a href="{{ file.url }}">{{ file.pretty_name }}</a>
-{% endfor %}
-```
-
-### List rows ###
-```liquid
-{% for row in search.list_rows %}
- <a href="{{ row.url }}">{{ row.search_title }}</a>
-{% endfor %}
-```
-
-We can also use `search.query` to get the search parameter.
+See [Search snippets](Liquid---SearchSnippets)
 
 The search form should look something like this:
 

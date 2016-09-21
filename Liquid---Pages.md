@@ -1,3 +1,25 @@
+## Attributes ##
+
+```liquid
+1.  page.id
+2.  page.url
+3.  page.root_page (returns root page drop)
+4.  page.parent_page (returns parent page drop)
+5.  page.ancestor_ids (returns a list of ancestor ids, starting with the root id and ending with the parent id)
+6.  page.link_page (returns true or false)
+7.  page.children (returns an array of page drops)
+8.  page.ancestors (returns an array of page drops)
+9.  page.tags (returns an array of tag drops)
+10. page.excerpt (returns excerpt from page)
+11. page.published_editables (returns hash)
+12. page.saved_editables (returns hash)
+13. page.target_page (if this page is a link page and points to another page in the current site, it returns it)
+14. page.seo (returns seo drop)
+
+```
+
+## Editables ##
+
 To create editables for pages we use `page_editable`.
 
 ```liquid
@@ -26,43 +48,5 @@ You can check if an editable has content or not using:
 
 The above will return `true` or `false`.
 
+See [Page snippets](Liquid---PageSnippets)
 
-## Ancestors & Breadcrumbs ##
-Ancestors can be retrieved from a page by using the `ancestors` method. 
-
-Here is an example to get the current page breadcrumbs:
-```liquid
-{% for ancestor in page.ancestors %}
-  <span>\ {{ ancestor.title }}</span>
-{% endfor %}
-<span>\ {{ page.title }}</span>
-```
-
-## Get all pages by tags ##
-
-You can get a list with all pages that has been tagged with a tag:
-
-```liquid
-{% assign pages = 'popular, cool' | pages_by_tags %}
-    
-{% for p in pages %}
-  <p>{{ p.title }} </p>
-{% endfor %}
-```
-
-## Get all pages groups by first letter ##
-
-```liquid
-<ul>
-  {% for group in site.grouped_pages %}
-    <li>
-      {{ group[0] }}
-      <ul>
-        {% for page in group[1] %}
-          <a href="{{ page.url }}">{{ page.title }}</a>
-        {% endfor %}
-      </ul>
-    </li>
-  {% endfor %}
-</ul>
-```
