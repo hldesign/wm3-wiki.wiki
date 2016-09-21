@@ -1,4 +1,6 @@
-## Attributes ##
+## Attributes: ##
+
+Below is a list with all the attributes we can use with a page object:
 
 ```liquid
 1.  page.id

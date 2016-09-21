@@ -1,7 +1,6 @@
-Search template is called `search.tpl`.
-In that template we have access to the tag `search`.
+## Attributes: ##
 
-## Attributes ##
+Below is a list with all the attributes we can use with a search object:
 
 ```liquid
 1. search.query (returns the query that was searched for)
@@ -14,6 +13,10 @@ In that template we have access to the tag `search`.
 8. search.files (returns an array of media file drops)
 9. search.list_rows (returns an array of list row drops)
 ```
+
+## Templates ##
+Search template is called `search.tpl`.
+In that template we have access to the tag `search`.
 
 See [Search snippets](Liquid---SearchSnippets)
 
