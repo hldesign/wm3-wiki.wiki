@@ -18,7 +18,7 @@ Template hierarchy:
 
 The url for calendar archive is `/c/:calendar_url(?date=2013-06)`
 
-## Calendar ##
+## Calendars ##
 
 ### Attributes: ###
 
@@ -92,6 +92,8 @@ calendar.upcoming_events
 calendar.ongoing_and_upcoming_events
 calendar.monthly_archive
 ```
+
+See [Calendars snippets](Liquid---Calendars-Snippets)
 
 ### Calendar templates ###
 
