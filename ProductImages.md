@@ -14,6 +14,7 @@ url                # Media File url (original)
 original           # Media File url
 small              # Media File small image url
 medium             # Media File medium image url
+tags               # Array with tag drops
 ```
 
 See [ProductImages Snippets](ProductImages-Snippets)
