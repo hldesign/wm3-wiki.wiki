@@ -57,9 +57,11 @@ name
 short_description                      # Wysiwyg
 description                            # Wysiwyg
 master                                 # VariantDrop
-images                                 # Array with ProductImageDrop(s)
-images_distinct                        # Array with ProductImageDrop(s). Non-repeated images.
-first_image                            # ProductImageDrop or nil if does not exist.
+files                                  # Array with ProductFileDrop(s)
+files_distinct                         # Array with ProductFileDrop(s). Non-repeated files.
+images                                 # Array with ProductFileDrop(s). Returns only the images from the files array.
+images_distinct                        # Array with ProductFileDrop(s). Non-repeated images.
+first_image                            # ProductFileDrop with the first image or nil if does not exist.
 price                                  # Lowest product variant's price for current user.
 prices                                 # Returns PricesDrop. See variants page.
 url                                    # Path for the product
