@@ -15,8 +15,9 @@ stock_item        # StockItemDrop. See below.
 stock             # alias for stock_item
 properties        # Array with ProductPropertyDrop(s)
 option_values     # Array with OptionValueDrop(s)
-images            # Array with ProductImageDrop(s)
-first_image       # ProductImageDrop or nil if does not exist.
+files             # Array with ProductFileDrop(s)
+images            # Array with ProductFileDrop(s). Returns only the images from the files array.
+first_image       # ProductFileDrop with the first image or nil if does not exist.
 in_stock?         # Boolean, true or false
 property_size     # ProductPropertyDrop. Returns the variant's property for the specified name,
                   # in this case 'size'.
