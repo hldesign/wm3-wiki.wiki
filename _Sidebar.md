@@ -53,4 +53,4 @@
 * [Page](Liquid---Page-Snippets)
 * [Search](Liquid---Search-Snippets)
 * [Products](Product-Snippets)
-* [Product images](ProductImages-Snippets)
+* [Product files](ProductFiles-Snippets)
