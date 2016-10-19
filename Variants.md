@@ -99,6 +99,7 @@ type_name             # Shortcut for option_type.name
 type_presentation     # Shortcut for option_type.type_presentation
 option_type           # Return OptionTypeDrop for this value.
 checked?              # To be used together with product filters.
+image_url             # Returns the image url
 ```
 
 ### OptionTypeDrop
