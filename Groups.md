@@ -50,6 +50,8 @@ The following list represents the available methods for the group:
 .published_editables
 .saved_editables
 .groups_with_products_in_common  # See Groups with products in common
+.visible                         # Returns boolean
+.visible?                        # Returns boolean
 ```
 
 ### Templates
