@@ -54,5 +54,5 @@ download_url             # The url will redirect for a temporary download url.
 ```
 Note: Don't forget to add `enctype="multipart/form-data"` to the form if any file fields exist.
 
-To delete a file, send the following param with the value of 'true':
-```customer[dynamic_fields][{{field.name}}][delete]``
+To delete a file, send the following param with the value of 'true':    
+`customer[dynamic_fields][{{field.name}}][delete]`
