@@ -45,7 +45,7 @@ The following list represents the available methods for the group:
 .subtree_products                # returns an array with products that belong to the current group and all the groups decendants.
 .root                            # returns the root of this group's tree.
 .sub_root                        # checks the group tree and returns the ancestor on the second level
-.path                            # Scopes model on path records of the record
+.path                            # Breadcrumbs for group. Scopes model on path records of the record
 .excerpt                         # Returns raw text version of the groups publisehd editables
 .published_editables
 .saved_editables
