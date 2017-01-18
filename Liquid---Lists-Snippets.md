@@ -56,7 +56,7 @@ BMW
 * Names with special characters need to be used inside []. For example, trying to access the välmående column: `lists.player['välmående']`
 
 
-### Webshop columns
+### Webshop relations
 
 If a list has a column of webshop type, when accessing the row's column value, an array of either `CampaignDrop`, `GroupDrop`, `VariantDrop` will be returned, depending on the chosen type.
 
