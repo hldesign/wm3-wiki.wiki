@@ -54,3 +54,19 @@ BMW
 **Notes**:
 * Names need to be exact match, it is case sensitive.
 * Names with special characters need to be used inside []. For example, trying to access the välmående column: `lists.player['välmående']`
+
+
+### Webshop columns
+
+If you have a column with a webshop type, you can access the associated resources like this:
+
+```liquid
+{% for slideshow in lists.campaigns_slideshow.rows %}
+  {% for campaign in slideshow.campaigns %}
+    <h1>{{ campaign.name }}</h1>
+  {% endfor %}
+{% endfor %}
+```
+
+Depending on the column type, it will return an array of `CampaignDrop`, `GroupDrop`, `VariantDrop`.
+
