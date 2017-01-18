@@ -58,7 +58,9 @@ BMW
 
 ### Webshop columns
 
-If you have a column with a webshop type, you can access the associated resources like this:
+If a list has a column of webshop type, when accessing the row's column value, an array of either `CampaignDrop`, `GroupDrop`, `VariantDrop` will be returned, depending on the chosen type.
+
+An example for a slideshow list with a column named `campaigns` of type `campaigns` would be:
 
 ```liquid
 {% for slideshow in lists.campaigns_slideshow.rows %}
@@ -68,5 +70,4 @@ If you have a column with a webshop type, you can access the associated resource
 {% endfor %}
 ```
 
-Depending on the column type, it will return an array of `CampaignDrop`, `GroupDrop`, `VariantDrop`.
 
