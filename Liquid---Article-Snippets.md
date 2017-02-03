@@ -24,7 +24,20 @@ If we only want to get specific categories in loop use:
 {% endfor %}
 ```
 
-If we want to exclude specific categories in loop use:
+If we want to exclude articles that have any of the specified categories:
+
+```liquid
+{% for article in articles.except2_cat2_cat5.8 %}
+  <article>
+    <h2 class="article-page-title"><a href="{{ article.url }}" title="{{ article.title }}">{{ article.title }}</a></h2>
+    <div class="entry">
+      {{ article.content }}
+    </div>
+  </article>
+{% endfor %}
+```
+
+If we want to exclude articles that have all of the specified categories:
 
 ```liquid
 {% for article in articles.except_cat2_cat5.8 %}
