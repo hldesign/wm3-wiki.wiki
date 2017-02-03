@@ -5,10 +5,10 @@
 Below is a list with all the attributes we can use with an archive object:
 
 ```liquid
-1. archive.events   # returns an array of event drops
+1. archive.events   # returns an events object
 2. archive.month
 3. archive.url
-4. archive.count    # returns the amount of events in the archive)
+4. archive.count    # returns the amount of events in the archive
 ```
 
 Template hierarchy:
@@ -32,9 +32,9 @@ Below is a list with all the attributes we can use with a calendars object:
 3.  calendars['calendar_url']               # returns a single calendar drop
 4.  calendars.now                           # returns formated DateTime.now
 5.  calendars.today                         # returns formated Date.today
-6.  calendars.events                        # returns an array of event drops
-7.  calendars.ongoing_events                # returns an array of events that are ongoing
-8.  calendars.upcoming_events               # returns an array of events that are upcoming)
+6.  calendars.events                        # returns an events object
+7.  calendars.ongoing_events                # returns an events object with 'ongoing' filter
+8.  calendars.upcoming_events               # returns an events object with 'upcoming' filter
 9.  calendars.ongoing_and_upcoming_events
 10. calendars.monthly_archive               # returns a calendar arhive drop)
 11. calendars.ics_url                       # url to be used with synchronization of other calendar services)
@@ -44,7 +44,22 @@ See [Calendars snippets](Liquid---Calendars-Snippets)
 
 ## Events ##
 
-### Attributes: ###
+### EventsDrop Attributes: ###
+Below is a list with all the attributes we can use with an events object:
+
+```liquid
+group_by_month_days    # Returns an array of DateItemsDrop representing the days of the month
+group_by_month_weeks   # Returns an array of weeks with an array of DateItemsDrop representing the days of the week
+date                   # If present, returns the date specified in the request, otherwise returns today
+datetime               # datetime representation of date
+start_at_desc          # Orders the events by start_at DESC and returns self an events object
+include_tags_tag1      # Returns events that have any of the specified tag(s)
+exclude_tags_tag2      # Returns events that do not have any of the specified tag(s)
+only_calendarurl       # Returns events that belong to any of the specified calendars
+except_calendarurl     # Returns events that do not belong to any of the specified calendars
+```
+
+### EventDrop attributes: ###
 
 Below is a list with all the attributes we can use with an event object:
 
