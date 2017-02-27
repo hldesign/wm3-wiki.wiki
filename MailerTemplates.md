@@ -1,5 +1,16 @@
 # Mailer Templates
 
+### Subscription Activation
+Template name: `subscriber_activation`  
+Template type: `Mailer (System)`
+
+Liquid methods:
+```liquid
+site             # Site liquid drop
+locale
+subscriber       # Subscriber liquid drop
+```
+
 ### WM3 Forms
 Template name: whatever you want  
 Template type: `Mailer (System)`
