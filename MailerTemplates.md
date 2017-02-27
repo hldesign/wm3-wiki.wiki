@@ -1,6 +1,6 @@
 # Mailer Templates
 
-### Subscription Activation
+### Newsletters Subscription Activation
 Template name: `subscriber_activation`  
 Template type: `Mailer (System)`
 
