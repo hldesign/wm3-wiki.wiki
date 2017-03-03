@@ -21,6 +21,7 @@ preload_prices     # Preloads the product prices. May slow things down if not us
 preload_groups     # Preloads the product groups.
 sales              # Only display products with ongoing sales.
 random_4           # Returns random products. The number specifies how many products are returned. Products are only filtered by store, group, campaign or sales. No other filters apply.
+sort.name_asc      # Orders the returned products by 'Name ascending'. Supported values: 'rank', 'name_asc', 'name_desc', 'position_asc', 'position_desc', 'price_asc', 'price_desc'
 ```
 * note(1) - Supported filters: min price, max price, properties and option types.
 * note(2) - It will filter the products by the first of the following params: search, term, q.
