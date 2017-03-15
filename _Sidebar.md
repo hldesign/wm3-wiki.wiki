@@ -9,7 +9,7 @@
 * [Search](Liquid-Search)
 * [Lists](Liquid-Lists)
 * [Extranet](Liquid-Extranet)
-* [Calendars & Events](Liquid-Calendars & Events)
+* [Calendars & Events](Liquid-Calendars-&-Events)
 * [Media Files](Liquid-Media Files)
 * [Newsletters](Liquid-Newsletters)
 * [Tags(pages)](Liquid-Tags)
