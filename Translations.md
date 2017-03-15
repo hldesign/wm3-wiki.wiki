@@ -53,7 +53,7 @@ invalid_invitation_token        # alert: attempt to accept invitation with inval
 
 ### Order/Order items:
 
-See [Order Notifications](Orders#webshop-order-notifications)
+See [Order Notifications](Orders#webshop---order-notifications)
 
 ### Stock Items
 
