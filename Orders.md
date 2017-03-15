@@ -52,26 +52,26 @@ shipping_methods     # Array with ShippingMethodDrop
 ### Stock exceeded - alert
 
 *For non backorderable products*
-Occurrence: When the requested quantity for a product or the existent quantity of the order item exceeds the stock quantity. See [Quantity removed](Orders#quantity-removed---alert).    
-Translation key: `stock_exceeded`    
-Type: alert    
-Available params: 
+Occurrence: When the requested quantity for a product or the existent quantity of the order item exceeds the stock quantity. See [Quantity removed](Orders#quantity-removed---alert).
+Translation key: `stock_exceeded`
+Type: alert
+Available params:
 ```
 sku
 id
 variant_id
 ```
-Translation example:  
+Translation example:
 `%{sku}: Requested quantity exceeds stock availability`
 
 
 ### Quantity removed - alert
 
 *For non backorderable products*
-Occurence: When the requested quantity for a product or the existent quantity of the order item exceeds the stock quantity but there is a lesser amount in stock. The existent stock quantity is used instead.  
-Translation key: `quantity_removed`    
-Type: alert    
-Available params: 
+Occurence: When the requested quantity for a product or the existent quantity of the order item exceeds the stock quantity but there is a lesser amount in stock. The existent stock quantity is used instead.
+Translation key: `quantity_removed`
+Type: alert
+Available params:
 ```
 sku
 id
@@ -81,48 +81,48 @@ old_quantity
 new_quantity
 quantity
 ```
-Translation example:  
+Translation example:
 `%{sku}: The quantity was changed from %{old_quantity} to %{new_quantity} due to stock availability`
 
 
 ### Not available - alert
 
-Occurrence: When the requested variant or the existent order item is no longer available. Not available variants are not listed in the webshop. This could be due to the product or variant being disabled or the 'available on' date being changed.     
-Translation key: `not_available`    
-Type: alert    
-Available params: 
+Occurrence: When the requested variant or the existent order item is no longer available. Not available variants are not listed in the webshop. This could be due to the product or variant being disabled or the 'available on' date being changed.
+Translation key: `not_available`
+Type: alert
+Available params:
 ```
 sku
 id
 variant_id
 quantity
 ```
-Translation example:  
+Translation example:
 `%{sku}: The variant is no longer available.`
 
 
 ### Not for sale - alert
 
-Occurrence: When the requested variant or the existent order item is no longer for sale. Not for sale variants are still listed in the webshop. This is caused by changing the 'not for sale' setting of the associated stock.     
-Translation key: `not_for_sale`    
-Type: alert    
-Available params: 
+Occurrence: When the requested variant or the existent order item is no longer for sale. Not for sale variants are still listed in the webshop. This is caused by changing the 'not for sale' setting of the associated stock.
+Translation key: `not_for_sale`
+Type: alert
+Available params:
 ```
 sku
 id
 variant_id
 quantity
 ```
-Translation example:  
+Translation example:
 `%{sku}: The variant is not available for sale in the webshop. Please contact the store for further information.`
 
 
 ### Product backordered message - warning
 
-Occurence: When the quantity of a product added to the cart exceeds the stock quantity. For backorderable products.    
-Translation key: `product_backordered_message`    
-Type: warning    
-Available params: 
+Occurence: When the quantity of a product added to the cart exceeds the stock quantity. For backorderable products.
+Translation key: `product_backordered_message`
+Type: warning
+Available params:
 ```
 sku
 id
@@ -133,22 +133,22 @@ out_of_stock_message
 delivery_time_in_stock
 delivery_time_out_of_stock
 ```
-Translation example:  
+Translation example:
 `The product is not available in stock. Estimated delivery time: %{delivery_time_out_of_stock}.`
 
 
 ### Variant removed - notice
 
 Occurrence: When the variant/order item is removed from the card.
-Translation key: `variant_removed`    
-Type: notice    
-Available params: 
+Translation key: `variant_removed`
+Type: notice
+Available params:
 ```
 sku
 id
 variant_id
 ```
-Translation example:  
+Translation example:
 `%{sku} was removed from your order.`
 
 
@@ -186,7 +186,7 @@ Example:
   <p class="warning">{{ n.message }}</p>
 {% endfor %}
 
-# or 
+# or
 
 {% for type in notifications[item.variant_id] %}
   {% for n in type[1] %}

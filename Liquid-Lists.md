@@ -10,7 +10,7 @@ Below is a list with all the attributes we can use with a lists object:
 ## Templates ##
 The lists object is available in all templates.
 
-See [Lists snippets](Liquid---Lists-Snippets)
+See [Lists snippets](Liquid-Lists-Snippets)
 
 ## Single rows ##
 
@@ -26,7 +26,7 @@ See [Lists snippets](Liquid---Lists-Snippets)
 
 The url for single rows is `/l/:list_url/:id`.
 
-The template hierarchy for single list rows are: 
+The template hierarchy for single list rows are:
 
 * `lists.{:list_url}.tpl`
 * `lists.tpl`
@@ -40,4 +40,4 @@ To display current list attributes in template use:
 {{ list.list_name }}
 ```
 
-See [Lists snippets for examples of accessing row values](Liquid---Lists-Snippets)
+See [Lists snippets for examples of accessing row values](Liquid-Lists-Snippets)

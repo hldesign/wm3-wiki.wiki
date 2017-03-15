@@ -13,7 +13,7 @@ subscriber.company
 subscriber.unsubscribe_url
 ```
 
-See [Newsletter snippets](Liquid---Newsletter-Snippets)
+See [Newsletter snippets](Liquid-Newsletter-Snippets)
 
 ### Importing subscribers
 Create a .csv file with following columns:

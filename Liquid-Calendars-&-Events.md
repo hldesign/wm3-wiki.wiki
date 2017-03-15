@@ -18,7 +18,7 @@ Template hierarchy:
 
 The url for calendar archive is `/c/:calendar_url(?date=2013-06)`
 
-See [Event snippets](Liquid---Event-Snippets) for examples of how to use the events in the archive object.
+See [Event snippets](Liquid-Event-Snippets) for examples of how to use the events in the archive object.
 
 ## Calendars ##
 
@@ -40,7 +40,7 @@ Below is a list with all the attributes we can use with a calendars object:
 11. calendars.ics_url                       # url to be used with synchronization of other calendar services)
 ```
 
-See [Calendars snippets](Liquid---Calendars-Snippets)
+See [Calendars snippets](Liquid-Calendars-Snippets)
 
 ## Events ##
 
@@ -93,7 +93,7 @@ Template hierarchy:
 
 The url for single events is `/c/:calendar_url/e/:id`
 
-See [Event snippets](Liquid---Event-Snippets)
+See [Event snippets](Liquid-Event-Snippets)
 
 ## Calendar ##
 
@@ -110,7 +110,7 @@ calendar.ongoing_and_upcoming_events
 calendar.monthly_archive
 ```
 
-See [Calendars snippets](Liquid---Calendars-Snippets)
+See [Calendars snippets](Liquid-Calendars-Snippets)
 
 ### Calendar templates ###
 

@@ -8,13 +8,13 @@ already_exists       # %{field} existerar redan.
 confirmation_error   # %{field} matchar ej, försök igen.
 record_invalid       # Unable to save your changes.
 value_too_short      # field is too short
-not_a_number         
+not_a_number
 less_than
 ```
 
 
 ### Webshop Mailer Subjects
-See [Mailer Templates](MailerTemplates)  
+See [Mailer Templates](MailerTemplates)
 ```liquid
 password_reset                  # Subject for Password reset email.
 welcome
@@ -32,7 +32,7 @@ See [Customer Notifications](Customers#notifications-and-error-messages)
 ```liquid
 customer_registered             # notice: customer was registered
 customer_registration_complete  # notice: customer accepted the invitation and completed the registration
-profile_saved                   # notice: profile was updated successfully 
+profile_saved                   # notice: profile was updated successfully
 instructions_sent               # notice: instruction for password reset have been sent to customer email.
 password_updated                # notice: password updated.
 
@@ -53,7 +53,7 @@ invalid_invitation_token        # alert: attempt to accept invitation with inval
 
 ### Order/Order items:
 
-See [Order Notifications](Orders#webshop---order-notifications)
+See [Order Notifications](Orders#webshop-order-notifications)
 
 ### Stock Items
 

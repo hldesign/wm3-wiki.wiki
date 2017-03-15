@@ -11,5 +11,5 @@ We can access the logged in user using the `extranet_user` tag. The following at
 5.extranet_group_ids          # returns an array of extranet groups ids
 ```
 
-See [Extranet snippets](Liquid---Extranet-Snippets)
+See [Extranet snippets](Liquid-Extranet-Snippets)
 

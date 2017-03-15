@@ -50,5 +50,5 @@ You can check if an editable has content or not using:
 
 The above will return `true` or `false`.
 
-See [Page snippets](Liquid---Page-Snippets)
+See [Page snippets](Liquid-Page-Snippets)
 
