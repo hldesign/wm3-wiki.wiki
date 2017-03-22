@@ -1,3 +1,4 @@
+WM3 helper methods
 ```
 @Shop =
   number_to_currency: (value, precision = 2) ->
