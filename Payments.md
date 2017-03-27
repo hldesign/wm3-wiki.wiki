@@ -30,6 +30,6 @@ javascript            # Script tag
 
 ### Liquid filter tags
 
-``payment_method_logo``         # Ex: {{ pm | payment_method_logo: color }}
+``payment_method_logo``         # Ex: `{{ pm | payment_method_logo: color }}`
 ```payment_method_info_image```
 ```payment_method_tooltip```
