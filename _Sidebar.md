@@ -33,6 +33,7 @@
 * [Groups](Groups)
 * [Orders](Orders)
 * [Order Items](OrderItems)
+* [Payments](Payments)
 * [Price Lists](PriceLists)
 * [Products](Products)
 * [Product Files](ProductFiles)
