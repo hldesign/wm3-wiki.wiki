@@ -1,9 +1,8 @@
 # Webshop - Payments & Payment Methods
 
-## Liquid
+## Payment method
 
-### Payment method
-
+### Liquid
 ```liquid
 id
 merchant_id
@@ -28,3 +27,9 @@ info_image
 tooltip
 javascript            # Script tag
 ```
+
+### Liquid filter tags
+
+```payment_method_logo```         # Ex: {{ pm | payment_method_logo: color }}
+```payment_method_info_image```
+```payment_method_tooltip```
