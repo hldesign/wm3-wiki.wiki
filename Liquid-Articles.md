@@ -7,7 +7,7 @@ Below is a list with all the attributes we can use with an article object:
 2. article.title
 3. article.url
 4. article.published_at
-5. article.preview
+5. article.preview          # The preview image associated with the article
 6. article.content          # this should not be used in articles.single.tpl
 7. article.category_names   # Returns an array with category objects
 ```
