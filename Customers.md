@@ -31,6 +31,9 @@ exists?                  # checks if the customer exists/ is logged in.
 logged_in?               # does the same as exists?
 orders                   # Array<OrderDrop>
 dynamic_fields           # DynamicFieldsDrop
+current_contract         # Active contract.
+ongoing_contracts        # Array<ContractDrop> with ongoing contracts
+all_contracts            # Array<ContractDrop> with all contracts
 ```
 See [Dynamic Fields](DynamicFields)  
 
