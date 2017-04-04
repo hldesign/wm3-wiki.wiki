@@ -28,6 +28,7 @@
 * [API](Api)
 * [Addresses](Addresses)
 * [Campaigns](Campaigns)
+* [Contracts](Contracts)
 * [Customers](Customers)
 * [Dynamic Fields](DynamicFields)
 * [Groups](Groups)
