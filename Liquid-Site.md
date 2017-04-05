@@ -13,3 +13,9 @@ You can check if an editable has content or not using:
 ```
 
 The above will return `true` or `false`.
+
+
+Access the site properties:
+```liquid
+{{ site.properties['my_property_name'] }}
+```
