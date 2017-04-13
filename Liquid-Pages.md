@@ -18,6 +18,7 @@ Below is a list with all the attributes we can use with a page object:
 13. page.target_page          # if this page is a link page and points to another page in the current site, it returns it
 14. page.seo                  # returns seo drop
 15. page.visible_menu?        # returns true or false
+16. page.title                # returns title
 ```
 
 ## Editables ##
