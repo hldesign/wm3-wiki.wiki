@@ -26,8 +26,13 @@ We can add a custom class that the element will use:
 {{ 'root' | menu: 'nav navbar-nav' }}
 ```
 
+
+<!-- CURRENTLY UNAVAILIBLE
+
 To change classname for active menu-item we can use:
 
 ```liquid
 {{ 'root' | menu: 'nav navbar-nav', 'active-item' }}
 ```
+
+-->
