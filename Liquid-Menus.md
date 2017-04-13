@@ -27,7 +27,7 @@ We can add a custom class that the element will use:
 ```
 
 
-<!-- CURRENTLY UNAVAILIBLE
+# CURRENTLY UNAVAILIBLE
 
 To change classname for active menu-item we can use:
 
@@ -35,4 +35,3 @@ To change classname for active menu-item we can use:
 {{ 'root' | menu: 'nav navbar-nav', 'active-item' }}
 ```
 
--->
