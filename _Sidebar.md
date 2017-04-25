@@ -26,6 +26,7 @@
 
 ### Webshop
 * [API](Api)
+* [Public API](ShopPublicAPI)
 * [Addresses](Addresses)
 * [Campaigns](Campaigns)
 * [Contracts](Contracts)
