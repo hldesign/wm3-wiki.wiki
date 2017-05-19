@@ -1,6 +1,6 @@
 ## Javascript Helpers ##
 
-### Disable button with text on click
+### Disable button on click
 Adding the attribute `data-disable-with` to a button will disable it after clicking, preventing users from double clicking. The buttons content will be replaced with the attribute's value.
 
 Example:   
