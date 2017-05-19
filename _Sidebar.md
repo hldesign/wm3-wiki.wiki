@@ -44,6 +44,7 @@
 * [Store](Store)
 * [Variants](Variants)
 * [Translations](Translations)
+* [Helpers](Helpers)
 
 ### Snippets
 * [Articles](Liquid-Article-Snippets)
