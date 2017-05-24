@@ -8,17 +8,18 @@ id
 merchant_id
 terms_uri
 environment
-name
-presentation
-backend_name
-gateway_identifier
-provider_type         # Alias for gateway_identifier
-has_invoice_fee?
-invoice_fee
 settings
 active?
-is_default?
-default?              # Alias for is_default?
+name                  # DEPRECATED! Replace all occurrences with presentation
+backend_name          # The `name` attribute in the admin section
+presentation          # Localised presentation
+description           # Localised description
+gateway_identifier
+provider_type         # Alias for gateway_identifier
+invoice_fee?
+invoice_fee
+default?
+is_default?           # Alias for default?
 logo?
 info_image?
 tooltip?
