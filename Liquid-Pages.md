@@ -3,22 +3,27 @@
 Below is a list with all the attributes we can use with a page object:
 
 ```liquid
-1.  page.id
-2.  page.url
-3.  page.root_page            # returns root page drop
-4.  page.parent_page          # returns parent page drop
-5.  page.ancestor_ids         # returns a list of ancestor ids, starting with the root id and ending with the parent id
-6.  page.link_page            # returns true or false
-7.  page.children             # returns an array of page drops
-8.  page.ancestors            # returns an array of page drops
-9.  page.tags                 # returns an array of tag drops
-10. page.excerpt              # returns excerpt from page
-11. page.published_editables  # returns hash
-12. page.saved_editables      # returns hash
-13. page.target_page          # if this page is a link page and points to another page in the current site, it returns it
-14. page.seo                  # returns seo drop
-15. page.visible_menu?        # returns true or false
-16. page.title                # returns title
+id
+url
+root_page            # returns root page drop
+parent_page          # returns parent page drop
+ancestor_ids         # returns a list of ancestor ids, starting with the root id and ending with the parent id
+link_page            # returns true or false
+children             # returns an array of page drops
+ancestors            # returns an array of page drops
+tags                 # returns an array of tag drops
+excerpt              # returns excerpt from page
+published_editables  # returns hash
+saved_editables      # returns hash
+target_page          # if this page is a link page and points to another page in the current site, it returns it
+seo                  # returns seo drop
+visible_menu?        # returns true or false
+title                # returns title
+published?           # returns true or false
+protected?           # returns true or false
+created_at           # returns the timestamp when the page was created
+updated_at           # returns the timestamp when the page was last updated
+content_updated_at   # returns the timestamp when the page content (editables) were last updated.
 ```
 
 ## Editables ##
