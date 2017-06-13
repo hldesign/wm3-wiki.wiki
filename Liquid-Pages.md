@@ -46,6 +46,12 @@ If you want to create an editable and specify the type, use:
 ```liquid
 {{ 'main' | page_editable: type: 'p' }}
 ```
+
+If you want to use both, use:
+```liquid
+{{ 'main' | page_editable: type: 'p', class: 'my-class' }}
+```
+
 You can check if an editable has content or not using:
 
 ```liquid
