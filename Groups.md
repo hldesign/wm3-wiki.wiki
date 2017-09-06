@@ -9,6 +9,7 @@ Groups are available in all templates through the identifier `groups`, as long a
 The following list represent the available methods for the groups:
 
 ```liquid
+.all            # Array with all the groups in the webshop
 .root_items     # Array with the root groups
 .tree           # Array with the root groups but will preload all their descendants
 .group_url      # Group with matching url
