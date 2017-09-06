@@ -30,6 +30,7 @@ The following list represents the available methods for the group:
 .name                            # group name
 .position                        # group position
 .image_url                       # group image url
+.tags                            # returns an array of tag drops
 .url                             # group url w/ full path. Ex.`http://demo.wm3.se/catalog/groups/my-group`
 .default_url                     # group url w/o full path. Ex.`my-group`
 .active?                         # true if this group is active
