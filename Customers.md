@@ -139,6 +139,12 @@ customer[email]            # Required
 customer[password]         # Required
 ```    
 
+To redirect user when login use: 
+
+```liquid
+<input type="hidden" name="redirect_to" value="/page-url" />
+```
+
 ### Register
 Template name: `customer.register`  
 Template type: `Webshop`    
