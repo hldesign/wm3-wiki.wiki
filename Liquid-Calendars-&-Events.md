@@ -81,7 +81,7 @@ Below is a list with all the attributes we can use with an event object:
 15. event.location_lng
 16. event.show_end_at             # Returns true if event has both start and end date and they are
                                   # not in the same day. Returns false otherwise.
-18. event.tags                    # Return the event tags.
+18. event.tags                    # Return the event tags in a Drop.
 19. event.calendar                # Returns the calendar drop that belongs to the event
 20. event.show_end_at             # Returns true if event has both start and end date and they are not in the same day.
 ```
