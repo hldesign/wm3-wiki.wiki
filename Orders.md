@@ -19,6 +19,7 @@ shipment_pre_tax_total    # Shipment pre tax total
 shipment_after_tax_total  # Same as shipment_total
 total                     # Order items + shipment cost
 payment_total             # What the customer has paid
+weight_total              # Total weight of all order_items product variant
 item_count                # Number of items
 campaign_code
 order_items               # Array with OrderItemDrop
