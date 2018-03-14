@@ -127,8 +127,13 @@ Calendar templates have access to standard liquid methods.
 
 To create navigation buttons use the following:
 ```liquid
+By month:
 <a href="{{ calendar_back_path }}" data-calendar-target="_wrapping_html_selector_">Previous</a>
 <a href="{{ calendar_next_path }}" data-calendar-target="_wrapping_html_selector_">Next</a>
+
+By week:
+<a href="{{ calendar_week_back_path }}" data-calendar-target="_wrapping_html_selector_">Previous</a>
+<a href="{{ calendar_week_next_path }}" data-calendar-target="_wrapping_html_selector_">Next</a>
 ```
 
 There are some important steps here:
