@@ -48,6 +48,7 @@ See [Calendars snippets](Liquid-Calendars-Snippets)
 Below is a list with all the attributes we can use with an events object:
 
 ```liquid
+group_by_week_days     # Returns an array of DateItemsDrop representing the days of the week
 group_by_month_days    # Returns an array of DateItemsDrop representing the days of the month
 group_by_month_weeks   # Returns an array of weeks with an array of DateItemsDrop representing the days of the week
 date                   # If present, returns the date specified in the request, otherwise returns today
