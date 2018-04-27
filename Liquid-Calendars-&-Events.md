@@ -140,3 +140,20 @@ There are some important steps here:
 * Navigation button must have `data-calendar-target` attribute to work and its value must be a valid selector, using the previous example, it should be `data-calendar-target="#calendar-container"`
 * The content of data-calendar-target will be replaced by a newly generated calendar template with the chosen month.
 * `calendar_back_path` and `calendar_next_path` are generated based on the current calendar template and the selected date. Next is date + 1 month and previous is date - 1 month.
+
+### Other endpoints ###
+
+Calendars are also exposed as ics, rss and csv .
+
+#### RSS ####
+
+By default the rss representation of the calendar shows twenty events ordered by starting time descending.
+
+There are also three filters that can be added as parameters to the endpoint.
+
+
+| Option                | Meaning                                                           |
+| --------------------- | ----------------------------------------------------------------- |
+| upcoming              | Show only events that haven't started.                            |
+| ongoing               | Show only events that have started and haven't ended.             |
+| ongoing_and_upcoming  | Show only upcoming and ongoing events; events that haven't ended. |
