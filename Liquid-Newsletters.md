@@ -17,7 +17,7 @@ subscriber.opt_out_url
 ```
 
 The pages the links lead to can be customised by creating a Mailer template with the corresponding name: 
-`subscriber_activate`, `subscriber_unsubscribe`, `subscriber_opt_in` or `subscriber_opt_out`.
+`subscriber_activation`, `subscriber_unsubscribe`, `subscriber_opt_in` or `subscriber_opt_out`.
 
 Liquid methods:
 ```liquid
