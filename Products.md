@@ -80,6 +80,7 @@ relation_foo                           # Array with ProductDrop representing the
 property_bar                           # ProductPropertyDrop representing the property with the name bar
 shipping_category_id                   # Integer. WM3 identifier for shipping category
 shipping_category                      # ShippingCategoryDrop
+available_in_country?                  # Is the product available in the current country?
 ```
 
 See [Product snippets](Product-Snippets)
