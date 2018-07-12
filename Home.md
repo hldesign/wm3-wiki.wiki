@@ -43,6 +43,7 @@
 * [Translations](Translations)
 
 ### Booking
+* [Public script](Public-script)
 
 ### Snippets
 * [Articles](Liquid-Article-Snippets)
