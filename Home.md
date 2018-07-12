@@ -42,6 +42,8 @@
 * [Variants](Variants)
 * [Translations](Translations)
 
+### Booking
+
 ### Snippets
 * [Articles](Liquid-Article-Snippets)
 * [Article archive](Liquid-Article-Archive-Snippets)
