@@ -7,6 +7,8 @@ newsletter.id
 newsletter.url
 newsletter.name
 newsletter.subject
+newsletter.articles
+newsletter.products
 subscriber.name
 subscriber.email
 subscriber.company
