@@ -10,6 +10,7 @@ Below is a list with all the attributes we can use with an article object:
 5. article.preview          # The preview image associated with the article
 6. article.content          # this should not be used in articles.single.tpl
 7. article.category_names   # Returns an array with category objects
+8. article.products
 ```
 
 ## Templates ##
