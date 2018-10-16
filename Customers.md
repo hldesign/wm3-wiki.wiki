@@ -64,6 +64,8 @@ Note: For update, replace `customer.register_url` with `customer.update_url`
 <input name="customer[bill_address_attributes][zipcode]" type="text">
 <input name="customer[bill_address_attributes][state_name]" type="text">
 <input name="customer[bill_address_attributes][phone]" type="tel">
+<input name="customer[bill_address_attributes][ssnr]" type="tel">
+<input name="customer[bill_address_attributes][organisation_number]" type="tel">
 <select name="customer[bill_address_attributes][country_id]" required="required">
   {% for country in store.countries %}
     <option value="{{ country.id }}">{{ country.name }}</option>
@@ -171,6 +173,8 @@ customer[bill_address_attributes][city]
 customer[bill_address_attributes][zipcode]
 customer[bill_address_attributes][state_name]
 customer[bill_address_attributes][phone]
+customer[bill_address_attributes][ssnr]
+customer[bill_address_attributes][organisation_number]
 customer[bill_address_attributes][country_id]
 
 customer[ship_address_attributes][first_name]
@@ -182,6 +186,8 @@ customer[ship_address_attributes][city]
 customer[ship_address_attributes][zipcode]
 customer[ship_address_attributes][state_name]
 customer[ship_address_attributes][phone]
+customer[ship_address_attributes][ssnr]
+customer[ship_address_attributes][organisation_number]
 customer[ship_address_attributes][country_id]
 
 customer[use_bill_address]
@@ -213,6 +219,8 @@ customer[bill_address_attributes][city]
 customer[bill_address_attributes][zipcode]
 customer[bill_address_attributes][state_name]
 customer[bill_address_attributes][phone]
+customer[bill_address_attributes][ssnr]
+customer[bill_address_attributes][organisation_number]
 customer[bill_address_attributes][country_id]
 
 customer[ship_address_attributes][first_name]
@@ -224,6 +232,8 @@ customer[ship_address_attributes][city]
 customer[ship_address_attributes][zipcode]
 customer[ship_address_attributes][state_name]
 customer[ship_address_attributes][phone]
+customer[ship_address_attributes][ssnr]
+customer[ship_address_attributes][organisation_number]
 customer[ship_address_attributes][country_id]
 
 customer[use_bill_address]
