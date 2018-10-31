@@ -1,6 +1,6 @@
 ## Attributes: ##
 
-Below is a list with all the attributes we can use with a lists object:
+Below is a list with all the attributes we can use with a media file object:
 
 ```liquid
 
