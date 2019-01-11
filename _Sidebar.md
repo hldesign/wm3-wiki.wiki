@@ -13,7 +13,7 @@
 * [Media Files](Liquid-Media-Files)
 * [Newsletters](Liquid-Newsletters)
 * [Tags(pages)](Liquid-Tags)
-* [RSS Feeds](RssFeedDrop)
+* [RSS Feeds](RSS-Feed-Drop)
 * [Translations](Liquid-Translations)
 * [System](Liquid-System)
 * [WM3 - Forms](WM3-Forms)
