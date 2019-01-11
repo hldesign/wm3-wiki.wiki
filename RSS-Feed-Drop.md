@@ -19,9 +19,11 @@ The `rss_feed` (jesper_talk) object has following methods:
 {% endfor %}
 ```
 
-# Custom keys
+Note: Invalid key will return a list of all available keys.
+
+## Custom keys
 Some tags require to be explicitly defined. You can do this by adding each tag in the `Custom tags` field.
-The custom tags will be accessible just like the ordinary tags.
+The custom tags will be accessible just like the ordinary tags. Adding each tag with a comma and space as separator (tag1, tag2, tag3).
 
 Note: ordinary tags between tags can probably differ
 
