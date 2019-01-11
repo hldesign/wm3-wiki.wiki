@@ -1,6 +1,6 @@
 ## Usage: ##
 
-Let's say you have registered a RSS feed with the key "jesper_talks", the feed is then accessible through `rss_feeds` drop object.  
+Let's say you have registered a RSS feed with the key "jesper_talk", the feed is then accessible through `rss_feeds` drop object.  
 
 ```Example
 {% assign feed = rss_feeds.get_jesper_talk %}
