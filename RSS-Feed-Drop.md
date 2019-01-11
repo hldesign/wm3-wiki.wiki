@@ -2,7 +2,7 @@
 
 Let's say you have registered a RSS feed with the key "jesper_talk", the feed is then accessible through `rss_feeds` drop object.  
 
-**** Example:
+**Example**:
 ```
 {% assign feed = rss_feeds.get_jesper_talk %}
 ```
@@ -11,7 +11,7 @@ The `rss_feed` (jesper_talk) object has following methods:
 ```
 .items (returns array of RssFeedItemDrop)
 ```
-****Example: (.items)
+**Example: (.items)**
 ```
 {% assign feed = rss_feeds.get_jesper_talk %}
 {% for item in feed.items %}
@@ -28,7 +28,7 @@ The custom tags will be accessible just like the ordinary tags. Adding each tag 
 
 Note: ordinary tags between tags can probably differ
 
-****Example
+**Example**
 ```
 Custom tags: je:handsome, je:Cool, extraOrdinary
 
