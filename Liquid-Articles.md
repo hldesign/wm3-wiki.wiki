@@ -27,6 +27,7 @@ To create an article editable we use the following syntax:
 
 ```liquid
 {{ article_editable }}
+{{ article_editable_or_default }}
 ```
 
 **NOTE:** Articles can only have one editable!
