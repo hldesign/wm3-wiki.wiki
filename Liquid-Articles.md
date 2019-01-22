@@ -12,9 +12,9 @@ Below is a list with all the attributes we can use with an article object:
 7. article.category_names   # Returns an array with category objects
 8. article.products
 9. article.preview_text
-9. article.preview_text_or_default_preview_text
-10. article.title_or_default_title
-11. article.content_or_default_content
+10. article.preview_text_or_default_preview_text
+11. article.title_or_default_title
+12. article.content_or_default_content
 
 ```
 
