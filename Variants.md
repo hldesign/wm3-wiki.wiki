@@ -19,6 +19,7 @@ files             # Array with ProductFileDrop(s)
 images            # Array with ProductFileDrop(s). Returns only the images from the files array.
 first_image       # ProductFileDrop with the first image or nil if does not exist.
 in_stock?         # Boolean, true or false
+track_inventory   # Boolean, true or false
 property_size     # ProductPropertyDrop. Returns the variant's property for the specified name,
                   # in this case 'size'.
 option_type_size  # OptionValueDrop. Returns the variant's option value for the option type
