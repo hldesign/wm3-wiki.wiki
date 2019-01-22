@@ -27,6 +27,7 @@ option_type_size  # OptionValueDrop. Returns the variant's option value for the 
 for_sale?         # Returns true if the variant CAN be sold. Does not check stock item quantity.
 not_for_sale?     # Returns true if the variant CANNOT be sold.
 recommend_url     # Path for sending an email recommendation for this variant.
+track_inventory   # Boolean: true or false
 ```
 
 ### StockItemDrop
