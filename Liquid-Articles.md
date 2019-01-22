@@ -10,12 +10,13 @@ Below is a list with all the attributes we can use with an article object:
 5. article.preview          # The preview image associated with the article
 6. article.content          # this should not be used in articles.single.tpl
 7. article.category_names   # Returns an array with category objects
-8. article.products
-9. article.account.full_name
-10. article.preview_text
-11. article.preview_text_or_default_preview_text
-12. article.title_or_default_title
-13. article.content_or_default_content
+8. article.tags
+9. article.products
+10. article.account.full_name
+11. article.preview_text
+12. article.preview_text_or_default_preview_text
+13. article.title_or_default_title
+14. article.content_or_default_content
 
 ```
 
