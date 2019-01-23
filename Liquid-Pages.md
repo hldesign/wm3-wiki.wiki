@@ -17,6 +17,9 @@ published_editables  # returns hash
 saved_editables      # returns hash
 target_page          # if this page is a link page and points to another page in the current site, it returns it
 seo                  # returns seo drop
+og_title             # Open Graph title property
+og_description       # Open Graph description property
+og_image             # Open Graph image property
 visible_menu?        # returns true or false
 title                # returns title
 published?           # returns true or false
