@@ -38,6 +38,16 @@ You can get a list with all pages that has been tagged with a tag:
 </ul>
 ```
 
+## Get all pages ##
+
+```liquid
+<ol>
+  {% for page in site.all_pages  %}
+    <li><a href="{{ page.url }}">{{ page.title }}</a></li>
+  {% endfor %}
+</ol>
+```
+
 ## Rough outline for using Open Graph ##
 
 ```liquid
@@ -47,4 +57,3 @@ You can get a list with all pages that has been tagged with a tag:
 <meta property="og:description" content="{{ page.og_description }}" />
 <meta property="og:image" content="{{ page.og_image }}" />
 ```
- 
