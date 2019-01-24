@@ -40,6 +40,7 @@
 * [Price Lists](PriceLists)
 * [Products](Products)
 * [Product Files](ProductFiles)
+* [Product Relation](ProductRelation)
 * [Properties](Properties)
 * [Shipping Method and Shipment](ShippingMethod)
 * [Store](Store)
