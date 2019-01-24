@@ -10,6 +10,19 @@
 {% endfor %}
 ```
 
+### Product Relations
+
+```liquid
+{% for pr in product.product_relations_Foo %}
+  {% assign related_product = pr.related_product %}
+  {{ pr.description }}
+  <div>
+    {{ related_product.first_image.medium }}
+    ...
+  </div>
+{% endfor %}
+```
+
 ### Show variant selection
 
 ```liquid
