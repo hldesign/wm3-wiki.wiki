@@ -71,7 +71,7 @@ options_with_variants                  # Same as `option_types_with_variants`
 options_with_variants_and_prices       # Same as `option_types_with_variants_and_prices`
 price                                  # Lowest product variant's price for current user.
 prices                                 # Returns PricesDrop. See variants page.
-product_relations                      # Array with ProductRelationDrops
+product_relations_foo                  # Array with ProductRelationDrops
 properties                             # Array with ProductPropertyDrop
 property_bar                           # ProductPropertyDrop representing the property with the name bar
 recommend_url                          # Path for sending an email recommendation for the master variant.
