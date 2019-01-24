@@ -52,35 +52,36 @@ See [Product snippets - pagination](Product-Snippets#product-pagination)
 
 
 ```liquid
-id                                     # product url
-wm3_id                                 # Unique database Identifier
-name
-short_description                      # Wysiwyg
+available_in_country?                  # Is the product available in the current country?
 description                            # Wysiwyg
-master                                 # VariantDrop
 files                                  # Array with ProductFileDrop(s)
 files_distinct                         # Array with ProductFileDrop(s). Non-repeated files.
+first_image                            # ProductFileDrop with the first image or nil if does not exist.
+has_variants?                          # True or false
+id                                     # product url
 images                                 # Array with ProductFileDrop(s). Returns only the images from the files array.
 images_distinct                        # Array with ProductFileDrop(s). Non-repeated images.
-first_image                            # ProductFileDrop with the first image or nil if does not exist.
+master                                 # VariantDrop
+name
+option_types                           # Array with OptionTypeDrop
+option_types_with_variants             # Preloads variants
+option_types_with_variants_and_prices  # Preloads variants and variant prices
+options                                # Same as `option_types`
+options_with_variants                  # Same as `option_types_with_variants`
+options_with_variants_and_prices       # Same as `option_types_with_variants_and_prices`
 price                                  # Lowest product variant's price for current user.
 prices                                 # Returns PricesDrop. See variants page.
-url                                    # Path for the product
-recommend_url                          # Path for sending an email recommendation for the master variant.
-has_variants?                          # True or false
-variants                               # Array with VariantDrop
-option_types                           # Array with OptionTypeDrop
-options                                # Same as `option_types`
-option_types_with_variants             # Preloads variants
-options_with_variants                  # Same as `option_types_with_variants`
-option_types_with_variants_and_prices  # Preloads variants and variant prices
-options_with_variants_and_prices       # Same as `option_types_with_variants_and_prices`
+product_relations                      # Array with ProductRelationDrops
 properties                             # Array with ProductPropertyDrop
-relation_foo                           # Array with ProductDrop representing the products of foo relation
 property_bar                           # ProductPropertyDrop representing the property with the name bar
-shipping_category_id                   # Integer. WM3 identifier for shipping category
+recommend_url                          # Path for sending an email recommendation for the master variant.
+relation_foo                           # Array with ProductDrop representing the products of foo relation
 shipping_category                      # ShippingCategoryDrop
-available_in_country?                  # Is the product available in the current country?
+shipping_category_id                   # Integer. WM3 identifier for shipping category
+short_description                      # Wysiwyg
+url                                    # Path for the product
+variants                               # Array with VariantDrop
+wm3_id                                 # Unique database Identifier
 ```
 
 See [Product snippets](Product-Snippets)
