@@ -53,6 +53,7 @@ See [Product snippets - pagination](Product-Snippets#product-pagination)
 
 ```liquid
 available_in_country?                  # Is the product available in the current country?
+available_on                           # Date when product is available in webshop 
 description                            # Wysiwyg
 files                                  # Array with ProductFileDrop(s)
 files_distinct                         # Array with ProductFileDrop(s). Non-repeated files.
