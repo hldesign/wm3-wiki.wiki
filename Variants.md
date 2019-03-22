@@ -28,6 +28,7 @@ for_sale?         # Returns true if the variant CAN be sold. Does not check stoc
 not_for_sale?     # Returns true if the variant CANNOT be sold.
 recommend_url     # Path for sending an email recommendation for this variant.
 track_inventory   # Boolean: true or false
+campaigns         # CampaignDrop. Returns the variant's campaigns.
 ```
 
 ### StockItemDrop
