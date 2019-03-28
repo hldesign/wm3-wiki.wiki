@@ -26,8 +26,8 @@ exists?
 ## UPDATE ADDRESS
 ```liquid
   {% cartform %}
-    <input name="order[bill_address_attributes][address1]" type="text" value="2">
-    <input name="order[bill_address_attributes][city]" type="text" value="2">
+    <input name="order[bill_address_attributes][address1]" type="text" value="{{ cart.bill_address.address1 }}">
+    <input name="order[bill_address_attributes][city]" type="text" value="{{ cart.bill_address.city }}">
     <input name="order[bill_address_attributes][country_id]" type="number" value="{{ store.country.id}}">
     <button type="submit">Skicka</button>
   {% endcartform %}
