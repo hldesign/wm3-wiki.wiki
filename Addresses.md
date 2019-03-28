@@ -23,7 +23,7 @@ country              # Country name
 exists?
 ```
 
-## UPDATE ADDRESS
+## Update address
 ```liquid
   {% cartform %}
     <input name="order[bill_address_attributes][address1]" type="text" value="{{ cart.bill_address.address1 }}">
