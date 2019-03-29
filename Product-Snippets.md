@@ -66,48 +66,46 @@
 </ul>
 
 {% unless total_pagination_pages == 1 %}
-  <div class="row">
-    <div class="col">
-      <div class="pagination">
-        {% assign previous_paginate_url = 'previous' | paginate_url %}
-        {% assign next_paginate_url = 'next' | paginate_url %}
-         {% if previous_paginate_url %}
-        <span class="make-child btn-grey btn-prev">
-          <a href="{{ previous_paginate_url }}" data-alt="#products-wrapper"> ‹ </a>
+  <div class="col-12">
+    <div class="pagination">
+      {% assign previous_paginate_url = 'previous' | paginate_url %}
+      {% assign next_paginate_url = 'next' | paginate_url %}
+       {% if previous_paginate_url %}
+      <span class="make-child btn-grey btn-prev">
+        <a href="{{ previous_paginate_url }}" data-alt="#products-wrapper"> ‹ </a>
+      </span>
+      {% endif %} 
+      {% if products.page > 4 %}
+        <span class="make-child btn-grey">
+          <a href="{{ 1 | paginate_url }}" data-alt="#products-wrapper">{{ 1 }}</a>
         </span>
-        {% endif %} 
-        {% if products.page > 4 %}
-          <span class="make-child btn-grey">
-            <a href="{{ 1 | paginate_url }}" data-alt="#products-wrapper">{{ 1 }}</a>
-          </span>
-          {% if products.page != 5 %}
-            <span style="padding: 0 4px;">...</span>
-          {% endif %}
+        {% if products.page != 5 %}
+          <span style="padding: 0 4px;">...</span>
         {% endif %}
-        {% assign lower_limit = products.page | minus: 3 %}
-        {% assign upper_limit = products.page | plus: 3 %}
-        {% for i in (lower_limit..upper_limit) %}
-          {% if i < 1 %}{% continue %}{% endif %}
-          <span class="make-child btn-grey {% if products.page == i %} active{% endif %}">
-            <a href="{{ i | paginate_url }}" data-alt="#products-wrapper">{{ i }}</a>
-          </span>
-          {% if i >= total_pagination_pages %}{% break %}{% endif %}
-        {% endfor %}
-        {% if upper_limit < total_pagination_pages %}
-          {% assign aux = total_pagination_pages | minus: 1 %}
-          {% if aux > upper_limit %}
-            <span style="padding: 0 4px;">...</span>
-          {% endif %}
-          <span class="make-child btn-grey">
-            <a href="{{ total_pagination_pages | paginate_url }}" data-alt="#products-wrapper">{{ total_pagination_pages }}</a>
-          </span>
-        {% endif %}
-        {% if next_paginate_url %}
-        <span class="make-child btn-grey btn-next">
-          <a href="{{ next_paginate_url }}" data-alt="#products-wrapper"> › </a>
+      {% endif %}
+      {% assign lower_limit = products.page | minus: 3 %}
+      {% assign upper_limit = products.page | plus: 3 %}
+      {% for i in (lower_limit..upper_limit) %}
+        {% if i < 1 %}{% continue %}{% endif %}
+        <span class="make-child btn-grey {% if products.page == i %} active{% endif %}">
+          <a href="{{ i | paginate_url }}" data-alt="#products-wrapper">{{ i }}</a>
         </span>
-        {% endif %} 
-      </div>
+        {% if i >= total_pagination_pages %}{% break %}{% endif %}
+      {% endfor %}
+      {% if upper_limit < total_pagination_pages %}
+        {% assign aux = total_pagination_pages | minus: 1 %}
+        {% if aux > upper_limit %}
+          <span style="padding: 0 4px;">...</span>
+        {% endif %}
+        <span class="make-child btn-grey">
+          <a href="{{ total_pagination_pages | paginate_url }}" data-alt="#products-wrapper">{{ total_pagination_pages }}</a>
+        </span>
+      {% endif %}
+      {% if next_paginate_url %}
+      <span class="make-child btn-grey btn-next">
+        <a href="{{ next_paginate_url }}" data-alt="#products-wrapper"> › </a>
+      </span>
+      {% endif %} 
     </div>
   </div>
 {% endunless %}
