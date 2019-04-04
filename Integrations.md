@@ -1,5 +1,3 @@
-## Integrations
-
 ### Arbetsförmedlingen
 
 Requests available job ads from arbetsförmedlingens public api.
