@@ -18,6 +18,10 @@
 * [System](Liquid-System)
 * [WM3 - Forms](WM3-Forms)
 
+### Skolkollen
+#### Liquid
+* [Integrations](Integrations)
+
 ### WM3
 * [Flash Messages](FlashMessages)
 * [Forms](WM3-Forms)
