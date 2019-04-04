@@ -11,9 +11,10 @@ Technical details: https://docplayer.se/15996134-Tjanstegranssnitt-api-platsanno
 
 **Example**
 ```
-for result in integrations.arbetsformedlingen.result
-  result.annonsrubrik
-endfor
+{% for result in integrations.arbetsformedlingen.result %}
+  {{ result.annonsrubrik }}
+  {{ result.arbetsplatsnamn }}
+{% endfor %}
 ```
 Notes:
 **integrations.arbetsformedlingen.result** fetch the first result.
