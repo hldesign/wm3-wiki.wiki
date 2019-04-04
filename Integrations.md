@@ -1,7 +1,11 @@
 ### Arbetsförmedlingen
 
+**Description**
+
 Requests available job ads from arbetsförmedlingens public api.
 Technical details: https://docplayer.se/15996134-Tjanstegranssnitt-api-platsannons.html
+
+Each site has one stored result, which contains all current job ads for site. 
 
 **Available keys**
 
@@ -9,10 +13,8 @@ Technical details: https://docplayer.se/15996134-Tjanstegranssnitt-api-platsanno
 
 **Example**
 ```
-{% for result in integrations.arbetsformedlingen.result %}
-  {{ result.annonsrubrik }}
-  {{ result.arbetsplatsnamn }}
+{% for ad in integrations.arbetsformedlingen.result %}
+  {{ ad.annonsrubrik }}
+  {{ ad.arbetsplatsnamn }}
 {% endfor %}
 ```
-Notes:
-**integrations.arbetsformedlingen.result** fetch the first result.
