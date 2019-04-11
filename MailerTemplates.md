@@ -51,6 +51,17 @@ customer             # Customer liquid drop
 lost_password_url    # String - url for lost password, contains lost password token
 ```
 
+### Auto registered customer
+Template name: `auto_register`  
+Template type: `Mailer (System)`
+
+Liquid methods:
+```liquid
+site                 # Site liquid drop
+customer             # Customer liquid drop
+lost_password_url    # String - url for lost password, contains lost password token
+```
+
 ### Welcome
 Template name: `welcome`  
 Template type: `Mailer (System)`
