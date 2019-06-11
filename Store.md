@@ -3,6 +3,8 @@
 ## Liquid
 
 ```liquid
+country                 # CountryDrop. Current country. See below.
+countries               # Array<CountryDrop>. Store countries. See below.
 currency                # CurrencyDrop. Current currency. See below.
 currencies              # Array<CurrencyDrop>. Store currencies. See below.
 price_list              # PriceListDrop. Current price list.
@@ -17,9 +19,16 @@ campaigns_url           # Path to the campaigns page.
 ## CurrencyDrop
 
 ```liquid
-id                  # WM3 identifier
+id                  # WM3 currency identifier
 symbol
 name
 image_url
 url                 # Helper method for currency changer url
+```
+
+## CountryDrop
+
+```liquid
+id                  # WM3-Shop country identifier
+iso_name            # The ISO designation of a country 
 ```
