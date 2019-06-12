@@ -1,5 +1,6 @@
 ### Liquid
 * [Blocks](Liquid-Blocks)
+* [Community](Liquid-Community)
 * [Filters](Liquid-Filters)
 * [Menus](Liquid-Menus)
 * [Paths](Liquid-Paths)
