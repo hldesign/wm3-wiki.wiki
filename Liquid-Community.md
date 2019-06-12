@@ -1,1 +1,109 @@
 # Community
+
+template name                | purpose                   | used properties    | url
+-----------------------------|---------------------------|--------------------|---------------------------------------------------
+community                    | Community landing page    | groups             | (/:locale)/community
+community-group              | Show a specific group     | group, posts       | (/:locale)/community/groups/:url
+community-group-edit         | Edit a specific group     | group, posts       | (/:locale)/community/groups/:url/edit
+community-groups             | Show all groups           | groups             | (/:locale)/community/groups
+community-post               | Show a specific post      | post, group, posts | (/:locale)/community/posts/:id
+community-post-edit          | Edit a specific post      | post, group, posts | (/:locale)/community/posts/:id/edit
+community-post-new           | Create a new post         | post, group, posts | (/:locale)/community/groups/:group_url/posts/new
+community-posts              | List all posts in a group | group, posts       | (/:locale)/community/groups/:group_url/posts
+community-posts-all          | List *all* posts          | posts              | (/:locale)/community/posts(/:subset)
+community-profile            | Show a specific profile   | profile            | (/:locale)/community/profile/:uuid
+community-profile-current    | Show the current profile  | a                  | (/:locale)/community/profile 
+
+
+There is no need to implement all templates, only make those you need. For instance you might not need a separate landing page and a "list all groups"-page and forms to create new posts will probably be on groups and posts, so there is no need for a separate "create new post" page. 
+
+## Drops
+
+Using the community drops should *never* allow you to see anything you don't have the rights to see. 
+
+If you have problems where something doesn't appear to be working make sure you are logged in and may see the content.
+
+If you ever see something you *shouldn't* have access to, that is a bug, please report it.
+
+### `community`
+
+property        | description
+----------------|------------------------------------------------
+groups          | Always a list of the top-level groups
+group           | The relevant group for the page
+posts           | A list of posts
+post            | The relevant post for the page
+current_profile | The logged in profile, nil for anonymous access
+profile         | The currently viewed profile
+[:url]          | Any group selected by url
+
+### `group`
+
+property         | description
+-----------------|------------------------------------------------
+id               | 
+description      | 
+image_url        | 
+locale           | 
+name             | 
+position         | 
+url              | 
+seo_title        | 
+seo_description  | 
+seo_keywords     | 
+title            | Alias for name 
+link             | Canonical uri for group 
+tags             | List of tags for group 
+posts            | List of top level posts in group
+posts_count      | Number of top level posts in group 
+posts_total      | Total number of posts in group
+children         | List of sub-groups for group
+children_count   | Number of sub-groups for group
+
+Also all attached file properties.
+
+### attached file properties
+
+Groups, posts and profiles have attached files; they all work the same way and are described here.
+
+
+property          | description
+------------------|------------------------------------------------
+files.:key        | Any file accessed by key, provided :key is acceptable syntax
+files.each_pair…  | Iterate over files
+files[:key]       | Any file accessed by key
+files_count       | Number of files
+images.:key       | Any image accessed by key, provided :key is acceptable syntax
+images.each_pair… | Iterate over images
+images[:key]      | Any image accessed by key
+images_count      | Number of images
+videos.:key       | Any video accessed by key, provided :key is acceptable syntax
+videos.each_pair… | Iterate over videos
+videos[:key]      | Any video accessed by key
+videos_count      | Number of videos
+
+Obviously files include all images and videos.
+
+
+### `post`
+
+property          | description
+------------------|------------------------------------------------
+id                |
+content           |
+locale            |
+updated_at        |
+created_at        |
+link              | Canonical uri for group
+author            | Profile of the author
+deleted_at        | Yes, deleted posts will appear visible, explanation below
+children          | Posts made in response to this post
+children_count    | Number of posts made in response to this post
+posts             | Alias for children, to provide symmetry with groups
+posts_count       | Alias for children_count, to provide symmetry with groups
+
+Also all attached file properties.
+
+Deleted posts will still be "visible" because there can be replies to the post that aren't deleted. The post is kept with content cleared to allow a correct hierarchy to be shown.
+
+
