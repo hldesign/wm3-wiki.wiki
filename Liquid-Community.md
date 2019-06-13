@@ -71,15 +71,12 @@ Groups, posts and profiles have attached files; they all work the same way and a
 property          | description
 ------------------|------------------------------------------------
 files.:key        | Any file accessed by key, provided :key is acceptable syntax
-files.each_pair…  | Iterate over files
 files[:key]       | Any file accessed by key
 files_count       | Number of files
 images.:key       | Any image accessed by key, provided :key is acceptable syntax
-images.each_pair… | Iterate over images
 images[:key]      | Any image accessed by key
 images_count      | Number of images
 videos.:key       | Any video accessed by key, provided :key is acceptable syntax
-videos.each_pair… | Iterate over videos
 videos[:key]      | Any video accessed by key
 videos_count      | Number of videos
 
@@ -107,4 +104,38 @@ Also all attached file properties.
 
 Deleted posts will still be "visible" because there can be replies to the post that aren't deleted. The post is kept with content cleared to allow a correct hierarchy to be shown.
 
+### `profile`
 
+The profile holds *public* information about a user.
+
+property                | description
+------------------------|------------------------------------------------
+uuid                    | The primary id for the profile.
+company                 |
+department              |
+description             |
+email                   |
+first_name              |
+last_name               |
+handle                  | alias, screen-name, nickname…
+phone                   |
+title                   |
+facebook                |
+instagram               |
+linkedin                |
+twitter                 |
+wechat                  |
+whatsapp                |
+xing                    |
+youtube                 |
+company_from_customer   | boolean, if the profile reads title from the user account
+email_from_account      | boolean, if the profile reads email from the user account
+first_name_from_account | boolean, if the profile reads first_name from the user account
+last_name_from_account  | boolean, if the profile reads last_name from the user account
+phone_from_account      | boolean, if the profile reads phone from the user account
+title_from_account      | boolean, if the profile reads title from the user account
+link                    | Canonical uri for profile
+
+Also all attached file properties.
+
+The `*_from_account` fields are mostly useful to allow the user to change them. The profile will automatically read the correct value.
