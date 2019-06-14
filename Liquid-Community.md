@@ -27,16 +27,18 @@ If you ever see something you *shouldn't* have access to, that is a bug, please 
 
 ### `community`
 
-property        | description
-----------------|-------------------------------------------------
-groups          | Always a list of the top-level groups
-group           | The relevant group for the page
-posts           | A list of posts
-post            | The relevant post for the page
-current_profile | The logged in profile, nil for anonymous access
-profile         | The currently viewed profile
-by_url[:url]    | Any group selected by url
-by_url.:url     | Any group selected by url, provided syntax works
+property                   | description
+---------------------------|-------------------------------------------------
+groups                     | Always a list of the top-level groups
+group                      | The relevant group for the page
+posts                      | A list of posts
+post                       | The relevant post for the page
+current_profile            | The logged in profile, nil for anonymous access
+profile                    | The currently viewed profile
+by_url[:url]               | Any group selected by url
+by_url.:url                | Any group selected by url, provided syntax works
+latest_posts               | The twenty latest posts made
+latest_posts_by_membership | The twenty latest posts made in any group where the current user is a member
 
 ### `group`
 
