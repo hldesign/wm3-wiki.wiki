@@ -60,6 +60,9 @@ posts_count      | Number of top level posts in group
 posts_total      | Total number of posts in group
 children         | List of sub-groups for group
 children_count   | Number of sub-groups for group
+members_count    | Number of members in group
+members          | Profiles of members in group
+members_:key     | Profiles of members with :key role in group
 
 Also all attached file properties.
 
@@ -135,7 +138,11 @@ last_name_from_account  | boolean, if the profile reads last_name from the user 
 phone_from_account      | boolean, if the profile reads phone from the user account
 title_from_account      | boolean, if the profile reads title from the user account
 link                    | Canonical uri for profile
+role                    | The role of the user for the group.
+role_key                | The role key of the user for the group.
 
 Also all attached file properties.
 
 The `*_from_account` fields are mostly useful to allow the user to change them. The profile will automatically read the correct value.
+
+Since roles cannot exist without talking about a specific group, `role` and `role_key` are only available if the profile was accessed from a group. That is only by accessing the members properties of groups.
