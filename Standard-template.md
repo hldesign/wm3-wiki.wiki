@@ -17,9 +17,9 @@ To create an editable for `{{ object_name }}` we use `{{ object_editable }}`.
 ## Attributes ##
 The `{{ object_name }}` object has the following attributes:
 
-* [Attribute_name](attribute_heading)
-* [Attribute_name](attribute_heading_2)
-* [Attribute_name](attribute_heading_3)
+* [Attribute_name](#attribute_heading)
+* [Attribute_name_2](#attribute_heading_2)
+* [Attribute_name_3](#attribute_heading_3)
 
 ### Attribute_heading
 Returns the...  
