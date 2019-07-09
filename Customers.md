@@ -80,7 +80,7 @@ If `<input name="customer[use_bill_address]" type="text" value="1">` is submitte
 
 
 ### Customer modules
-There are internal modules for customers to be found under Webshop -> Configuration -> Partner.
+There are internal modules for customers to be found under **Webshop -> Configuration -> Partner**.
 These modules are mostly related to `Community`-based features.
 
 
