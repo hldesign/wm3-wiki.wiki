@@ -79,6 +79,11 @@ For shipping address, replicate the bill address form and replace `bill_address_
 If `<input name="customer[use_bill_address]" type="text" value="1">` is submitted with either value `1` or `true`, bill address will be used as ship address and any submitted `ship_address_attributes` will be ignored.
 
 
+### Customer modules
+There are internal modules for customers to be found under Webshop -> Configuration -> Partner.
+These modules are mostly related to `Community`-based features.
+
+
 ### Notifications and error messages
 These are available in register and profile page
 
