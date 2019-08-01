@@ -12,7 +12,7 @@ community-post-new           | Create a new post         | post, group, posts | 
 community-posts              | List all posts in a group | group, posts       | (/:locale)/community/groups/:group_url/posts
 community-posts-all          | List *all* posts          | posts              | (/:locale)/community/posts(/:subset)
 community-profile            | Show a specific profile   | profile            | (/:locale)/community/profile/:uuid
-community-profile-current    | Show the current profile  | a                  | (/:locale)/community/profile 
+community-profile-current    | Show the current profile  | profile            | (/:locale)/community/profile 
 
 
 There is no need to implement all templates, only make those you need. For instance you might not need a separate landing page and a "list all groups"-page and forms to create new posts will probably be on groups and posts, so there is no need for a separate "create new post" page. 
