@@ -65,6 +65,8 @@ children_count   | Number of sub-groups for group
 members_count    | Number of members in group
 members          | Profiles of members in group
 members_:key     | Profiles of members with :key role in group
+parent           | The parent of the group
+ancestors        | The ancestors of the group, starting with the root and ending with the parent
 
 Also all attached file properties.
 
