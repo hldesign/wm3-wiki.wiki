@@ -158,7 +158,7 @@ The Community Class is a javascript representation of the Liquid Community drop 
 
 ### Methods
 
-### get 
+#### get 
 Community.get contains methods used to fetch community-related data. 
 
 * **all**: Returns an object containing links for fetching groups, latest_posts, notificaions and profile data.
@@ -172,10 +172,10 @@ Community.get contains methods used to fetch community-related data.
 * **notifications**: Returns a object containing all notifications.
 * **posts**:_(path:String)_ Returns a object containing all posts from a group.
 * **postsByMembership**: Returns a object containing posts by members of a group.
-### add
+#### add
 * **posts**:_(path:String [, data: { content:String, locale:String }, callback:Function])_ Adds a post to a specified group. The data parameter is only optional if at least one file has been added to the post using `Community.addFile` or `Community.addFileList`.
-### addFile
+#### addFile
 * Scans for first occurrence of a element with the attribute '[name="post[files]"]' and attaches its files to the next submitted post.
-### addFileList _(FileList || Array[files])_ 
+#### addFileList _(FileList || Array[files])_ 
 * Recieves a list of files and attaches them to the next submitted post.
 
