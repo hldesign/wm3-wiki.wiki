@@ -157,33 +157,75 @@ Since roles cannot exist without talking about a specific group, `role` and `rol
 The Community Class is a javascript representation of the Liquid Community drop and has many similarities to the its Liquid counterpart. The Community class enables dynamic access and editing of a Community.
 
 ### Methods
+Parameter names on the tabels below represents the corresponding property in the Liquid community drop.
 
 #### get 
 Community.get contains methods used to fetch community-related data. 
+
 property                | description
 ------------------------|------------------------------------------------
-all                     | Returns an object containing links for fetching groups, latest_posts, notificaions and profile data.
-profile                 |
-department              |
-description             |
-email                   |
-first_name              |
-last_name               |
-* ****: 
-* ****: Returns a object containing the users profile information.
-* **user**:_(userID:String)_ Returns a object containing a specified users profile information.
-* **groups**: Returns a object containing all accessible groups.
-* **group**:_(path:String)_ Returns a object containing a specified group. 
-  Ex: `Community.get.group('mygroup')`
-* **memberships**: Returns a object containing the users memberships.
-* **members**: Returns a object containing all the groups members.
-* **notifications**: Returns a object containing all notifications.
-* **posts**:_(path:String)_ Returns a object containing all posts from a group.
-* **postsByMembership**: Returns a object containing posts by members of a group.
+all                     | 
+Returns an object containing links for fetching groups, latest_posts, notificaions and profile data.
+profile                 | Returns a object containing the users profile information.
+user (profile.uuid)     | Returns a object containing a specified users profile information.
+groups                  | Returns a object containing all accessible groups.
+group (group.url)       | Returns a object containing a specified group.
+memberships             | Returns a object containing users memberships.
+members                 | Returns a object containing all the groups members.
+notifications           | Returns a object containing all notifications.
+posts (group.url)       | Returns a object containing all posts from a group.
+postsByMembership       | Returns a object containing posts by members of a group.
+
+
+Example 1: `<script>Community.get.group('{{ community.group.url }}')</script>`
+
+Example 2: `Community.get.group('mygroup')`
+
+Example 3: 
+
+```
+Community.get.groups().then((groups) ->
+  Community.get.group(groups[0].group.url).then((group)->
+    console.log('group:', group.group)
+  )
+)
+```
+
+
 #### add
-* **posts**:_(path:String [, data: { content:String, locale:String }, callback:Function])_ Adds a post to a specified group. The data parameter is only optional if at least one file has been added to the post using `Community.addFile` or `Community.addFileList`.
+Community.add contains methods used to add content to a community. 
+
+property                | description
+------------------------|------------------------------------------------
+posts (group.url [, data:Object, callback:Function]) | Adds a post to a specified group.
+
+When adding a post, the data parameter only becomes optional if at least one file has been added to the post using `Community.addFile` or `Community.addFileList`.
+
+Example 1: 
+```
+post = {
+  content: 'Hi there!'
+  locale: 'en'
+}
+callback = (res) -> console.log('Message was posted to group!', resp)
+
+Community.add.post('mygroup', post, callback)
+```
+
+Example 2: 
+```
+files = $('input.my-file-input')[0].files
+callback = (res) -> console.log('File was posted to group!', resp)
+
+Community.addFileList(files)
+Community.add.post('mygroup', null, callback)
+```
+
 #### addFile
-* Scans for first occurrence of a element with the attribute '[name="post[files]"]' and attaches its files to the next submitted post.
-#### addFileList _(FileList || Array[files])_ 
-* Recieves a list of files and attaches them to the next submitted post.
+
+Scans for the first occurrence of a element with the selector '[name="post[files]"]' and attaches its files to the next submitted post.
+#### addFileList 
+_parameters_: (FileList || Array[files])
+
+Recieves a list of files and attaches them to the next submitted post.
 
