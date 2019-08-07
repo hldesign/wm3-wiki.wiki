@@ -164,7 +164,7 @@ Community.get contains methods used to fetch community-related data.
 
 property                | description
 ------------------------|------------------------------------------------
-all                     | Returns an object containing links for fetching groups, latest_posts, notificaions and profile data.
+all                     | Returns an object containing links for fetching groups, latest_posts, latest_posts_by_membership, notificaions and profile data.
 profile                 | Returns a object containing the users profile information.
 user (profile.uuid)     | Returns a object containing a specified users profile information.
 groups                  | Returns a object containing all accessible groups.
