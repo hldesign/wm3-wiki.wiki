@@ -198,7 +198,7 @@ property                | description
 ------------------------|------------------------------------------------
 posts (group.url [, data:Object, callback:Function]) | Adds a post to a specified group.
 
-**Important!** When adding a post, the data parameter only becomes optional if at least one file has been added to the post using `Community.addFile` or `Community.addFileList`. Also, if no files are attached to the post this method will return a jQuery ajax request if no callback function is set.
+**Important!** When adding a post, the data parameter only becomes optional if at least one file has been added to the post using [Community.addFile](#addfile) or [Community.addFileList](#addfilelist). Also, if no files are attached to the post this method will return a jQuery ajax request if no callback function is set.
 
 Example 1: 
 ```
