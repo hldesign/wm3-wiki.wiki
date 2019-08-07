@@ -160,9 +160,17 @@ The Community Class is a javascript representation of the Liquid Community drop 
 
 #### get 
 Community.get contains methods used to fetch community-related data. 
-
-* **all**: Returns an object containing links for fetching groups, latest_posts, notificaions and profile data.
-* **profile**: Returns a object containing the users profile information.
+property                | description
+------------------------|------------------------------------------------
+all                     | Returns an object containing links for fetching groups, latest_posts, notificaions and profile data.
+profile                 |
+department              |
+description             |
+email                   |
+first_name              |
+last_name               |
+* ****: 
+* ****: Returns a object containing the users profile information.
 * **user**:_(userID:String)_ Returns a object containing a specified users profile information.
 * **groups**: Returns a object containing all accessible groups.
 * **group**:_(path:String)_ Returns a object containing a specified group. 
