@@ -161,17 +161,17 @@ The Community Class
 ### get 
 Community.get contains methods used to fetch community-related data. 
 
-* all: Returns an object containing links for fetching groups, latest_posts, notificaions and profile data.
-* profile: Returns a object containing the users profile information.
-* user:(userID:String) Returns a object containing a specified users profile information.
-* groups: Returns a object containing all accessible groups.
-* group:(path:String) Returns a object containing a specified group. 
-  Ex. Community.get.group('mygroup')
-* memberships: Returns a object containing the users memberships.
-* members: Returns a object containing all the groups members.
-* notifications: Returns a object containing all notifications.
-* posts:(path:String) Returns a object containing all posts from a group.
-* postsByMembership: Returns a object containing posts by members of a group.
+* **all**: Returns an object containing links for fetching groups, latest_posts, notificaions and profile data.
+* **profile**: Returns a object containing the users profile information.
+* **user**:**(userID:String)** Returns a object containing a specified users profile information.
+* **groups**: Returns a object containing all accessible groups.
+* **group**:**(path:String)** Returns a object containing a specified group. 
+  Ex. `Community.get.group('mygroup')`
+* **memberships**: Returns a object containing the users memberships.
+* **members**: Returns a object containing all the groups members.
+* **notifications**: Returns a object containing all notifications.
+* **posts**:**(path:String)** Returns a object containing all posts from a group.
+* **postsByMembership**: Returns a object containing posts by members of a group.
 ###Community.add
 ###Community.addFile
 ###Community.addList
