@@ -160,7 +160,7 @@ The Community Class is a javascript representation of the Liquid Community drop 
 Parameter names on the tabels below represents the corresponding property in the Liquid community drop.
 
 #### get 
-Community.get contains methods used to fetch community-related data. 
+Community.get contains methods used to fetch community-related data. Returns a jQuery ajax request.
 
 property                | description
 ------------------------|------------------------------------------------
@@ -198,7 +198,7 @@ property                | description
 ------------------------|------------------------------------------------
 posts (group.url [, data:Object, callback:Function]) | Adds a post to a specified group.
 
-When adding a post, the data parameter only becomes optional if at least one file has been added to the post using `Community.addFile` or `Community.addFileList`.
+**Important!** When adding a post, the data parameter only becomes optional if at least one file has been added to the post using `Community.addFile` or `Community.addFileList`. Also, if no files are attached to the post this method will return a jQuery ajax request if no callback function is set.
 
 Example 1: 
 ```
@@ -206,9 +206,8 @@ post = {
   content: 'Hi there!'
   locale: 'en'
 }
-callback = (res) -> console.log('Message was posted to group!', resp)
 
-Community.add.post('mygroup', post, callback)
+Community.add.post('mygroup', post)
 ```
 
 Example 2: 
