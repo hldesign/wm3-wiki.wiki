@@ -163,18 +163,19 @@ Community.get contains methods used to fetch community-related data.
 
 * **all**: Returns an object containing links for fetching groups, latest_posts, notificaions and profile data.
 * **profile**: Returns a object containing the users profile information.
-* **user**:**(userID:String)** Returns a object containing a specified users profile information.
+* **user**:_(userID:String)_ Returns a object containing a specified users profile information.
 * **groups**: Returns a object containing all accessible groups.
-* **group**:**(path:String)** Returns a object containing a specified group. 
+* **group**:_(path:String)_ Returns a object containing a specified group. 
   Ex: `Community.get.group('mygroup')`
 * **memberships**: Returns a object containing the users memberships.
 * **members**: Returns a object containing all the groups members.
 * **notifications**: Returns a object containing all notifications.
-* **posts**:**(path:String)** Returns a object containing all posts from a group.
+* **posts**:_(path:String)_ Returns a object containing all posts from a group.
 * **postsByMembership**: Returns a object containing posts by members of a group.
 ### add
-* **posts**:**(path:String [, data:{content:String, locale:String}, callback:Function])** Adds a post to a specified group. The data parameter is only optional if at least one file has been added to the post using `Community.addFile` or `Community.addFileList`.
-###Community.addFile
-###Community.addFileList
-###Community.update
+* **posts**:_(path:String [, data: { content:String, locale:String }, callback:Function])_ Adds a post to a specified group. The data parameter is only optional if at least one file has been added to the post using `Community.addFile` or `Community.addFileList`.
+### addFile
+* Scans for first occurrence of a element with the attribute '[name="post[files]"]' and attaches its files to the next submitted post.
+### addFileList _(FileList || Array[files])_ 
+* Recieves a list of files and attaches them to the next submitted post.
 
