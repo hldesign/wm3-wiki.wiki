@@ -70,6 +70,7 @@ members_:key     | Profiles of members with :key role in group
 parent           | The parent of the group
 ancestors        | The ancestors of the group, starting with the root and ending with the parent
 properties.:key  | The dynamic field called :key
+has_right.:right | If the current account has the asked for right
 
 Also all attached file properties.
 
@@ -109,6 +110,7 @@ children          | Posts made in response to this post
 children_count    | Number of posts made in response to this post
 posts             | Alias for children, to provide symmetry with groups
 posts_count       | Alias for children_count, to provide symmetry with groups
+has_right.:right  | If the current account has the asked for right
 
 Also all attached file properties.
 
@@ -147,12 +149,40 @@ title_from_account      | boolean, if the profile reads title from the user acco
 link                    | Canonical uri for profile
 role                    | The role of the user for the group.
 role_key                | The role key of the user for the group.
+has_right.:right        | If the current account has the asked for right
 
 Also all attached file properties.
 
 The `*_from_account` fields are mostly useful to allow the user to change them. The profile will automatically read the correct value.
 
 Since roles cannot exist without talking about a specific group, `role` and `role_key` are only available if the profile was accessed from a group. That is only by accessing the members properties of groups.
+
+### Rights
+
+Rights are always connected to a group. Profiles and posts also have a `has_right` property, but they delegate to the relevant group.
+
+right                   | may…
+------------------------|------------------------------------------------
+group_create_child      | …create sub groups
+group_read              | …read data from the group
+group_update            | …update the group
+group_delete            | …delete the group
+membership_create_own   | …join the group (only relevant for guest roles)
+membership_read         | …read profiles of members in the group
+membership_delete_own   | …leave the group (only relevant for member roles)
+membership_delete_other | …kick others from the group
+post_create_root        | …make posts
+post_create_child       | …make responses to posts
+post_read               | …read posts
+post_update_own         | …change their own post
+post_update_other       | …change others post
+post_delete_own         | …delete own post
+post_delete_other       | …delete others post
+
+
+There are four more rights that can be asked for: "create", "read", "update" and "delete" . They are shortcuts so there is no need to be specific about _which_ right is asked for. Asking a group for "read" right is the same as asking for "group_read" while asking a post for it asks for "post_read".
+
+This is particularly useful for "update" and "delete" as they have different rights based on the author.
 
 # Javascript
 
