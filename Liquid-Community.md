@@ -25,6 +25,8 @@ If you have problems where something doesn't appear to be working make sure you 
 
 If you ever see something you *shouldn't* have access to, that is a bug, please report it.
 
+When you are logged into WM3 by default you are granted _all_ rights. This behaviour can be changed in the Community settings.
+
 ### `community`
 
 property                   | description
@@ -67,6 +69,7 @@ members          | Profiles of members in group
 members_:key     | Profiles of members with :key role in group
 parent           | The parent of the group
 ancestors        | The ancestors of the group, starting with the root and ending with the parent
+properties.:key  | The dynamic field called :key
 
 Also all attached file properties.
 
