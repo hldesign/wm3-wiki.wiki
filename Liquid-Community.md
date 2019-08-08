@@ -101,7 +101,7 @@ updated_at        |
 created_at        |
 link              | Canonical uri for group
 author            | Profile of the author
-deleted_at        | Yes, deleted posts will appear visible, explanation below
+deleted_at        | Yes, deleted posts are listed, explanation below
 children          | Posts made in response to this post
 children_count    | Number of posts made in response to this post
 posts             | Alias for children, to provide symmetry with groups
@@ -109,7 +109,7 @@ posts_count       | Alias for children_count, to provide symmetry with groups
 
 Also all attached file properties.
 
-Deleted posts will still be "visible" because there can be replies to the post that aren't deleted. The post is kept with content cleared to allow a correct hierarchy to be shown.
+Deleted posts will still be listed because there can be replies to the post that aren't deleted. The post is kept with content cleared to allow a correct hierarchy to be shown.
 
 ### `profile`
 
