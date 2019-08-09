@@ -21,20 +21,20 @@ with:
 
 ```
 
-### sort_by ###
+### order_by ###
 
-`sort_by` allows collections to be sorted by properties of the values.
+`order_by` allows collections to be ordered by properties of the values.
 
 ```
 # Array with people with first and last names.
-{% assign sorted_people_by_first_name = people | sort_by: "first_name" %}
+{% assign sorted_people_by_first_name = people | order_by: "first_name" %}
 # Bruce Lee
 # Bruce Schneier
 # Bruce Springsteen
 # Jessica Springsteen
 # Xenia Boodberg
 
-{% assign sorted_people_by_last_name_then_first_name = people | sort_by: "last_name", "first_name" %}
+{% assign sorted_people_by_last_name_then_first_name = people | order_by: "last_name", "first_name" %}
 # Xenia Boodberg
 # Bruce Lee
 # Bruce Schneier
@@ -42,4 +42,4 @@ with:
 # Jessica Springsteen
 ```
 
-If there is a `position` property it will always be sorted by _first_; if that is not desirable explicitly include it in the order you want it.
+If there is a `position` property it will always be ordered by _first_; if that is not desirable explicitly include it in the order you want it.
