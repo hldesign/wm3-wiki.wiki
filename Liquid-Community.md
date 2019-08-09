@@ -103,7 +103,7 @@ content           |
 locale            |
 updated_at        |
 created_at        |
-link              | Canonical uri for group
+link              | Canonical uri for post
 author            | Profile of the author
 deleted_at        | Yes, deleted posts are listed, explanation below
 children          | Posts made in response to this post
