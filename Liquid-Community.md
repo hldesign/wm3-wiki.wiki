@@ -12,14 +12,14 @@ community-post-new           | Create a new post         | post, group, posts | 
 community-posts              | List all posts in a group | group, posts       | (/:locale)/community/groups/:group_url/posts
 community-posts-all          | List *all* posts          | posts              | (/:locale)/community/posts(/:subset)
 community-profile            | Show a specific profile   | profile            | (/:locale)/community/profile/:uuid
-community-profile-current    | Show the current profile  | profile            | (/:locale)/community/profile 
+community-profile-current    | Show the current profile  | profile            | (/:locale)/community/profile
 
 
-There is no need to implement all templates, only make those you need. For instance you might not need a separate landing page and a "list all groups"-page and forms to create new posts will probably be on groups and posts, so there is no need for a separate "create new post" page. 
+There is no need to implement all templates, only make those you need. For instance you might not need a separate landing page and a "list all groups"-page and forms to create new posts will probably be on groups and posts, so there is no need for a separate "create new post" page.
 
 ## Drops
 
-Using the community drops should *never* allow you to see anything you don't have the rights to see. 
+Using the community drops should *never* allow you to see anything you don't have the rights to see.
 
 If you have problems where something doesn't appear to be working make sure you are logged in and may see the content.
 
@@ -44,35 +44,43 @@ latest_posts_by_membership | The twenty latest posts made in any group where the
 
 ### `group`
 
-property         | description
------------------|------------------------------------------------
-id               | 
-description      | 
-image_url        | 
-locale           | 
-name             | 
-position         | 
-url              | 
-seo_title        | 
-seo_description  | 
-seo_keywords     | 
-title            | Alias for name 
-link             | Canonical uri for group 
-tags             | List of tags for group 
-posts            | List of top level posts in group
-posts_count      | Number of top level posts in group 
-posts_total      | Total number of posts in group
-children         | List of sub-groups for group
-children_count   | Number of sub-groups for group
-members_count    | Number of members in group
-members          | Profiles of members in group
-members_:key     | Profiles of members with :key role in group
-parent           | The parent of the group
-ancestors        | The ancestors of the group, starting with the root and ending with the parent
-properties.:key  | The dynamic field called :key
-has_right.:right | If the current account has the asked for right
+property               | description
+-----------------------|------------------------------------------------
+id                     |
+description            |
+image_url              |
+locale                 |
+name                   |
+position               |
+url                    |
+seo_title              |
+seo_description        |
+seo_keywords           |
+title                  | Alias for name
+link                   | Canonical uri for group
+tags                   | List of tags for group
+posts                  | List of top level posts in group
+posts_count            | Number of top level posts in group
+posts_total            | Total number of posts in group
+children               | List of sub-groups for group
+children_count         | Number of sub-groups for group
+members_count          | Number of members in group
+members                | Profiles of members in group
+members_:key           | Profiles of members with :key role in group
+parent                 | The parent of the group
+ancestors              | The ancestors of the group, starting with the root and ending with the parent
+properties.:key        | The dynamic field called :key
+has_right.:right       | If the current account has the asked for right
+active?                | Is this group is the main model for the page?
+has_active_child?      | Is any child of this group or post in the group is active? *
+has_active_parent?     | Is the parent of this group active? (Same as parent&.active?)
+has_active_ancestor?   | Is any ancestor of this group active?
+has_active_descendant? | Is any descendant group or post of this group active?
+active_or_ancestor?    | Is this or any descendant of this group active? (Same as active? or has_active_descendant?)
 
 Also all attached file properties.
+
+\* has_active_child? works slightly different for posts and groups. Groups consider _any_ post in the group to be a child while posts only consider direct replies.
 
 ### attached file properties
 
@@ -96,25 +104,34 @@ Obviously files include all images and videos.
 
 ### `post`
 
-property          | description
-------------------|------------------------------------------------
-id                |
-content           |
-locale            |
-updated_at        |
-created_at        |
-link              | Canonical uri for post
-author            | Profile of the author
-deleted_at        | Yes, deleted posts are listed, explanation below
-children          | Posts made in response to this post
-children_count    | Number of posts made in response to this post
-posts             | Alias for children, to provide symmetry with groups
-posts_count       | Alias for children_count, to provide symmetry with groups
-has_right.:right  | If the current account has the asked for right
+property               | description
+-----------------------|------------------------------------------------
+id                     |
+content                |
+locale                 |
+updated_at             |
+created_at             |
+link                   | Canonical uri for post
+author                 | Profile of the author
+deleted_at             | Yes, deleted posts are listed, explanation below
+children               | Posts made in response to this post
+children_count         | Number of posts made in response to this post
+posts                  | Alias for children, to provide symmetry with groups
+posts_count            | Alias for children_count, to provide symmetry with groups
+has_right.:right       | If the current account has the asked for right
+active?                | Is this post is the main model for the page?
+has_active_child?      | Is any reply to this post active? *
+has_active_parent?     | Is the the post this is a reply to or the group it belongs to active?
+has_active_ancestor?   | Is any ancestor group or post of this post active?
+has_active_descendant? | Is any descendant post of this post active?
+active_or_ancestor?    | Is this or any descendant of this post active? (Same as active? or has_active_descendant?)
+
 
 Also all attached file properties.
 
 Deleted posts will still be listed because there can be replies to the post that aren't deleted. The post is kept with content cleared to allow a correct hierarchy to be shown.
+
+\* has_active_child? works slightly different for posts and groups. Groups consider _any_ post in the group to be a child while posts only consider direct replies.
 
 ### `profile`
 
@@ -192,7 +209,7 @@ The Community Class is a javascript representation of the Liquid Community drop 
 ### Methods
 Parameter names on the tabels below represents the corresponding property in the Liquid community drop.
 
-#### get 
+#### get
 Community.get contains methods used to fetch community-related data. Returns a jQuery ajax request.
 
 property                | description
@@ -213,7 +230,7 @@ Example 1: `<script>Community.get.group('{{ community.group.url }}')</script>`
 
 Example 2: `Community.get.group('mygroup')`
 
-Example 3: 
+Example 3:
 
 ```
 Community.get.groups().then((groups) ->
@@ -225,7 +242,7 @@ Community.get.groups().then((groups) ->
 
 
 #### add
-Community.add contains methods used to add content to a community. 
+Community.add contains methods used to add content to a community.
 
 property                | description
 ------------------------|------------------------------------------------
@@ -233,7 +250,7 @@ posts (group.url [, data:Object, callback:Function]) | Adds a post to a specifie
 
 **Important!** When adding a post, the data parameter only becomes optional if at least one file has been added to the post using [Community.addFile](#addfile) or [Community.addFileList](#addfilelist). Also, if no files are attached to the post and no callback function is set, this method will return a jQuery ajax request.
 
-Example 1: 
+Example 1:
 ```
 post = {
   content: 'Hi there!'
@@ -243,7 +260,7 @@ post = {
 Community.add.post('mygroup', post)
 ```
 
-Example 2: 
+Example 2:
 ```
 files = $('input.my-file-input')[0].files
 callback = (res) -> console.log('File was posted to group!', resp)
@@ -255,7 +272,7 @@ Community.add.post('mygroup', null, callback)
 #### addFile
 
 Scans for the first occurrence of a element with the selector '[name="post[files]"]' and attaches its files to the next submitted post.
-#### addFileList 
+#### addFileList
 _parameters_: (FileList || Array[files])
 
 Recieves a list of files and attaches them to the next submitted post.
