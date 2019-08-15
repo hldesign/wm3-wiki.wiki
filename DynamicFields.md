@@ -31,6 +31,8 @@ dynamic_field_value_id   # WM3 dynamic field value identifier
 value
 has_file?
 download_url             # The url will redirect for a temporary download url.
+boolean
+timestamp
 ```
 
 ## Liquid example for customer
