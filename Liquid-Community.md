@@ -13,9 +13,11 @@ community-posts              | List all posts in a group | group, posts       | 
 community-posts-all          | List *all* posts          | posts              | (/:locale)/community/posts(/:subset)
 community-profile            | Show a specific profile   | profile            | (/:locale)/community/profile/:uuid
 community-profile-current    | Show the current profile  | profile            | (/:locale)/community/profile
+customer.login               | Allow customer login      | *                  | /w/customer/login
 
 
 There is no need to implement all templates, only make those you need. For instance you might not need a separate landing page and a "list all groups"-page and forms to create new posts will probably be on groups and posts, so there is no need for a separate "create new post" page.
+
 
 ## Drops
 
@@ -41,6 +43,7 @@ by_url[:url]               | Any group selected by url
 by_url.:url                | Any group selected by url, provided syntax works
 latest_posts               | The twenty latest posts made
 latest_posts_by_membership | The twenty latest posts made in any group where the current user is a member
+profile_by_uuid            | Any profile selected by uuid
 
 ### `group`
 
