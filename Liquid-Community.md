@@ -18,6 +18,7 @@ customer.login               | Allow customer login      | *                  | 
 
 There is no need to implement all templates, only make those you need. For instance you might not need a separate landing page and a "list all groups"-page and forms to create new posts will probably be on groups and posts, so there is no need for a separate "create new post" page.
 
+"customer.login.coy" is the login page for wm3; if the webshop is enabled, the webshop "customer.login.ws" is used instead.
 
 ## Drops
 
