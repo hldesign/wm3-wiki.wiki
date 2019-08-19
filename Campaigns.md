@@ -54,6 +54,8 @@ image                           # Returns a MediaFileDrop object if the campaign
 media_file                      # Alias for 'image'
 image?                          # Returns true if the campaign has an image. False otherwise.
 has_image?                      # Alias for 'image?'
+visible                         # Returns boolean
+visible?                        # Returns boolean
 ```
 
 [Groups with products in common](https://github.com/hldesign/wm3/wiki/Groups#groups-with-products-in-common)
