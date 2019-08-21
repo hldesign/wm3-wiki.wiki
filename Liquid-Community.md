@@ -106,14 +106,16 @@ videos_count      | Number of videos
 Obviously files include all images and videos.
 
 ### Looping files
-Assign files drop and use order_by to skip key and get mediafiledrop
+Assign files drop and use **order_by** to skip key and get mediadrop. You must use assign to be able to use order_by filter.
 
+```
 {% assign files = community.group.files | order_by %}
 {% for file in files %}
-  {{ file.url }}
-  {{ file.pretty_name }}
+  <a href="{{ file.url }}">
+    {{ file.pretty_name }}
+  </a>
 {% endfor %}
-
+```
 
 ### `post`
 
