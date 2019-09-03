@@ -37,7 +37,7 @@ ongoing_contracts        # Array<ContractDrop> with ongoing contracts
 all_contracts            # Array<ContractDrop> with all contracts
 primary_account?         # Returns true or false
 customer_accounts        # Returns all accounts for customer
-
+customer_group           # Returns groups for customer.
 ```
 See [Dynamic Fields](DynamicFields)  
 
