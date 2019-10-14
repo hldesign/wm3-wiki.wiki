@@ -44,12 +44,12 @@ with:
 
 It is possible to order by nested properties by specifying the nesting with dots:
 ```
-{% assign sorted_people_by_last_name_then_first_name = people | order_by: "person.name" %}
+{% assign sorted_people_by_name = people | order_by: "person.name" %}
 ```
 
 
 If you _don't_ want the list to be ordered by `position` first, include it in the order you want it: 
 ```
-{% assign sorted_people_by_last_name_then_first_name = people | order_by: "last_name", "first_name", "position" %}
+{% assign sorted_people_by_name_not_position = people | order_by: "name", "position" %}
 ```
 The reason `position` is included first by default is that defining the order of things is the main reason for it to exist. _Not_ ordering by position is the exception.
