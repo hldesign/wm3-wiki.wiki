@@ -1,5 +1,7 @@
 # Webshop - Customers
 
+For handling a list of customers, see the "Store" section.
+
 ## Liquid
 ```liquid
 full_name
