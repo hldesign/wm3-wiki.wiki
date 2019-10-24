@@ -7,6 +7,7 @@ country                 # CountryDrop. Current country. See below.
 countries               # Array<CountryDrop>. Store countries. See below.
 currency                # CurrencyDrop. Current currency. See below.
 currencies              # Array<CurrencyDrop>. Store currencies. See below.
+customers               # Array<CustomersDrop>. Store customers.
 price_list              # PriceListDrop. Current price list.
 default_price_list      # PriceListDrop. Store default price list.
 recommended_price_list  # PriceListDrop. Store recommended price list.
