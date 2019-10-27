@@ -241,15 +241,15 @@ posts (group.url)       | Returns a object containing all posts from a group.
 postsByMembership       | Returns a object containing posts by members of a group.
 
 
-Example 1: `<script>Community.get.group('{{ community.group.name }}')</script>`
+Example 1: `<script>Community.get.group('{{ community.group.url }}')</script>`
 
-Example 2: `Community.get.group('My Group')`
+Example 2: `Community.get.group('my_group_path')`
 
 Example 3:
 
 ```
 Community.get.groups().then((groups) ->
-  Community.get.group(groups[0].group.name).then((response)->
+  Community.get.group(groups[0].group.url).then((response)->
     console.log('group:', response.group)
   )
 )
