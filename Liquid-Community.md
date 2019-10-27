@@ -249,7 +249,7 @@ Example 3:
 
 ```
 Community.get.groups().then((groups) ->
-  Community.get.group(groups[0].group.url).then((response)->
+  Community.get.group(groups[0].group.name).then((response)->
     console.log('group:', response.group)
   )
 )
