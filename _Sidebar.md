@@ -1,5 +1,6 @@
 ### Liquid
 * [Blocks](Liquid-Blocks)
+* [Booking](Liquid-Booking)
 * [Community](Liquid-Community)
 * [Filters](Liquid-Filters)
 * [Menus](Liquid-Menus)
