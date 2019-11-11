@@ -280,7 +280,7 @@ Community.add.post('mygroup', post)
 Example 2:
 ```
 files = $('input.my-file-input')[0].files
-callback = (res) -> console.log('File was posted to group!', resp)
+callback = (resp) -> console.log('File was posted to group!', resp)
 
 Community.addFileList(files)
 Community.add.post('mygroup', null, callback)
