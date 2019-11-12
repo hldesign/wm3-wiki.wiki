@@ -28,6 +28,11 @@ Two dots mean the endpoint is included, three dots means it isn't. `2020-10-01..
     now             # same as today
     current_month
     next_month
+    one_month       # for the start it is from today; one_month = next_month 
+    two_months      # for the end it is relative to the start; one_month = following_month
+    …               # values from one to twentyfour are available as text
+    twentyfour      # all values are available as integers:
+    …, -1_month, 0_months, 1_months, 2_months, …
     following_month # only available for end, is end of the month after start date
                     # 2018-10-03..following_month = 2018-10-03..2018-11-30 = 2018-10-03...2018-12-01
     
