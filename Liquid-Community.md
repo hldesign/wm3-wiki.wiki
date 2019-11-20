@@ -182,6 +182,7 @@ link                    | Canonical uri for profile
 role                    | The role of the user for the group.
 role_key                | The role key of the user for the group.
 has_right.:right        | If the current account has the asked for right
+role_level              | Role level for account
 
 Also all attached file properties.
 
