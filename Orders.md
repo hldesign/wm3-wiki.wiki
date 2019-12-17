@@ -39,6 +39,7 @@ strategy_max_total        # Max total allowed by strategies
 strategy_max_item_total   # Max item total allowed by strategies
 strategy_min_total        # Min total allowed by strategies
 strategy_min_item_total   # Min item total allowed by strategies
+comment_customer
 ```
 
 The `strategy_max_total`, `strategy_max_item_total`, `strategy_min_total` and `strategy_min_item_total` values are not completely reliable, strategies have more possible behaviour than can be expressed by a single scalar. They assume that _nothing_ other than the respective totals change which is often untrue, for instance a discount can be applied once a certain order total has been met. They are best guesses, for instance if a strategy applies to `min_total` and `min_item_total` is queried, the difference between the two will be accounted for; assuming it stays the same.   
