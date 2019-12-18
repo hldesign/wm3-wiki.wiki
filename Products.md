@@ -40,7 +40,7 @@ offset.10.limit.10.all      # Skips the first 10 products and returns next 10
 first                       # First product
 offset.10.first             # Skips the first 10 and returns the next product
 paginate                    # Products for current page. Defaults to 20 per page
-limit.10.paginate           # Products for current page. 10 per page
+limit.10.paginate           # Products for current page. 10 per page. Don't assign this in an include, assign form group or products template.
 offset.5.paginate           # Products for current page. Skips first 5 and shows 20 per page
 offset.5.limit.10.paginate  # Products for current page. Skips first 5 and shows 10 per page
 page                        # Current page number
