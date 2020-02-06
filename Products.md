@@ -83,6 +83,7 @@ short_description                      # Wysiwyg
 url                                    # Path for the product
 variants                               # Array with VariantDrop
 wm3_id                                 # Unique database Identifier
+groups                                 # Array with GroupsDrop
 ```
 
 See [Product snippets](Product-Snippets)
