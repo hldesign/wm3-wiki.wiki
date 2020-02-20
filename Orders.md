@@ -17,6 +17,9 @@ item_pre_tax_total        # Item pre tax total
 item_after_tax_total      # Same as item total
 shipment_pre_tax_total    # Shipment pre tax total
 shipment_after_tax_total  # Same as shipment_total
+discount_total            # The total order discount applied to the order.
+discount_additional_tax_total
+discount_included_tax_total
 total                     # Order items + shipment cost
 payment_total             # What the customer has paid
 weight_total              # Total weight of all order_items product variant
@@ -39,7 +42,11 @@ strategy_max_total        # Max total allowed by strategies
 strategy_max_item_total   # Max item total allowed by strategies
 strategy_min_total        # Min total allowed by strategies
 strategy_min_item_total   # Min item total allowed by strategies
-comment_customer
+comment_customer          # A comment for the customer. This is not very useful in the checkout, but could be
+                          # useful in an order history for the customer.
+email                     # The email for order confirmations et cetera.
+email_cc                  # Any emails that should recieve a cc of all order emails.
+email_bcc                 # Any emails that should recieve a bcc of all order emails.
 ```
 
 The `strategy_max_total`, `strategy_max_item_total`, `strategy_min_total` and `strategy_min_item_total` values are not completely reliable, strategies have more possible behaviour than can be expressed by a single scalar. They assume that _nothing_ other than the respective totals change which is often untrue, for instance a discount can be applied once a certain order total has been met. They are best guesses, for instance if a strategy applies to `min_total` and `min_item_total` is queried, the difference between the two will be accounted for; assuming it stays the same.   

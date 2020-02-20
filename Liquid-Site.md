@@ -19,3 +19,9 @@ Access the site properties:
 ```liquid
 {{ site.properties['my_property_name'] }}
 ```
+
+Test if the site has a particular module:
+```liquid
+{{ site.has_module.webshop }}
+{{ site.has_module.articles }}
+```
