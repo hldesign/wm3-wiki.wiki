@@ -42,8 +42,8 @@ strategy_max_total        # Max total allowed by strategies
 strategy_max_item_total   # Max item total allowed by strategies
 strategy_min_total        # Min total allowed by strategies
 strategy_min_item_total   # Min item total allowed by strategies
-comment_customer          # A comment for the customer. This is not very useful in the checkout, but could be
-                          # useful in an order history for the customer.
+comment_customer          # A comment for the customer. This is applicable in the checkout,
+                          # but could be useful in an order history for the customer.
 email                     # The email for order confirmations et cetera.
 email_cc                  # Any emails that should recieve a cc of all order emails.
 email_bcc                 # Any emails that should recieve a bcc of all order emails.
