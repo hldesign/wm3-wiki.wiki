@@ -9,6 +9,13 @@ file.medium        # Get the medium size of the file (800x800>)
 file.original      # Get the original size of the file
 file.url           # Alias for `file.original`
 file.pretty_name   # Get pretty name set in media archive
+file.filename
+file.display_name
+file.file_content_type
+file.file_file_name
+file.file_file_size
+file.file_type
+file.file_updated_at
 ```
 **NOTE:** If the file is not an image then the real file url will be returned from all methods.
 
