@@ -22,10 +22,21 @@ preload_groups     # Preloads the product groups.
 sales              # Only display products with ongoing sales.
 random_4           # Returns random products. The number specifies how many products are returned. Products are only filtered by store, group, campaign or sales. No other filters apply.
 sort.name_asc      # Orders the returned products by 'Name ascending'. Supported values: 'rank', 'name_asc', 'name_desc', 'position_asc', 'position_desc', 'price_asc', 'price_desc'
+sort["available_on:desc"] # Orders the returned products by 'available_on descending'.
 ```
 * note(1) - Supported filters: min price, max price, properties and option types.
 * note(2) - It will filter the products by the first of the following params: search, term, q.
 * note(3) - Variant prices will be included. Ignores filters except search and group.
+
+#### sorting products
+
+There are two ways of sorting products. The first allows sorting based on complex values, rank and price in particular. Rank is a search rating "how well the product matches the search". Price is based on campaigns, the customer et cetera. You use this sort method by using "_" to separate the property from the direction; id est `price_desc`.
+
+The second way of sorting is simpler and because of this allows sorting on multiple values at the same time. This kind of sorting is used when you separate the direction with ":", `position:asc` for instance. 
+
+The main advantage of this sort method is that it allows you to sort on properties, `property.name_of_property:asc`, and that it allows sorting on more than one thing, `position:asc property.height:asc property.width:asc property.weight:asc`. Valid separators are " ", ";" and "," .
+
+The second way of sorting is also available from GET parameters. `?order[]=property.text:asc&order[]=property.number:asc` will sort products first by the property named "text", then by the property named "number"; unless the liquid overrides it. `?order=property.text:asc;property.number:asc` will do the same.
 
 See [Product snippets](Product-Snippets)
 
