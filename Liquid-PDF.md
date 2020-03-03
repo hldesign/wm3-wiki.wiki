@@ -19,3 +19,7 @@ Pages can have an entirely different template for pdf; simply name a template th
 ### Products
 
 Products require a specific pdf template, just select the "pdf" option for the shop template.
+
+### Lists
+
+Most PDF files get their name from the url and so do list rows. However since list row may not have that column it can also be specifically set with the column "pdf_file_name".
