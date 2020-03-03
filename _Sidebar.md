@@ -6,6 +6,7 @@
 * [Menus](Liquid-Menus)
 * [Paths](Liquid-Paths)
 * [Pages](Liquid-Pages)
+* [PDF](Liquid-PDF)
 * [Site](Liquid-Site)
 * [Articles](Liquid-Articles)
 * [Search](Liquid-Search)
