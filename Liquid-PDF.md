@@ -23,3 +23,8 @@ Products require a specific pdf template, just select the "pdf" option for the s
 ### Lists
 
 Most PDF files get their name from the url and so do list rows. However since list row may not have that column it can also be specifically set with the column "pdf_file_name".
+
+### Debug mode
+
+By appending the parameter "debug-pdf", id est going to the url "https://your-pdf-page.pdf?debug-pdf", you can see the raw html used to generate the pdf.
+
