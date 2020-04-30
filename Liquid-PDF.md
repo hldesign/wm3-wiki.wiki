@@ -28,3 +28,21 @@ Most PDF files get their name from the url and so do list rows. However since li
 
 By appending the parameter "debug-pdf", id est going to the url "https://your-pdf-page.pdf?debug-pdf", you can see the raw html used to generate the pdf.
 
+### More control
+
+You can embed parameters in the html itself. You do this by adding a meta-elements. Available parameters are:
+
+| property         | example content  |
+|------------------|------------------|
+| orientation      | Landscape        |
+| page_size        | A4, Letter       |
+| pdf              | yellow-blue      |
+| page_height      | 100mm            |
+| page_width       | 20cm             |
+
+```
+<meta name="wm3:pdf" property="page_width" content="100mm">
+<meta name="wm3:pdf" property="page_height" content="100mm">
+```
+
+Note that while meta-elements technically must be in the head, neither wm3 nor most browsers actually care.
