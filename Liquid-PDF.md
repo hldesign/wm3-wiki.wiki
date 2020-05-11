@@ -32,17 +32,19 @@ By appending the parameter "debug-pdf", id est going to the url "https://your-pd
 
 You can embed parameters in the html itself. You do this by adding a meta-elements. Available parameters are:
 
-| property         | example content  |
-|------------------|------------------|
-| orientation      | Landscape        |
-| page_size        | A4, Letter       |
-| pdf              | yellow-blue      |
-| page_height      | 100mm            |
-| page_width       | 20cm             |
+| property         | example content  |    |
+|------------------|------------------|----|
+| orientation      | Landscape        |    |
+| page_size        | A4, Letter       |    |
+| pdf              | yellow-blue      | This is the file name the pdf will get.   |
+| page_height      | 100mm            |    |
+| page_width       | 20cm             |    |
 
 ```
 <meta name="wm3:pdf" property="page_width" content="100mm">
 <meta name="wm3:pdf" property="page_height" content="100mm">
 ```
+
+The meta properties will override all other means of control. Right now that only applies to the file name.
 
 Note that while meta-elements technically must be in the head, neither wm3 nor most browsers actually care.
