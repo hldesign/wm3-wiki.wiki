@@ -120,6 +120,20 @@ customer      # Customer liquid drop. Can be nil if guest customer.
 order         # Order liquid drop
 ```
 
+### Customer notification
+Requirement: In the webshop configuration page `Send new customer notification` needs to be checked and  `Notification email` needs to be present.
+
+Template name: `new_customer`, append ".html" or ".text" to make the different versions of mail.
+Template type: `Mailer (System)`
+
+Liquid methods:
+```liquid
+site             # Site liquid drop
+locale           # locale
+store            # Store Drop
+customer_account # Customer account liquid drop
+```
+
 ### Shipment notification
 Template name: `shipment_notification`  
 Template type: `Mailer (System)`
