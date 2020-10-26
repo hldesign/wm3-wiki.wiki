@@ -29,7 +29,7 @@ Dessa är i sin tur uppdelade kategorierna "Nödvändiga" och "Valbara". WM3- oc
 
 ### Lägga till en egen cookie i WM3 eller Mallmodulen
 
-Cookies som sätts i WM3 ska alltid namnges med prefixet "\_wm_\", medan cookies som sätts genom mallmodulen ska namnges med prefixet \_hld_\"
+Cookies som sätts i WM3 ska alltid namnges med prefixet "\_wm_\", medan cookies som sätts genom mallmodulen ska namnges med prefixet "\_hld_\"
 
 Exempel
 ```
