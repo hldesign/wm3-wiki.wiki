@@ -20,8 +20,8 @@ on-cookie-response       | Javascript     | Script för presentation vid val av 
 ### Struktur
 
 Där finns i skrivande stund tre varianter av cookies för WM3
-* WM3-cookies (prefix "_wm_")
-* HL Design-cookies (prefix "_hld_")
+* WM3-cookies (prefix \_wm_\)
+* HL Design-cookies (prefix \_hld_\)
 * Tredjeparts-cookies
 Dessa är i sin tur uppdelade kategorierna "Nödvändiga" och "Valbara". WM3- och HL Design-cookies räknas som nödvändiga, medan övriga tredjeparts-cookies räknas som valbara. WM3-cookies är cookies som byggts in i, av och för WM3. HL Design-cookies är cookies som skapas genom mallmodulen. 
 
