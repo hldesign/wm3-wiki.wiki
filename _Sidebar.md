@@ -20,6 +20,7 @@
 * [Translations](Liquid-Translations)
 * [System](Liquid-System)
 * [WM3 - Forms](WM3-Forms)
+* [Cookies]
 
 ### Skolkollen
 #### Liquid
