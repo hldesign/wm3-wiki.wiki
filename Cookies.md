@@ -1,5 +1,7 @@
 # Cookies
 
+[Lägga till en tredjeparts-cookie](Lägga till en tredjeparts-cookie)
+
 ## Syfte och utveckling
 
 Syftet med cookie-modulen är att presentera och hantera godkännande av cookies gentemot besökare till WM3s webbplatser.
