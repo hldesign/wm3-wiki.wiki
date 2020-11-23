@@ -40,7 +40,7 @@ För att kunna börja använda cookie-modulen lägger du till filerna som omnäm
 
 ### Lägga till en egen cookie i WM3 eller Mallmodulen
 
-Cookies som sätts i WM3 ska alltid namnges med prefixet "\_wm_\", medan cookies som sätts genom mallmodulen ska namnges med prefixet "\_hld_\". Dessa kommer inte att dyka upp i cookie-modulen utan räknas som nödvändiga cookies. Ha i åtanke att detta även innebär att cookies enbart får användas inom samma webbplats och inte får lagra person- eller användaruppgifter som delas med tredje part. Läs mer om hur du lägger till en cookie som ska dela sådan information under "Lägga till en tredjeparts-cookie".
+Cookies som sätts i WM3 ska alltid namnges med prefixet "\_wm_\", medan cookies som sätts genom mallmodulen ska namnges med prefixet "\_hld_\". Dessa kommer inte att dyka upp i cookie-modulen utan räknas som nödvändiga cookies. Ha i åtanke att detta innebär att dessa cookies enbart får användas inom samma webbplats och inte får lagra person- eller användaruppgifter som delas med tredje part. Läs mer om hur du lägger till en cookie som ska dela sådan information under "Lägga till en tredjeparts-cookie".
 
 Exempel
 ```
@@ -57,7 +57,7 @@ if(saveSomethingForLater) {
 Dom flesta tredjeparts-cookies består av en snippet som man ska implementera i headern eller footern av sidan. För att cookie-modulen ska kunna känna av en snippet ska den läggas i en anpassad tag, `<cookie-wrapper>`. Taggen ska innehålla attributet `for` där värdet ska motsvara namnet på tredjeparten eller tjänsten för cookien. Värdet som anges i `for`-attributet kommer både vara namnet som kommer representera cookien i cookie-modulen och sökvägen som kommer änvandas för att hämta information om cookien (mer om detta under "Lägga till en beskrivning").
 Snippeten ska även vara bortkommenterad i HTML (`<!--`, `-->`) d.v.s **inte genom Liquids inbyggda bortkommentering** (`{% comment %}`, `{% endcomment %}`).
 
-Exempel:
+Exempel 1:
 ```
   <cookie-wrapper for='facebook'>
     <!--
@@ -78,6 +78,35 @@ Exempel:
 
     -->
   </cookie-wrapper>
+```
+Exempel 2:
+```
+  <cookie-wrapper for='godisgruvan_statistik'>
+    <!--
+
+    <script>
+      var data = {
+        email: '{{ customer.email }}',
+        time: new Date().toLocaleString()
+      }
+      localStorage.setItem('godisgruvan_statistik', JSON.stringify(data));
+    </script>
+
+    -->
+  </cookie-wrapper>
+
+  ...
+
+  <script>
+    if(localStorage.getItem('godisgruvan_statistik')) {
+      var data = JSON.parse(localStorage.getItem('godisgruvan_statistik'));
+      $ajax({
+        url: 'https://third_party.api.com',
+        visitor: data.email,
+        time: data.time
+      });
+    }
+  </script>
 ```
 
 
