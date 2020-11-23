@@ -6,6 +6,9 @@
 
 Syftet med cookie-modulen är att presentera och hantera godkännande av cookies gentemot besökare till WM3s webbplatser.
 Utvecklar-versionen för cookie modulen hittas [här](https://sitebuilder-moduler.wm3.se/admin/templates).
+
+## Struktur
+
 Komponenterna som ingår i cookie-modulen är följande:
 
 template                 | typ            | beskrivning 
@@ -15,12 +18,6 @@ cookie-banner            | Stylesheet     | Stillsättningen för cookie-modulen
 cookies-eu-banner        | Javascript     | Script för hantering av valda cookies      
 on-cookie-response       | Javascript     | Script för presentation vid val av cookies 
 
-
-## Användning
-
-
-### Struktur
-
 Där finns i skrivande stund tre varianter av cookies för WM3
 * WM3-cookies (prefix \_wm_\)
 * HL Design-cookies (prefix \_hld_\)
@@ -29,16 +26,27 @@ Där finns i skrivande stund tre varianter av cookies för WM3
 Dessa är i sin tur uppdelade kategorierna "Nödvändiga" och "Valbara". WM3- och HL Design-cookies räknas som nödvändiga, medan övriga tredjeparts-cookies räknas som valbara. WM3-cookies är cookies som byggts in i, av och för WM3. HL Design-cookies är cookies som skapas genom mallmodulen. 
 
 
+## Användning
+
+För att kunna börja använda cookie-modulen lägger du till filerna som omnämns i tabellen under rubriken "Struktur" i ditt projekt. Dessa filer hittar du [här](https://sitebuilder-moduler.wm3.se/admin/templates). Lägg sedan till en include av filen cookie_banner.inc i slutet av footer.inc, precis innan html stängnings-taggen.
+```
+    </body>
+    ...    
+
+    {% include 'cookie_banner' %}
+
+</html>       
+```
 
 ### Lägga till en egen cookie i WM3 eller Mallmodulen
 
-Cookies som sätts i WM3 ska alltid namnges med prefixet "\_wm_\", medan cookies som sätts genom mallmodulen ska namnges med prefixet "\_hld_\".
+Cookies som sätts i WM3 ska alltid namnges med prefixet "\_wm_\", medan cookies som sätts genom mallmodulen ska namnges med prefixet "\_hld_\". Dessa kommer inte att dyka upp i cookie-modulen utan räknas som nödvändiga cookies. Ha i åtanke att detta även innebär att cookies enbart får användas inom samma webbplats och inte får lagra person- eller användaruppgifter som delas med tredje part. Läs mer om hur du lägger till en cookie som ska dela sådan information under "Lägga till en tredjeparts-cookie".
 
 Exempel
 ```
 <script>
 if(saveSomethingForLater) {
-  localStorage.setItem('_hld_somethings_cookie_name');
+  localStorage.setItem('_hld_somethings_cookie_name', 'cookie_value');
 }
 </script>
 ```
