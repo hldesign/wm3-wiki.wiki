@@ -88,7 +88,7 @@ Exempel 2:
       var data = {
         email: '{{ customer.email }}',
         time: new Date().toLocaleString()
-      }
+      };
       localStorage.setItem('godisgruvan_statistik', JSON.stringify(data));
     </script>
 
@@ -100,6 +100,7 @@ Exempel 2:
   <script>
     if(localStorage.getItem('godisgruvan_statistik')) {
       var data = JSON.parse(localStorage.getItem('godisgruvan_statistik'));
+
       $ajax({
         url: 'https://third_party.api.com',
         visitor: data.email,
