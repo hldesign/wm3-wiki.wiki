@@ -40,9 +40,12 @@ För att kunna börja använda cookie-modulen lägger du till filerna som omnäm
 
 ### Lägga till en egen cookie i WM3 eller Mallmodulen
 
-Cookies som sätts i WM3 ska alltid namnges med prefixet "\_wm_\", medan cookies som sätts genom mallmodulen ska namnges med prefixet "\_hld_\". Dessa kommer inte att dyka upp i cookie-modulen utan räknas som nödvändiga cookies. Ha i åtanke att detta innebär att dessa cookies * Enbart får användas inom samma webbplats.
+Cookies som sätts i WM3 ska alltid namnges med prefixet "\_wm_\", medan cookies som sätts genom mallmodulen ska namnges med prefixet "\_hld_\". Dessa kommer inte att dyka upp i cookie-modulen utan räknas som nödvändiga cookies. Ha i åtanke att detta innebär att dessa cookies
+
+* Enbart får användas inom samma webbplats.
 * Inte får lagra person- eller användaruppgifter hos registrerade användare som delas med tredje part.
 * Inte får lagra person- eller användaruppgifter hos oregistrerade användare som delas med någon part inklusive företaget bakom hemsidan.
+
 Läs mer om hur du lägger till en cookie som ska dela sådan information under "Lägga till en tredjeparts-cookie".
 
 Exempel
