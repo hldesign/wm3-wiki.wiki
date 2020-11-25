@@ -1,6 +1,6 @@
 # Cookies
 
-[Lägga till en tredjeparts-cookie](Lägga till en tredjeparts-cookie)
+
 
 ## Syfte och utveckling
 
